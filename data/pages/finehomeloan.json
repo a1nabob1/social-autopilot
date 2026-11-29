@@ -2719,8 +2719,8 @@
     },
     "https://finehomeloan.com/do-you-need-20-percent-down.html": {
       "url": "https://finehomeloan.com/do-you-need-20-percent-down.html",
-      "title": "Do You Really Need 20% Down? Down Payment Worksheet | Fine Home Loan",
-      "description": "Compare buying the same home with 0%, 3.5%, 5%, and 20% down: monthly payment, cash to close, savings left over, and the hurricane deductible Gulf Coast buyers forget.",
+      "title": "Do You Need 20% Down? Down Payment Worksheet | Fine Home Loan",
+      "description": "Compare 0%, 3.5%, 5%, and 20% down on the same home: monthly payment, cash to close, savings left over, and the hurricane deductible Gulf Coast buyers forget.",
       "h1": "Do you really need 20% down?",
       "sections": [
         {
@@ -2728,7 +2728,13 @@
           "p": [
             "Home / Gulf Coast mortgages / Do you need 20% down?",
             "Compare the same home bought four ways, with 0%, 3.5%, 5%, and 20% down, and see the monthly payment, the cash you need to close, and what you’d have left in savings.",
-            "By Brian Lehmann, NMLS #369470, loan officer since 2010 · Published November 21, 2026 · 7-minute read",
+            "Written and reviewed by Brian Lehmann, NMLS #369470, loan officer since 2010 · Updated November 28, 2026 · 8-minute read"
+          ]
+        },
+        {
+          "h": "What to watch for on the Gulf Coast",
+          "p": [
+            "Here, the down payment question isn’t only about the monthly payment. Every dollar you put down is a dollar you can’t use for a hurricane deductible, which is usually a percentage of the home’s dwelling coverage, not a flat amount. Because Brian is also a licensed insurance agent, he looks at the deductible on the actual policy before you decide how much to put down.",
             "Twenty percent down isn't required: FHA allows 3.5%, conventional loans start at 3% to 5% for qualifying buyers, and VA and USDA allow 0% for those who qualify.",
             "The down payment changes the cash you need to close much more than the monthly payment, because smaller down payments come with mortgage insurance or a program fee.",
             "On the Gulf Coast, keep savings for a hurricane deductible, often 1% to 5% of dwelling coverage, before you put every dollar into the down payment.",
@@ -2746,9 +2752,9 @@
           "h": "Compare 0%, 3.5%, 5%, and 20% down on the same home",
           "p": [
             "Start with the example below, then change the price, costs, and savings to match your situation. Everything updates as you type, and nothing is sent unless you choose to send it.",
-            "Sample rates for illustration, not a quote. See today’s rate averages",
+            "Each loan starts at Freddie Mac’s weekly 30-year average for the week of November 25, 2026, as an estimate. Your rate may be higher or lower.",
             "Send your comparison to Brian. He’ll price each option for your credit and the home you’re considering. Talking with Brian doesn’t involve a credit check.",
-            "Estimates only, not a loan offer. Based on a 30-year fixed loan (360 monthly payments) at the sample interest rates shown, which are not quotes. The APR, which includes loan costs and mortgage insurance, will be higher than the interest rate. VA and FHA fees are shown financed into the loan; the VA funding fee follows VA’s schedule and is waived for veterans receiving VA disability compensation. FHA mortgage insurance uses HUD’s 1.75% upfront and 0.55% yearly premiums for 30-year loans with less than 5% down. Conventional PMI is estimated at 0.6% per year with less than 20% down. Your rate, APR, payment, and eligibility depend on credit, income, property, and loan program."
+            "Estimates only, not a loan offer. Based on a 30-year fixed loan (360 monthly payments) at the rates shown. Starting rates are Freddie Mac’s national averages for the week of November 25, 2026, shown as estimates, not quotes; your rate may be higher or lower. APRs are estimated as the rate plus 0.375%. VA and FHA fees are shown financed into the loan; the VA funding fee follows VA’s schedule and is waived for veterans receiving VA disability compensation. FHA mortgage insurance uses HUD’s 1.75% upfront and 0.55% yearly premiums for 30-year loans with less than 5% down. Conventional PMI is estimated at 0.6% per year with less than 20% down. Your rate, APR, payment, and eligibility depend on credit, income, property, and loan program."
           ]
         },
         {
@@ -2804,6 +2810,12 @@
           ]
         },
         {
+          "h": "Flood insurance outside a flood zone",
+          "p": [
+            "When a mortgage requires flood insurance, why homeowners policies don't cover floods, and when to start a policy."
+          ]
+        },
+        {
           "h": "Baldwin County guide",
           "p": [
             "Loan limits, property tax by city, the homestead exemption, and wind coverage."
@@ -2831,6 +2843,12 @@
           "h": "Want your real numbers?",
           "p": [
             "Send your comparison or call Brian. He’ll price each down payment option for your credit and the home you’re considering."
+          ]
+        },
+        {
+          "h": "Down payment examples",
+          "p": [
+            "Examples for a $300,000 home with a 30-year fixed loan at 7.21%, Freddie Mac’s 30-year average for the week of November 25, 2026 (estimated APR 7.585%, the rate plus 0.375%). Payments include principal, interest, and mortgage insurance or program fees, but not property taxes, homeowners insurance, or HOA dues, so the actual payment will be higher. These are estimates, not a quote: your rate may be higher or lower, and eligibility depends on credit, income, property, and loan program."
           ]
         },
         {
@@ -2865,10 +2883,10 @@
       ],
       "image": "https://finehomeloan.com/og-image.jpg",
       "icon": "https://finehomeloan.com/apple-touch-icon.png",
-      "hash": "48bad99a44605c369a1b2efc34c5f7cdc81fd788",
-      "lastmod": "2026-11-21",
+      "hash": "82cd604d7d5453c5c576c164088bf1e62f2061cc",
+      "lastmod": "2026-11-28",
       "first_seen": "2026-11-21T15:55:17-06:00",
-      "last_changed": "2026-11-21T15:55:17-06:00"
+      "last_changed": "2026-11-29T07:19:27-06:00"
     },
     "https://finehomeloan.com/fha-loans.html": {
       "url": "https://finehomeloan.com/fha-loans.html",
@@ -5214,15 +5232,15 @@
     },
     "https://finehomeloan.com/homebuyer-classes.html": {
       "url": "https://finehomeloan.com/homebuyer-classes.html",
-      "title": "Free Homebuyer Classes: First-Time, VA, USDA, Relocation | Fine Home Loan",
-      "description": "Free online homebuyer classes with Brian Lehmann, NMLS #369470, for first-time, VA and military, USDA, and move-up buyers in coastal Alabama and Northwest Florida. Live and recorded, with free checklists.",
+      "title": "Free Homebuyer Classes: First-Time, VA, USDA | Fine Home Loan",
+      "description": "Free online homebuyer classes with Brian Lehmann, NMLS #369470, for first-time, VA and military, USDA, and move-up buyers in coastal Alabama and Northwest Florida.",
       "h1": "Free Homebuyer Classes for the Gulf Coast",
       "sections": [
         {
           "h": "",
           "p": [
             "Learn how buying a home works here before you shop: the loan, the paperwork, and the Gulf Coast costs that surprise people. Live online with Brian, with a recording if you can’t make it.",
-            "By Brian Lehmann, NMLS #369470, loan officer since 2010 · Published November 27, 2026 · 5-minute read",
+            "Written and reviewed by Brian Lehmann, NMLS #369470, loan officer since 2010 · Updated November 28, 2026 · 5-minute read",
             "Fine Home Loan offers four free online homebuyer classes taught by Brian Lehmann: first-time buyers, VA and military buyers, USDA and rural buyers, and move-up and relocating buyers. Each class is live with time for questions and is also recorded. Each has a free printable checklist. Signing up isn't a loan application and doesn't check your credit."
           ]
         },
@@ -5310,6 +5328,24 @@
           ]
         },
         {
+          "h": "See where you stand",
+          "p": [
+            "Two quick tools to bring your own numbers to class. Neither checks your credit, and the calculator sends nothing anywhere."
+          ]
+        },
+        {
+          "h": "Am I ready to buy?",
+          "p": [
+            "A readiness score, an estimated price range, and your next steps."
+          ]
+        },
+        {
+          "h": "How much house can I afford?",
+          "p": [
+            "A comfortable price and a stretch price, with Gulf Coast taxes and insurance."
+          ]
+        },
+        {
           "h": "Taught by someone who has seen the house side, too",
           "p": [
             "Brian Lehmann has been a mortgage loan officer since 2010 and lends in Alabama and Florida with Weber Mortgage. He’s also a licensed home inspector (Alabama HI-4747, Florida HI18775), a certified residential building inspector, and a licensed insurance agent.",
@@ -5363,22 +5399,22 @@
       ],
       "image": "https://finehomeloan.com/og-image.jpg",
       "icon": "https://finehomeloan.com/apple-touch-icon.png",
-      "hash": "0d5b5fb01f98f1954ee7ecd37602a7ec2c3c5898",
-      "lastmod": "2026-11-27",
+      "hash": "18fee0519bc665b05c13a6a28361df9c67b4ef3a",
+      "lastmod": "2026-11-28",
       "first_seen": "2026-11-27T17:26:42-06:00",
-      "last_changed": "2026-11-27T17:26:42-06:00"
+      "last_changed": "2026-11-29T07:19:27-06:00"
     },
     "https://finehomeloan.com/va-loan-payment-worksheet.html": {
       "url": "https://finehomeloan.com/va-loan-payment-worksheet.html",
-      "title": "VA Loan Payment Worksheet: Pensacola & Baldwin County | Fine Home Loan",
-      "description": "Estimate your full VA loan payment in Escambia or Baldwin County: funding fee and who's exempt, property tax by town, disabled-veteran exemptions, insurance, and VA vs. FHA vs. USDA.",
+      "title": "VA Loan Payment Worksheet: Pensacola & Baldwin | Fine Home Loan",
+      "description": "Estimate your VA loan payment in Escambia or Baldwin County: funding fee, property tax by town, disabled-veteran exemptions, insurance, and VA vs. FHA vs. USDA.",
       "h1": "What will your VA loan payment really be?",
       "sections": [
         {
           "h": "",
           "p": [
             "Zero down is only part of the story. See the funding fee, property tax, insurance, and flood on a VA loan in Escambia or Baldwin County, next to FHA and USDA on the same home.",
-            "By Brian Lehmann, NMLS #369470, loan officer since 2010 · Published November 27, 2026 · 9-minute read"
+            "Written and reviewed by Brian Lehmann, NMLS #369470, loan officer since 2010 · Updated November 28, 2026 · 10-minute read"
           ]
         },
         {
@@ -5402,8 +5438,9 @@
           "h": "Your VA payment in Escambia or Baldwin County",
           "p": [
             "Pick a town, then change the price, insurance, and your VA details to match your situation. Everything updates as you type, and nothing is sent unless you choose to send it.",
+            "Both start at Freddie Mac’s weekly 30-year average, as an estimate. Your rate may be higher or lower.",
             "Send this worksheet to Brian. He’ll pull your Certificate of Eligibility, check whether you’re funding-fee exempt, and price VA against FHA and conventional for the home you’re considering. Talking with Brian doesn’t involve a credit check.",
-            "Estimates only, not a loan offer. Based on a 30-year fixed loan (360 monthly payments) at the sample interest rates shown, which are not quotes. The APR, which includes loan costs and any mortgage insurance, will be higher than the interest rate. The VA funding fee follows VA’s purchase schedule (first use 2.15% under 5% down, later use 3.3%; 1.5% with 5% down; 1.25% with 10% down) and is shown financed. FHA uses HUD’s 1.75% upfront and 0.55% yearly premiums; USDA uses its 1% upfront and 0.35% yearly fees. Property taxes use the millage shown before any exemption; exemptions must be applied for and approved. Your rate, APR, payment, and eligibility depend on credit, income, entitlement, property, and loan program."
+            "Estimates only, not a loan offer. Based on a 30-year fixed loan (360 monthly payments) at the rates shown. Starting rates are Freddie Mac’s national averages for the week of November 25, 2026, shown as estimates, not quotes; your rate may be higher or lower. APRs are estimated as the rate plus 0.375%. The VA funding fee follows VA’s purchase schedule (first use 2.15% under 5% down, later use 3.3%; 1.5% with 5% down; 1.25% with 10% down) and is shown financed. FHA uses HUD’s 1.75% upfront and 0.55% yearly premiums; USDA uses its 1% upfront and 0.35% yearly fees. Property taxes use the millage shown before any exemption; exemptions must be applied for and approved. Your rate, APR, payment, and eligibility depend on credit, income, entitlement, property, and loan program."
           ]
         },
         {
@@ -5508,19 +5545,9 @@
           ]
         },
         {
-          "h": "Sources",
+          "h": "Down payment examples",
           "p": [
-            "Figures on this page come from these official sources, checked November 2026. Programs, fees, and tax rules change; confirm current details with Brian before you rely on them.",
-            "U.S. Department of Veterans Affairs: VA funding fee and closing costs",
-            "U.S. Department of Veterans Affairs: approved condo report",
-            "Florida Statutes, Section 196.081: exemption for totally and permanently disabled veterans",
-            "Florida Statutes, Section 196.24: $5,000 exemption for disabled veterans",
-            "Florida Department of Revenue: property tax exemptions, including homestead",
-            "Escambia County Property Appraiser: homestead and exemptions brochure (PDF)",
-            "Alabama Department of Revenue: homestead exemptions",
-            "Baldwin County Revenue Commission: exemptions, including second homes",
-            "HUD Mortgagee Letter 2023-05: FHA annual mortgage insurance premiums",
-            "USDA Rural Development: Single Family Housing Guaranteed Loan Program"
+            "Examples for a $300,000 home with a 30-year fixed loan at 7.21%, Freddie Mac’s 30-year average for the week of November 25, 2026 (estimated APR 7.585%, the rate plus 0.375%). Payments include principal, interest, and mortgage insurance or program fees, but not property taxes, homeowners insurance, or HOA dues, so the actual payment will be higher. These are estimates, not a quote: your rate may be higher or lower, and eligibility depends on credit, income, property, and loan program."
           ]
         }
       ],
@@ -5548,10 +5575,10 @@
       ],
       "image": "https://finehomeloan.com/og-image.jpg",
       "icon": "https://finehomeloan.com/apple-touch-icon.png",
-      "hash": "09f87dc805a6c13ce2fc733fdee398dcad9d00ad",
-      "lastmod": "2026-11-27",
+      "hash": "2edc124eceab38ee0ee8b8dbb7798dd6dff98fc1",
+      "lastmod": "2026-11-28",
       "first_seen": "2026-11-28T01:42:01-06:00",
-      "last_changed": "2026-11-28T01:42:01-06:00"
+      "last_changed": "2026-11-29T07:19:27-06:00"
     },
     "https://finehomeloan.com/how-much-house-can-i-afford.html": {
       "url": "https://finehomeloan.com/how-much-house-can-i-afford.html",
@@ -5566,7 +5593,7 @@
             "Most loan programs let your total monthly debts, including the new house payment, reach 41% to 45% of your gross monthly income. A more comfortable target is about 36%. On the Gulf Coast, insurance and flood premiums count in that payment, so they change your price range as much as the interest rate does.",
             "A preapproval replaces the estimate with your real price range, based on your credit and documents.",
             "Not sure you’re ready? Take the 2-minute readiness check · Call (251) 616-0005",
-            "Estimates only, from a sample rate and the numbers you enter. Nothing you type is sent or saved. Your actual price range, rate, APR, and payment depend on your credit, income documents, the property, and market conditions."
+            "Estimates only, from the numbers you enter. Starting rates are Freddie Mac’s national averages for the week of November 25, 2026, shown as estimates, not quotes; your rate may be higher or lower. APRs are estimated as the rate plus 0.375%. Nothing you type is sent or saved. Your actual price range, rate, APR, and payment depend on your credit, income documents, the property, and market conditions."
           ]
         },
         {
@@ -5587,7 +5614,7 @@
             "The comfortable figure keeps housing near 28% of gross income and all debts near 36%, a long-standing rule of thumb that leaves room for savings, repairs, and storm deductibles. The stretch figure uses the loan program's standard guideline. Automated underwriting sometimes approves even higher ratios, but a higher approval doesn't make the payment easier to live with.",
             "Lenders count homeowners, wind, and flood insurance in your monthly payment. Every $100 a month in insurance takes roughly $13,000 to $15,000 off the price you can afford at today's rates. A newer or FORTIFIED roof and a home outside the flood zone usually cost less to insure.",
             "No. Nothing you type is sent or saved. A credit check happens only if you start the secure application with Brian.",
-            "No. It's an estimate from a sample rate and the numbers you enter. A preapproval comes after Brian reviews your application, credit, income, and assets."
+            "No. It's an estimate from Freddie Mac's weekly average rate and the numbers you enter. A preapproval comes after Brian reviews your application, credit, income, and assets."
           ]
         },
         {
@@ -5643,6 +5670,12 @@
           "p": [
             "A preapproval with Brian uses your actual credit, income, and today’s pricing. The online application takes about 15 to 20 minutes, or call or text (251) 616-0005."
           ]
+        },
+        {
+          "h": "Down payment examples",
+          "p": [
+            "Examples for a $300,000 home with a 30-year fixed loan at 7.21%, Freddie Mac’s 30-year average for the week of November 25, 2026 (estimated APR 7.585%, the rate plus 0.375%). Payments include principal, interest, and mortgage insurance or program fees, but not property taxes, homeowners insurance, or HOA dues, so the actual payment will be higher. These are estimates, not a quote: your rate may be higher or lower, and eligibility depends on credit, income, property, and loan program."
+          ]
         }
       ],
       "faqs": [
@@ -5668,15 +5701,15 @@
         },
         {
           "q": "Is this a preapproval?",
-          "a": "No. It's an estimate from a sample rate and the numbers you enter. A preapproval comes after Brian reviews your application, credit, income, and assets."
+          "a": "No. It's an estimate from Freddie Mac's weekly average rate and the numbers you enter. A preapproval comes after Brian reviews your application, credit, income, and assets."
         }
       ],
       "image": "https://finehomeloan.com/og-image.jpg",
       "icon": "https://finehomeloan.com/apple-touch-icon.png",
-      "hash": "bc443ae8b754b7ddf4047d02ec7162f5b82ad1e5",
-      "lastmod": "2026-11-27",
+      "hash": "aa4dea4bf9bafd3b326871ad35a63042f745bd09",
+      "lastmod": "2026-11-28",
       "first_seen": "2026-11-28T01:42:01-06:00",
-      "last_changed": "2026-11-28T01:42:01-06:00"
+      "last_changed": "2026-11-29T07:19:27-06:00"
     },
     "https://finehomeloan.com/home-buyer-readiness.html": {
       "url": "https://finehomeloan.com/home-buyer-readiness.html",
@@ -5697,8 +5730,14 @@
           "p": [
             "No. It asks for estimates only. A credit check happens only if you later start the secure application.",
             "It weighs five things lenders look at: your credit range, your monthly debts compared with your income, your savings compared with the cash a purchase in your price range usually takes, your work history, and any recent credit events. It's a guide for your next steps, not a loan decision.",
-            "The low end keeps housing near 28% of your gross income and all debts near 36%. The high end uses the loan program's standard guideline. Both use a sample interest rate, typical Gulf Coast property taxes, and $3,600 a year for homeowners and wind insurance. The How Much House Can I Afford calculator on this site lets you change every assumption.",
+            "The low end keeps housing near 28% of your gross income and all debts near 36%. The high end uses the loan program's standard guideline. Both use Freddie Mac's weekly average interest rate, typical Gulf Coast property taxes, and $3,600 a year for homeowners and wind insurance. The How Much House Can I Afford calculator on this site lets you change every assumption.",
             "Brian reviews them and contacts you, normally within one business day, to confirm your numbers and answer your questions. It isn't an application."
+          ]
+        },
+        {
+          "h": "Down payment examples",
+          "p": [
+            "Examples for a $300,000 home with a 30-year fixed loan at 7.21%, Freddie Mac’s 30-year average for the week of November 25, 2026 (estimated APR 7.585%, the rate plus 0.375%). Payments include principal, interest, and mortgage insurance or program fees, but not property taxes, homeowners insurance, or HOA dues, so the actual payment will be higher. These are estimates, not a quote: your rate may be higher or lower, and eligibility depends on credit, income, property, and loan program."
           ]
         }
       ],
@@ -5713,7 +5752,7 @@
         },
         {
           "q": "How is the price range estimated?",
-          "a": "The low end keeps housing near 28% of your gross income and all debts near 36%. The high end uses the loan program's standard guideline. Both use a sample interest rate, typical Gulf Coast property taxes, and $3,600 a year for homeowners and wind insurance. The How Much House Can I Afford calculator on this site lets you change every assumption."
+          "a": "The low end keeps housing near 28% of your gross income and all debts near 36%. The high end uses the loan program's standard guideline. Both use Freddie Mac's weekly average interest rate, typical Gulf Coast property taxes, and $3,600 a year for homeowners and wind insurance. The How Much House Can I Afford calculator on this site lets you change every assumption."
         },
         {
           "q": "What happens after I send my answers?",
@@ -5722,10 +5761,10 @@
       ],
       "image": "https://finehomeloan.com/og-image.jpg",
       "icon": "https://finehomeloan.com/apple-touch-icon.png",
-      "hash": "bbe48a3ea3daa5edc8b9a9e23dc985757822e326",
-      "lastmod": "2026-11-27",
+      "hash": "b1c501c4f5f80de1049407e43dcc841710a86129",
+      "lastmod": "2026-11-28",
       "first_seen": "2026-11-28T01:42:01-06:00",
-      "last_changed": "2026-11-28T01:42:01-06:00"
+      "last_changed": "2026-11-29T07:19:27-06:00"
     }
   },
   "fresh": [
@@ -5740,30 +5779,35 @@
       "at": "2026-11-25T03:50:01-06:00"
     },
     {
-      "url": "https://finehomeloan.com/homebuyer-classes.html",
-      "kind": "new",
-      "at": "2026-11-27T17:26:42-06:00"
-    },
-    {
-      "url": "https://finehomeloan.com/va-loan-payment-worksheet.html",
-      "kind": "new",
-      "at": "2026-11-28T01:42:01-06:00"
-    },
-    {
       "url": "https://finehomeloan.com/calculator.html",
       "kind": "updated",
       "at": "2026-11-28T01:42:01-06:00"
     },
     {
+      "url": "https://finehomeloan.com/do-you-need-20-percent-down.html",
+      "kind": "updated",
+      "at": "2026-11-29T07:19:27-06:00"
+    },
+    {
+      "url": "https://finehomeloan.com/va-loan-payment-worksheet.html",
+      "kind": "updated",
+      "at": "2026-11-29T07:19:27-06:00"
+    },
+    {
       "url": "https://finehomeloan.com/how-much-house-can-i-afford.html",
-      "kind": "new",
-      "at": "2026-11-28T01:42:01-06:00"
+      "kind": "updated",
+      "at": "2026-11-29T07:19:27-06:00"
+    },
+    {
+      "url": "https://finehomeloan.com/homebuyer-classes.html",
+      "kind": "updated",
+      "at": "2026-11-29T07:19:27-06:00"
     },
     {
       "url": "https://finehomeloan.com/home-buyer-readiness.html",
-      "kind": "new",
-      "at": "2026-11-28T01:42:01-06:00"
+      "kind": "updated",
+      "at": "2026-11-29T07:19:27-06:00"
     }
   ],
-  "crawled_at": "2026-11-28T21:43:28-06:00"
+  "crawled_at": "2026-11-29T07:19:27-06:00"
 }
