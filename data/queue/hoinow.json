@@ -931,5 +931,67 @@
       "square": "data/images/hoinow/hoinow-20261212-0900.png",
       "pin": "data/images/hoinow/hoinow-20261212-0900-pin.png"
     }
+  },
+  {
+    "id": "hoinow-20261214-0930",
+    "brand": "hoinow",
+    "slot": "2026-12-14T09:30:00-06:00",
+    "kind": "season",
+    "source_key": "season|holiday-travel|2026",
+    "variant": 0,
+    "hook": "",
+    "headline": "Driving for the holidays?",
+    "body": "Check your tires, pack a phone charger and keep your insurance card handy. Safe travels from our family to yours.",
+    "url": "https://www.hoinow.com/auto-insurance.html",
+    "label": "Holiday travel",
+    "slides": [],
+    "photo": "https://www.hoinow.com/images/auto-boat.jpg",
+    "cta": "Get a free quote",
+    "hashtags": [
+      "#MobileBay",
+      "#GulfCoast",
+      "#FairhopeAL",
+      "#BaldwinCounty",
+      "#InsuranceTips"
+    ],
+    "created_at": "2026-11-30T09:20:38-06:00",
+    "created_run": "46449164388",
+    "results": {},
+    "status": "approved",
+    "captions": {
+      "facebook": {
+        "text": "\n\nDriving for the holidays?\n\nCheck your tires, pack a phone charger and keep your insurance card handy. Safe travels from our family to yours.\n\nGet a free quote: https://www.hoinow.com/auto-insurance.html\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#MobileBay #GulfCoast #FairhopeAL",
+        "first_comment": "Get a free quote: https://www.hoinow.com/auto-insurance.html"
+      },
+      "instagram": {
+        "text": "\n\nDriving for the holidays?\n\nCheck your tires, pack a phone charger and keep your insurance card handy. Safe travels from our family to yours.\n\nLink in bio, or visit hoinow.com\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n.\n#MobileBay #GulfCoast #FairhopeAL #BaldwinCounty #InsuranceTips",
+        "first_comment": "Get a free quote: https://www.hoinow.com/auto-insurance.html"
+      },
+      "linkedin": {
+        "text": "Driving for the holidays?\n\nCheck your tires, pack a phone charger and keep your insurance card handy. Safe travels from our family to yours.\n\nGet a free quote: https://www.hoinow.com/auto-insurance.html\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#MobileBay #GulfCoast #FairhopeAL"
+      },
+      "google_business": {
+        "text": "Driving for the holidays?\n\nCheck your tires, pack a phone charger and keep your insurance card handy. Safe travels from our family to yours.\n\nCoverage is subject to policy terms, conditions and underwriting approval.",
+        "button": "LEARN_MORE",
+        "link": "https://www.hoinow.com/auto-insurance.html"
+      },
+      "pinterest": {
+        "title": "Driving for the holidays?",
+        "text": "Check your tires, pack a phone charger and keep your insurance card handy. Safe travels from our family to yours. Alabama Coastal Insurance, Fairhope, AL. Coverage is subject to policy terms, conditions and underwriting approval.",
+        "link": "https://www.hoinow.com/auto-insurance.html"
+      },
+      "threads": {
+        "text": "Driving for the holidays? Check your tires, pack a phone charger and keep your insurance card handy. Safe travels from our family to yours.\n\nCoverage is subject to policy terms, conditions and underwriting approval.",
+        "first_comment": "Get a free quote: https://www.hoinow.com/auto-insurance.html"
+      },
+      "bluesky": {
+        "text": "Driving for the holidays?. Check your tires, pack a phone charger and keep your insurance card handy. Safe travels from our family to yours.\nhttps://www.hoinow.com/auto-insurance.html\nCoverage is subject to policy terms, conditions and underwriting approval.",
+        "link": "https://www.hoinow.com/auto-insurance.html"
+      }
+    },
+    "images": {
+      "square": "data/images/hoinow/hoinow-20261214-0930.png",
+      "pin": "data/images/hoinow/hoinow-20261214-0930-pin.png"
+    }
   }
 ]

@@ -2279,7 +2279,7 @@
     "https://finehomeloan.com/gulf-coast-property-taxes.html": {
       "url": "https://finehomeloan.com/gulf-coast-property-taxes.html",
       "title": "Baldwin vs. Escambia County Property Taxes (2026)",
-      "description": "Property taxes on a $400,000 home in Fairhope, Daphne, Gulf Shores, Orange Beach, and Pensacola, for primary homes, second homes, and rentals, using official millage rates.",
+      "description": "Property taxes on a $400,000 home in Fairhope, Daphne, Gulf Shores, Orange Beach, and Pensacola as a primary home, second home, or rental, using official rates.",
       "h1": "Property taxes in Baldwin County vs. Escambia County",
       "sections": [
         {
@@ -2287,7 +2287,13 @@
           "p": [
             "Home / Gulf Coast mortgages / Property taxes: Baldwin vs. Escambia",
             "What a home on each side of the state line pays in property tax, for a home you live in, a second home, and a rental, using official millage rates.",
-            "Written and reviewed by Brian Lehmann, NMLS #369470, loan officer since 2010 · Updated November 21, 2026 · 7-minute read",
+            "Written and reviewed by Brian Lehmann, NMLS #369470, loan officer since 2010 · Updated November 29, 2026 · 8-minute read"
+          ]
+        },
+        {
+          "h": "What to watch for on the Gulf Coast",
+          "p": [
+            "The tax bill on a listing is the seller’s bill, not yours. In Florida the assessed value resets after a sale and the seller’s homestead exemption doesn’t transfer, and in both states renting the home out changes how it’s taxed. Brian estimates the bill on your purchase price and how you’ll use the home before you make an offer.",
             "Alabama taxes a home you live in, or a second home you don't rent out, on 10% of appraised value and a rental on 20%, then applies local millage. Only a home you live in gets the homestead exemption.",
             "Florida taxes the full taxable value; a homestead exemption of up to $50,000 lowers it (more from 2027 under Amendment 3), and Save Our Homes caps yearly increases at 3% or inflation.",
             "Florida resets assessed value after a sale, so budget on the purchase price, not the seller's tax bill.",
@@ -2362,6 +2368,12 @@
           ]
         },
         {
+          "h": "Flood insurance outside a flood zone",
+          "p": [
+            "When a mortgage requires flood insurance, why homeowners policies don't cover floods, and when to start a policy."
+          ]
+        },
+        {
           "h": "Baldwin County guide",
           "p": [
             "Loan limits, property tax by city, the homestead exemption, and wind coverage."
@@ -2383,6 +2395,12 @@
           "h": "Want the numbers for a specific home?",
           "p": [
             "Text the address and Brian will estimate taxes, insurance, and the full monthly payment with you."
+          ]
+        },
+        {
+          "h": "Down payment examples",
+          "p": [
+            "Examples for a $300,000 home with a 30-year fixed loan at 7.21%, Freddie Mac’s 30-year average for the week of November 25, 2026 (estimated APR 7.585%, the rate plus 0.375%). Payments include principal, interest, and mortgage insurance or program fees, but not property taxes, homeowners insurance, or HOA dues, so the actual payment will be higher. These are estimates, not a quote: your rate may be higher or lower, and eligibility depends on credit, income, property, and loan program."
           ]
         },
         {
@@ -2422,10 +2440,10 @@
       ],
       "image": "https://finehomeloan.com/og-image.jpg",
       "icon": "https://finehomeloan.com/apple-touch-icon.png",
-      "hash": "e7f65bfca2941e21da036e316a78d26b1f8820b0",
-      "lastmod": "2026-11-21",
+      "hash": "9e7018701ef7b959117b7b5ea0d6a7f9ea2b0562",
+      "lastmod": "2026-11-29",
       "first_seen": "2026-11-21T15:55:17-06:00",
-      "last_changed": "2026-11-21T20:12:56-06:00"
+      "last_changed": "2026-11-30T09:20:44-06:00"
     },
     "https://finehomeloan.com/florida-amendment-3-homestead.html": {
       "url": "https://finehomeloan.com/florida-amendment-3-homestead.html",
@@ -5807,7 +5825,12 @@
       "url": "https://finehomeloan.com/home-buyer-readiness.html",
       "kind": "updated",
       "at": "2026-11-29T07:19:27-06:00"
+    },
+    {
+      "url": "https://finehomeloan.com/gulf-coast-property-taxes.html",
+      "kind": "updated",
+      "at": "2026-11-30T09:20:44-06:00"
     }
   ],
-  "crawled_at": "2026-11-29T21:25:03-06:00"
+  "crawled_at": "2026-11-30T09:20:44-06:00"
 }
