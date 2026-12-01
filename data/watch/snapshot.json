@@ -43,8 +43,8 @@
       "your socialsdone for the week",
       "your week of posts"
     ],
-    "hash": "fa17d5e95fd37e81b730502f79cd15f6e140bb1c",
-    "checked": "2026-11-24"
+    "hash": "bba5559b8d30f32c15bfa06635cb034100bde0e5",
+    "checked": "2026-12-01"
   },
   "https://www.mymarky.ai/pricing": {
     "lines": [
@@ -54,8 +54,8 @@
       "questions and answers",
       "try any plan free for 14 days"
     ],
-    "hash": "7c750aed34756af7acdd1a43f4616344b21fe50d",
-    "checked": "2026-11-24"
+    "hash": "ed4c09b65f3a8e18c04882e413ccb2a0ec029380",
+    "checked": "2026-12-01"
   },
   "https://www.mymarky.ai/features/generate": {
     "lines": [
@@ -74,8 +74,8 @@
       "we analyze your business",
       "we create onbrand copy and designs"
     ],
-    "hash": "6ecb736f60a8e38217c294694070095a93790716",
-    "checked": "2026-11-24"
+    "hash": "cf530104c9e0442f845c5e4858729995e3924dec",
+    "checked": "2026-12-01"
   },
   "https://www.mymarky.ai/agents": {
     "lines": [
@@ -102,11 +102,12 @@
       "use marky from your own code",
       "when the marky connector appears click connect and allow"
     ],
-    "hash": "2fe4d0c9a8cb0e0612f4df1b3f961efd10ee093f",
-    "checked": "2026-11-24"
+    "hash": "bb5833033a05287568e52c8380d0d9b8d7c85b46",
+    "checked": "2026-12-01"
   },
   "https://www.mymarky.ai/blog": {
     "lines": [
+      "add a slide to your carousel in one tap",
       "best social media tools for accountants and bookkeepers 2026",
       "best social media tools for cleaning businesses 2026",
       "best social media tools for consultants 2026",
@@ -125,9 +126,11 @@
       "features",
       "five social media posts that sound like you not a sales pitch",
       "fix a post picture yourself change the words photo and colors",
+      "fix a typo in your video without starting over",
       "from scheduler to strategic engine the evolution of social media management platforms for agencies",
       "get instant answers to any product question  right inside the app",
       "get marky on your iphone",
+      "get your photo to sit right in your post",
       "getting started with offline agent evals",
       "how often should a small business post on facebook",
       "how to batch a month of social media posts in one hour",
@@ -137,6 +140,7 @@
       "how to price your services",
       "how to use ai on social media without losing your personal touch",
       "industries",
+      "make one post in about a minute",
       "marky vs ai image generators control and brand consistency",
       "marky vs blaze ai organic social vs full marketing automation",
       "marky vs buffer schedulingonly vs posts made for you",
@@ -149,8 +153,13 @@
       "marky vs repurposeio content creation vs crossplatform reposting",
       "marky vs sintra ai purposebuilt social vs ai workforce",
       "most teams talk about content pillars very few use them daily",
+      "move and recolor the box behind your headline",
       "november releases better posts the iphone app and more",
+      "only get the post layouts you like",
+      "pick a carousel style that fits your business",
       "pick a goal and watch your posting add up",
+      "remove the background from your photo",
+      "say more in one short video five slides over your clip",
       "schedule social posts from your own code marky for typescript python and n8n",
       "schedule your whole week of posts in one tap",
       "see what all your posts added up to",
@@ -164,14 +173,16 @@
       "what to post on google business profile and how often",
       "what to post on social media for a home service business",
       "whats new captions that sound like you and more",
+      "whats new choose how long your post moves and see what each post reached",
+      "whats new more of your own photos dismiss and your real follower count",
       "whats new review posts faster and your library fills itself",
       "whats new your photos first easier editing and results",
       "where are markys customers coming from",
       "your posts can now move",
       "your real website photos are back in your posts"
     ],
-    "hash": "03e438f9d8abecab1af7e490c6611eb2461629f7",
-    "checked": "2026-11-24"
+    "hash": "371f6c3138d825e3916775342c3385a74a297e22",
+    "checked": "2026-12-01"
   },
   "https://socialbee.com/features/": {
     "lines": [
@@ -241,8 +252,8 @@
       "workspaces",
       "zapier"
     ],
-    "hash": "32503a2d2297b638742aba5536c38ffdd898506a",
-    "checked": "2026-11-24"
+    "hash": "69a9b818b136dd0ac45ca46abce07a8720dbe6f2",
+    "checked": "2026-12-01"
   },
   "https://socialbee.com/pricing/": {
     "lines": [
@@ -364,8 +375,8 @@
       "youtube channels",
       "youtube comments"
     ],
-    "hash": "862a5fa714f24f825b59b36e5b8f38c534a00e7e",
-    "checked": "2026-11-24"
+    "hash": "d35faf2ca192b89100ee0244fc361a6e6eef972c",
+    "checked": "2026-12-01"
   },
   "https://publer.com/features": {
     "lines": [
@@ -389,8 +400,8 @@
       "streamline your socialmedia  get real results",
       "why choose publer"
     ],
-    "hash": "4885075fb6b5f922353f600a8b8487de34f52226",
-    "checked": "2026-11-24"
+    "hash": "81035beee21a2bc9c0c82b5ac316825183b64e1b",
+    "checked": "2026-12-01"
   },
   "https://publer.com/plans": {
     "lines": [
@@ -408,23 +419,23 @@
       "professional",
       "what they say about publer"
     ],
-    "hash": "abc0504aae941d8e250fb18910496c3d99b932b2",
-    "checked": "2026-11-24"
+    "hash": "0505967a407177b201a0f2b1544b12f52a72034a",
+    "checked": "2026-12-01"
   },
   "https://www.feedhive.com/pricing": {
     "lines": [
       "10 social accounts",
       "100 social accounts",
       "100 workspaces",
-      "100k ai credits per month200k ai credits per month",
+      "100k ai credits per month",
       "100k automation runs  month",
-      "10k ai credits per month20k ai credits per month",
+      "10k ai credits per month",
       "10k automation runs  month",
       "14day future scheduling",
       "15 post templates",
       "200day history",
       "20day history",
-      "25k ai credits per month5k ai credits per month",
+      "25k ai credits per month",
       "2k automation runs  month",
       "30 scheduled posts",
       "4 social accounts",
@@ -434,7 +445,7 @@
       "500 automation runs  month",
       "500 scheduled posts",
       "500 social accounts",
-      "50k ai credits per month100k ai credits per month",
+      "50k ai credits per month",
       "60day future scheduling",
       "advanced",
       "agency",
@@ -519,8 +530,8 @@
       "youtube channel name generator",
       "youtube shorts scheduler"
     ],
-    "hash": "f741673746c06be07978f41235745fab29c7d19d",
-    "checked": "2026-11-24"
+    "hash": "4a00263c188e34d14d59576ec6c7a61de9e9990f",
+    "checked": "2026-12-01"
   },
   "https://metricool.com/pricing/": {
     "lines": [
@@ -610,6 +621,8 @@
       "metricool integration in your business",
       "metricool mcp",
       "metricool mega tutorial",
+      "metricool x chatgpt",
+      "metricool x claude",
       "metrischoolcoursesmetricool expert certification",
       "monthly",
       "multiple linkinbio",
@@ -668,8 +681,8 @@
       "youtube",
       "youtube ads bootcamp"
     ],
-    "hash": "a22e4694520a3523f46dfaa7611f710eb3513655",
-    "checked": "2026-11-24"
+    "hash": "3375d4226647281d67d48efa3d479ea3bcfccab5",
+    "checked": "2026-12-01"
   },
   "https://predis.ai/pricing/": {
     "lines": [
@@ -744,16 +757,18 @@
       "youtube ads",
       "youtube shorts maker"
     ],
-    "hash": "5daa5e39f97fec886420458c4f266ae421d3fab0",
-    "checked": "2026-11-24"
+    "hash": "50f8902b98525c922747871ace0dc5a7f47dc1e3",
+    "checked": "2026-12-01"
   },
   "https://www.ocoya.com/pricing": {
     "lines": [
       "agency",
       "airtable",
+      "all ai agents",
       "all alternatives",
       "all comparisons",
       "alternatives",
+      "any agent",
       "api",
       "bio pagesnew",
       "blog",
@@ -761,11 +776,19 @@
       "brand",
       "buffer alternatives",
       "campaigns",
+      "chatgpt",
+      "claude",
+      "claude code",
+      "claude cowork",
+      "cline",
+      "codex",
       "compare",
       "consumer information",
       "contact",
       "cookie policy",
+      "cursor",
       "custom",
+      "deepseek harness",
       "design studio",
       "devto",
       "discord",
@@ -775,17 +798,26 @@
       "faq",
       "framer",
       "gdpr",
+      "gemini cli",
       "get paid",
       "google business",
+      "goose",
+      "grok build",
       "help center",
+      "hermes agent",
       "hootsuite alternatives",
       "instagram",
       "kick",
+      "kimi code cli",
+      "kiro",
       "later alternatives",
       "linkedin",
+      "manus",
       "mastodon",
       "mcpnew",
       "metricool alternatives",
+      "n8n",
+      "nanoclaw",
       "need more than agency",
       "notion",
       "ocoya vs buffer",
@@ -794,6 +826,10 @@
       "ocoya vs metricool",
       "ocoya vs publer",
       "ocoya vs sprout social",
+      "openclaw",
+      "opencode",
+      "paperclip",
+      "perplexity computer",
       "pinterest",
       "pricing",
       "privacy policy",
@@ -812,15 +848,19 @@
       "tiktok",
       "tumblr",
       "twitch",
+      "vs code",
+      "warp",
       "webflow",
       "whop",
+      "windsurf",
       "wix",
       "wordpress",
       "workflows",
       "x twitter",
-      "youtube shorts"
+      "youtube shorts",
+      "zed"
     ],
-    "hash": "8f7fe41dda6b893ddde9f6af1328dd5a4471a1dd",
-    "checked": "2026-11-24"
+    "hash": "1f7c2827292419118ac26b43c2d94feb95e57667",
+    "checked": "2026-12-01"
   }
 }
