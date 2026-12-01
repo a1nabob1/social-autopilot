@@ -452,8 +452,45 @@
     ],
     "created_at": "2026-11-21T15:57:49-06:00",
     "created_run": "local",
-    "results": {},
-    "status": "approved",
+    "results": {
+      "facebook": {
+        "ok": true,
+        "at": "2026-12-01T00:49:45-06:00",
+        "id": "271404122715603_122340016454241570",
+        "url": "https://facebook.com/271404122715603_122340016454241570"
+      },
+      "instagram": {
+        "ok": true,
+        "at": "2026-12-01T00:49:45-06:00",
+        "id": "17985621741132227"
+      },
+      "linkedin": {
+        "ok": false,
+        "error": "HTTP 426: {\"status\":426,\"code\":\"NONEXISTENT_VERSION\",\"message\":\"Requested version 20251001 is not active\"}",
+        "tries": 1
+      },
+      "google_business": {
+        "ok": true,
+        "at": "2026-12-01T00:49:45-06:00",
+        "id": "accounts/116630076916804296223/locations/3382556625749187231/localPosts/6431249968726309648",
+        "url": "https://local.google.com/place?id=16041819280257758456&use=posts&lpsid=CAIQACoeChxtc3BfaDpsZVlMaFZ4bTMxMW95UjduVzBPMXNn"
+      },
+      "pinterest": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "threads": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "bluesky": {
+        "ok": true,
+        "at": "2026-12-01T00:49:45-06:00",
+        "id": "at://did:plc:3cub66ckkxycxjkjerkghmuy/app.bsky.feed.post/3n3lnsxxhbb2q",
+        "url": "https://bsky.app/profile/a1nabob.bsky.social/post/3n3lnsxxhbb2q"
+      }
+    },
+    "status": "partial",
     "captions": {
       "facebook": {
         "text": "Your questions, answered\n\nGulf Shores condo insurance for Orange Beach and Baldwin County owners\n\nGulf Shores condo insurance, explained: how an HO-6 fits the HOA master policy, loss assessment, flood, wind and rentals in Orange Beach and Baldwin County.\n\n- What is HO-6 insurance?\n- Does the HOA master policy cover my condo unit?\n- What is loss assessment coverage on a condo policy?\n- Do I need flood insurance for a Gulf Shores or Orange Beach condo?\n- What affects the cost of condo insurance in Gulf Shores?\n\nGet a free quote: https://www.hoinow.com/condo-insurance.html\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#GulfCoast #FloodInsurance #FairhopeAL",
@@ -496,7 +533,10 @@
         "data/images/hoinow/hoinow-20261130-0930-5.png",
         "data/images/hoinow/hoinow-20261130-0930-6.png"
       ]
-    }
+    },
+    "posted_at": "2026-12-01T00:49:45-06:00",
+    "counted": true,
+    "engagement": 2
   },
   {
     "id": "hoinow-20261202-1200",
