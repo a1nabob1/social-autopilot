@@ -467,7 +467,7 @@
       "linkedin": {
         "ok": false,
         "error": "HTTP 426: {\"status\":426,\"code\":\"NONEXISTENT_VERSION\",\"message\":\"Requested version 20251001 is not active\"}",
-        "tries": 2
+        "tries": 3
       },
       "google_business": {
         "ok": true,
@@ -490,7 +490,7 @@
         "url": "https://bsky.app/profile/a1nabob.bsky.social/post/3n3lnsxxhbb2q"
       }
     },
-    "status": "partial",
+    "status": "posted",
     "captions": {
       "facebook": {
         "text": "Your questions, answered\n\nGulf Shores condo insurance for Orange Beach and Baldwin County owners\n\nGulf Shores condo insurance, explained: how an HO-6 fits the HOA master policy, loss assessment, flood, wind and rentals in Orange Beach and Baldwin County.\n\n- What is HO-6 insurance?\n- Does the HOA master policy cover my condo unit?\n- What is loss assessment coverage on a condo policy?\n- Do I need flood insurance for a Gulf Shores or Orange Beach condo?\n- What affects the cost of condo insurance in Gulf Shores?\n\nGet a free quote: https://www.hoinow.com/condo-insurance.html\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#GulfCoast #FloodInsurance #FairhopeAL",
@@ -534,7 +534,7 @@
         "data/images/hoinow/hoinow-20261130-0930-6.png"
       ]
     },
-    "posted_at": "2026-12-01T22:24:19-06:00",
+    "posted_at": "2026-12-02T22:57:06-06:00",
     "counted": true,
     "engagement": 2
   },
@@ -562,8 +562,45 @@
     ],
     "created_at": "2026-11-21T15:57:51-06:00",
     "created_run": "local",
-    "results": {},
-    "status": "approved",
+    "results": {
+      "facebook": {
+        "ok": true,
+        "at": "2026-12-02T22:57:06-06:00",
+        "id": "271404122715603_122340547136241570",
+        "url": "https://facebook.com/271404122715603_122340547136241570"
+      },
+      "instagram": {
+        "ok": true,
+        "at": "2026-12-02T22:57:06-06:00",
+        "id": "18126906799730861"
+      },
+      "linkedin": {
+        "ok": false,
+        "error": "HTTP 426: {\"status\":426,\"code\":\"NONEXISTENT_VERSION\",\"message\":\"Requested version 20251001 is not active\"}",
+        "tries": 1
+      },
+      "google_business": {
+        "ok": true,
+        "at": "2026-12-02T22:57:06-06:00",
+        "id": "accounts/116630076916804296223/locations/3382556625749187231/localPosts/5025111889942212920",
+        "url": "https://local.google.com/place?id=16041819280257758456&use=posts&lpsid=CAIQACoeChxtc3BfaDpnVXcwTVF2aVQ1QmdSelpsaWg2Q0F3"
+      },
+      "pinterest": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "threads": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "bluesky": {
+        "ok": true,
+        "at": "2026-12-02T22:57:06-06:00",
+        "id": "at://did:plc:3cub66ckkxycxjkjerkghmuy/app.bsky.feed.post/3n3qigjywmy2r",
+        "url": "https://bsky.app/profile/a1nabob.bsky.social/post/3n3qigjywmy2r"
+      }
+    },
+    "status": "partial",
     "captions": {
       "facebook": {
         "text": "Local know-how for Fairhope, AL:\n\nHome, flood and auto insurance in Daphne, Alabama\n\nHome, flood and auto insurance for Daphne, Alabama from a licensed local agent in nearby Fairhope. Bayfront, established and new homes. Call (251) 929-8093.\n\nGet a free quote: https://www.hoinow.com/daphne-al-insurance.html\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#FloodInsurance #HomeInsurance #BaldwinCounty",
@@ -598,7 +635,10 @@
     "images": {
       "square": "data/images/hoinow/hoinow-20261202-1200.png",
       "pin": "data/images/hoinow/hoinow-20261202-1200-pin.png"
-    }
+    },
+    "posted_at": "2026-12-02T22:57:06-06:00",
+    "counted": true,
+    "engagement": 2
   },
   {
     "id": "hoinow-20261204-1000",
@@ -1032,6 +1072,68 @@
     "images": {
       "square": "data/images/hoinow/hoinow-20261214-0930.png",
       "pin": "data/images/hoinow/hoinow-20261214-0930-pin.png"
+    }
+  },
+  {
+    "id": "hoinow-20261216-1200",
+    "brand": "hoinow",
+    "slot": "2026-12-16T12:00:00-06:00",
+    "kind": "tip",
+    "source_key": "tip|https://www.hoinow.com/condo-insurance.html|Wind near the Gulf",
+    "variant": 0,
+    "hook": "Save this for later:",
+    "headline": "Wind near the Gulf",
+    "body": "In some coastal buildings, wind is excluded from the master policy or the unit policy. It is then written separately, sometimes through the Alabama Insurance Underwriting Association. Ask how wind is handled at both the building and the unit level.",
+    "url": "https://www.hoinow.com/condo-insurance.html",
+    "label": "TIP",
+    "slides": [],
+    "photo": "https://www.hoinow.com/images/storm-shutters.jpg",
+    "cta": "Get a free quote",
+    "hashtags": [
+      "#FairhopeAL",
+      "#HomeInsurance",
+      "#GulfCoast",
+      "#InsuranceTips",
+      "#MobileBay"
+    ],
+    "created_at": "2026-12-02T22:57:04-06:00",
+    "created_run": "47038963583",
+    "results": {},
+    "status": "approved",
+    "captions": {
+      "facebook": {
+        "text": "Save this for later:\n\nWind near the Gulf\n\nIn some coastal buildings, wind is excluded from the master policy or the unit policy. It is then written separately, sometimes through the Alabama Insurance Underwriting Association. Ask how wind is handled at both the building and the unit level.\n\nGet a free quote: https://www.hoinow.com/condo-insurance.html\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#FairhopeAL #HomeInsurance #GulfCoast",
+        "first_comment": "Get a free quote: https://www.hoinow.com/condo-insurance.html"
+      },
+      "instagram": {
+        "text": "Save this for later:\n\nWind near the Gulf\n\nIn some coastal buildings, wind is excluded from the master policy or the unit policy. It is then written separately, sometimes through the Alabama Insurance Underwriting Association. Ask how wind is handled at both the building and the unit level.\n\nLink in bio, or visit hoinow.com\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n.\n#FairhopeAL #HomeInsurance #GulfCoast #InsuranceTips #MobileBay",
+        "first_comment": "Get a free quote: https://www.hoinow.com/condo-insurance.html"
+      },
+      "linkedin": {
+        "text": "Wind near the Gulf\n\nIn some coastal buildings, wind is excluded from the master policy or the unit policy. It is then written separately, sometimes through the Alabama Insurance Underwriting Association. Ask how wind is handled at both the building and the unit level.\n\nGet a free quote: https://www.hoinow.com/condo-insurance.html\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#FairhopeAL #HomeInsurance #GulfCoast"
+      },
+      "google_business": {
+        "text": "Wind near the Gulf\n\nIn some coastal buildings, wind is excluded from the master policy or the unit policy. It is then written separately, sometimes through the Alabama Insurance Underwriting Association. Ask how wind is handled at both the building and the unit level.\n\nCoverage is subject to policy terms, conditions and underwriting approval.",
+        "button": "LEARN_MORE",
+        "link": "https://www.hoinow.com/condo-insurance.html"
+      },
+      "pinterest": {
+        "title": "Wind near the Gulf",
+        "text": "In some coastal buildings, wind is excluded from the master policy or the unit policy. It is then written separately, sometimes through the Alabama Insurance Underwriting Association. Ask how wind is handled at both the building and the unit level. Alabama Coastal Insurance, Fairhope, AL. Coverage is subject to policy terms, conditions and underwriting approval.",
+        "link": "https://www.hoinow.com/condo-insurance.html"
+      },
+      "threads": {
+        "text": "Wind near the Gulf In some coastal buildings, wind is excluded from the master policy or the unit policy. It is then written separately, sometimes through the Alabama Insurance Underwriting Association. Ask how wind is handled at both the building and the unit level.\n\nCoverage is subject to policy terms, conditions and underwriting approval.",
+        "first_comment": "Get a free quote: https://www.hoinow.com/condo-insurance.html"
+      },
+      "bluesky": {
+        "text": "Wind near the Gulf. In some coastal buildings, wind is excluded from the master policy or the unit policy.\nhttps://www.hoinow.com/condo-insurance.html\nCoverage is subject to policy terms, conditions and underwriting approval.",
+        "link": "https://www.hoinow.com/condo-insurance.html"
+      }
+    },
+    "images": {
+      "square": "data/images/hoinow/hoinow-20261216-1200.png",
+      "pin": "data/images/hoinow/hoinow-20261216-1200-pin.png"
     }
   }
 ]
