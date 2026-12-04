@@ -107,10 +107,16 @@ def linkedin(post, brand, cap):
         raise Skip("not connected")
     if not author:
         author = linkedin_person(token)[0]
-    h = {"Authorization": f"Bearer {token}", "LinkedIn-Version": os.environ.get("LINKEDIN_VERSION", "202510"),
-         "X-Restli-Protocol-Version": "2.0.0", "Content-Type": "application/json"}
-    init = _check(http().post("https://api.linkedin.com/rest/images?action=initializeUpload", headers=h,
-                              json={"initializeUploadRequest": {"owner": author}}, timeout=30))["value"]
+    h = {"Authorization": f"Bearer {token}", "X-Restli-Protocol-Version": "2.0.0", "Content-Type": "application/json"}
+    # LinkedIn retires each monthly API version after about a year, so a fixed version stops working.
+    # Try LINKEDIN_VERSION if set, then recent months, newest first, until LinkedIn accepts one.
+    for version in _li_versions():
+        h["LinkedIn-Version"] = version
+        r = http().post("https://api.linkedin.com/rest/images?action=initializeUpload", headers=h,
+                        json={"initializeUploadRequest": {"owner": author}}, timeout=30)
+        if not (r.status_code == 426 and "NONEXISTENT_VERSION" in r.text):
+            break
+    init = _check(r)["value"]
     with open(ROOT / post["images"]["square"], "rb") as fh:
         up = http().put(init["uploadUrl"], data=fh.read(), headers={"Authorization": f"Bearer {token}"}, timeout=120)
     if up.status_code >= 400:
@@ -122,6 +128,18 @@ def linkedin(post, brand, cap):
     r = http().post("https://api.linkedin.com/rest/posts", headers=h, json=body, timeout=60)
     _check(r)
     return {"id": r.headers.get("x-restli-id", "")}
+
+
+def _li_versions():
+    """Versions to try: the LINKEDIN_VERSION override, then last month back through 11 months ago."""
+    out = [os.environ.get("LINKEDIN_VERSION", "").strip()]
+    y, m = now().year, now().month
+    for _ in range(11):
+        m -= 1
+        if m == 0:
+            y, m = y - 1, 12
+        out.append(f"{y}{m:02d}")
+    return [v for v in out if v]
 
 
 def _li_escape(text):
