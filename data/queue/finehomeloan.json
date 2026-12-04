@@ -100,7 +100,7 @@
     },
     "posted_at": "2026-11-25T03:50:03-06:00",
     "counted": true,
-    "engagement": 0
+    "engagement": 2
   },
   {
     "id": "finehomeloan-20261126-1200",
@@ -203,7 +203,7 @@
     },
     "posted_at": "2026-11-27T09:00:20-06:00",
     "counted": true,
-    "engagement": 0
+    "engagement": 2
   },
   {
     "id": "finehomeloan-20261128-1000",
@@ -462,14 +462,14 @@
         "url": "https://facebook.com/248292782043176_1746985140764286"
       },
       "instagram": {
-        "ok": false,
-        "error": "HTTP 400: {\"error\":{\"message\":\"Unsupported post request. Object with ID '17841459519196041' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethod",
-        "tries": 2
+        "ok": true,
+        "at": "2026-12-04T16:00:00-06:00",
+        "id": "18134831854817561"
       },
       "linkedin": {
-        "ok": false,
-        "error": "HTTP 426: {\"status\":426,\"code\":\"NONEXISTENT_VERSION\",\"message\":\"Requested version 20251001 is not active\"}",
-        "tries": 2
+        "ok": true,
+        "at": "2026-12-04T16:00:00-06:00",
+        "id": "urn:li:share:7534738359513055232"
       },
       "google_business": {
         "ok": true,
@@ -493,7 +493,7 @@
         "url": "https://bsky.app/profile/a1nabob.bsky.social/post/3n3t46bzta62r"
       }
     },
-    "status": "partial",
+    "status": "posted",
     "captions": {
       "facebook": {
         "text": "Living in Baldwin County, AL & Escambia County, FL? Read this.\n\nHow do I get a mortgage on a condo on the Gulf Coast?\n\nBuying a condo in Gulf Shores, Orange Beach, Pensacola, or Perdido Key? How condo approval works, warrantable vs. non-warrantable buildings, HOA dues, and Florida's new condo rules.\n\nStart your application: https://finehomeloan.com/buying-a-condo-gulf-coast.html\nCall (251) 616-0005\n\nBrian Lehmann, NMLS #369470 | Weber Mortgage, NMLS #219938 | Equal Housing Opportunity. Not a commitment to lend. All loans subject to credit approval.\n\n#VALoans #BaldwinCounty #PensacolaRealEstate",
@@ -529,9 +529,9 @@
       "square": "data/images/finehomeloan/finehomeloan-20261203-1200.png",
       "pin": "data/images/finehomeloan/finehomeloan-20261203-1200-pin.png"
     },
-    "posted_at": "2026-12-04T08:45:23-06:00",
+    "posted_at": "2026-12-04T16:00:00-06:00",
     "counted": true,
-    "engagement": 0
+    "engagement": 2
   },
   {
     "id": "finehomeloan-20261205-1000",

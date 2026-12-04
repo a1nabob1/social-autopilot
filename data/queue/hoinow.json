@@ -664,8 +664,45 @@
     ],
     "created_at": "2026-11-21T15:57:52-06:00",
     "created_run": "local",
-    "results": {},
-    "status": "approved",
+    "results": {
+      "facebook": {
+        "ok": true,
+        "at": "2026-12-04T15:59:35-06:00",
+        "id": "271404122715603_122340990434241570",
+        "url": "https://facebook.com/271404122715603_122340990434241570"
+      },
+      "instagram": {
+        "ok": true,
+        "at": "2026-12-04T15:59:35-06:00",
+        "id": "18322630444303616"
+      },
+      "linkedin": {
+        "ok": true,
+        "at": "2026-12-04T15:59:35-06:00",
+        "id": "urn:li:share:7534738269834768401"
+      },
+      "google_business": {
+        "ok": true,
+        "at": "2026-12-04T15:59:35-06:00",
+        "id": "accounts/116630076916804296223/locations/3382556625749187231/localPosts/4630215810095397472",
+        "url": "https://local.google.com/place?id=16041819280257758456&use=posts&lpsid=CAIQACoeChxtc3BfaDppdkQzcktlMFBZZGstbjJMM21nWU9n"
+      },
+      "pinterest": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "threads": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "bluesky": {
+        "ok": true,
+        "at": "2026-12-04T15:59:35-06:00",
+        "id": "at://did:plc:3cub66ckkxycxjkjerkghmuy/app.bsky.feed.post/3n3urzmwc6h2i",
+        "url": "https://bsky.app/profile/a1nabob.bsky.social/post/3n3urzmwc6h2i"
+      }
+    },
+    "status": "posted",
     "captions": {
       "facebook": {
         "text": "Wondering about this? You're not alone.\n\nDoes boat insurance cover hurricane damage?\n\nMany boat policies cover named-storm damage, often with a separate named-storm deductible and conditions such as a hurricane plan. Some include or offer help with haul-out costs before a storm. Coverage and conditions vary by carrier, so read the named-storm section of the policy.\n\nGet a free quote: https://www.hoinow.com/boat-insurance.html\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#GulfCoast #FloodInsurance #AlabamaInsurance",
@@ -700,7 +737,10 @@
     "images": {
       "square": "data/images/hoinow/hoinow-20261204-1000.png",
       "pin": "data/images/hoinow/hoinow-20261204-1000-pin.png"
-    }
+    },
+    "posted_at": "2026-12-04T15:59:35-06:00",
+    "counted": true,
+    "engagement": 2
   },
   {
     "id": "hoinow-20261205-0900",
