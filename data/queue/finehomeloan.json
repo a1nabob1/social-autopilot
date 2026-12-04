@@ -361,12 +361,12 @@
       "instagram": {
         "ok": false,
         "error": "HTTP 400: {\"error\":{\"message\":\"Unsupported post request. Object with ID '17841459519196041' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethod",
-        "tries": 2
+        "tries": 3
       },
       "linkedin": {
         "ok": false,
         "error": "HTTP 426: {\"status\":426,\"code\":\"NONEXISTENT_VERSION\",\"message\":\"Requested version 20251001 is not active\"}",
-        "tries": 2
+        "tries": 3
       },
       "google_business": {
         "ok": true,
@@ -390,7 +390,7 @@
         "url": "https://bsky.app/profile/a1nabob.bsky.social/post/3n3nw5pw6ad2p"
       }
     },
-    "status": "partial",
+    "status": "posted",
     "captions": {
       "facebook": {
         "text": "Quick answer to a common question:\n\nCan I switch a second home to a rental later?\n\nYour loan is based on how you plan to use the home when you buy it. Plans can change later, but tell your lender honestly how you intend to use it at the time you apply.\n\nStart your application: https://finehomeloan.com/second-home-you-rent-sometimes.html\nCall (251) 616-0005\n\nBrian Lehmann, NMLS #369470 | Weber Mortgage, NMLS #219938 | Equal Housing Opportunity. Not a commitment to lend. All loans subject to credit approval.\n\n#BaldwinCounty #PensacolaRealEstate #MortgageTips",
@@ -426,7 +426,7 @@
       "square": "data/images/finehomeloan/finehomeloan-20261201-0900.png",
       "pin": "data/images/finehomeloan/finehomeloan-20261201-0900-pin.png"
     },
-    "posted_at": "2026-12-02T22:57:37-06:00",
+    "posted_at": "2026-12-03T23:55:20-06:00",
     "counted": true,
     "engagement": 0
   },
@@ -454,8 +454,46 @@
     ],
     "created_at": "2026-11-21T15:57:58-06:00",
     "created_run": "local",
-    "results": {},
-    "status": "approved",
+    "results": {
+      "facebook": {
+        "ok": true,
+        "at": "2026-12-03T23:55:20-06:00",
+        "id": "248292782043176_1746985140764286",
+        "url": "https://facebook.com/248292782043176_1746985140764286"
+      },
+      "instagram": {
+        "ok": false,
+        "error": "HTTP 400: {\"error\":{\"message\":\"Unsupported post request. Object with ID '17841459519196041' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api\",\"code\":100,\"type\":\"GraphMethod",
+        "tries": 1
+      },
+      "linkedin": {
+        "ok": false,
+        "error": "HTTP 426: {\"status\":426,\"code\":\"NONEXISTENT_VERSION\",\"message\":\"Requested version 20251001 is not active\"}",
+        "tries": 1
+      },
+      "google_business": {
+        "ok": true,
+        "at": "2026-12-03T23:55:20-06:00",
+        "id": "accounts/116630076916804296223/locations/8666255580653191967/localPosts/6080682860521744746",
+        "url": "https://local.google.com/place?id=5567537713766944009&use=posts&lpsid=CAIQACoeChxtc3BfaDpCVWthSjV2QTRvd2V6VVVnQ0ZXOURB"
+      },
+      "pinterest": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "threads": {
+        "ok": true,
+        "at": "2026-12-03T23:55:20-06:00",
+        "id": "18150240925740432"
+      },
+      "bluesky": {
+        "ok": true,
+        "at": "2026-12-03T23:55:20-06:00",
+        "id": "at://did:plc:3cub66ckkxycxjkjerkghmuy/app.bsky.feed.post/3n3t46bzta62r",
+        "url": "https://bsky.app/profile/a1nabob.bsky.social/post/3n3t46bzta62r"
+      }
+    },
+    "status": "partial",
     "captions": {
       "facebook": {
         "text": "Living in Baldwin County, AL & Escambia County, FL? Read this.\n\nHow do I get a mortgage on a condo on the Gulf Coast?\n\nBuying a condo in Gulf Shores, Orange Beach, Pensacola, or Perdido Key? How condo approval works, warrantable vs. non-warrantable buildings, HOA dues, and Florida's new condo rules.\n\nStart your application: https://finehomeloan.com/buying-a-condo-gulf-coast.html\nCall (251) 616-0005\n\nBrian Lehmann, NMLS #369470 | Weber Mortgage, NMLS #219938 | Equal Housing Opportunity. Not a commitment to lend. All loans subject to credit approval.\n\n#VALoans #BaldwinCounty #PensacolaRealEstate",
@@ -490,7 +528,10 @@
     "images": {
       "square": "data/images/finehomeloan/finehomeloan-20261203-1200.png",
       "pin": "data/images/finehomeloan/finehomeloan-20261203-1200-pin.png"
-    }
+    },
+    "posted_at": "2026-12-03T23:55:20-06:00",
+    "counted": true,
+    "engagement": 0
   },
   {
     "id": "finehomeloan-20261205-1000",
@@ -800,6 +841,68 @@
     "images": {
       "square": "data/images/finehomeloan/finehomeloan-20261215-0900.png",
       "pin": "data/images/finehomeloan/finehomeloan-20261215-0900-pin.png"
+    }
+  },
+  {
+    "id": "finehomeloan-20261217-1200",
+    "brand": "finehomeloan",
+    "slot": "2026-12-17T12:00:00-06:00",
+    "kind": "local",
+    "source_key": "local|https://finehomeloan.com/va-loan-gulf-shores-condo.html",
+    "variant": 0,
+    "hook": "For our Baldwin County, AL & Escambia County, FL neighbors:",
+    "headline": "Can I use a VA loan on a Gulf Shores condo?",
+    "body": "Yes, if the condo is your primary residence and the building is VA approved. How VA condo approval, HOA dues, and rentals work in Gulf Shores and Orange Beach.",
+    "url": "https://finehomeloan.com/va-loan-gulf-shores-condo.html",
+    "label": "LOCAL",
+    "slides": [],
+    "photo": "https://finehomeloan.com/og-image.jpg",
+    "cta": "Start your application",
+    "hashtags": [
+      "#FirstTimeHomeBuyer",
+      "#PensacolaRealEstate",
+      "#GulfCoastHomes",
+      "#FairhopeAL",
+      "#HomeLoans"
+    ],
+    "created_at": "2026-12-03T23:55:19-06:00",
+    "created_run": "47277317636",
+    "results": {},
+    "status": "approved",
+    "captions": {
+      "facebook": {
+        "text": "For our Baldwin County, AL & Escambia County, FL neighbors:\n\nCan I use a VA loan on a Gulf Shores condo?\n\nYes, if the condo is your primary residence and the building is VA approved. How VA condo approval, HOA dues, and rentals work in Gulf Shores and Orange Beach.\n\nStart your application: https://finehomeloan.com/va-loan-gulf-shores-condo.html\nCall (251) 616-0005\n\nBrian Lehmann, NMLS #369470 | Weber Mortgage, NMLS #219938 | Equal Housing Opportunity. Not a commitment to lend. All loans subject to credit approval.\n\n#FirstTimeHomeBuyer #PensacolaRealEstate #GulfCoastHomes",
+        "first_comment": "Start your application: https://finehomeloan.com/va-loan-gulf-shores-condo.html"
+      },
+      "instagram": {
+        "text": "For our Baldwin County, AL & Escambia County, FL neighbors:\n\nCan I use a VA loan on a Gulf Shores condo?\n\nYes, if the condo is your primary residence and the building is VA approved. How VA condo approval, HOA dues, and rentals work in Gulf Shores and Orange Beach.\n\nLink in bio, or visit finehomeloan.com\nCall (251) 616-0005\n\nBrian Lehmann, NMLS #369470 | Weber Mortgage, NMLS #219938 | Equal Housing Opportunity. Not a commitment to lend. All loans subject to credit approval.\n.\n#FirstTimeHomeBuyer #PensacolaRealEstate #GulfCoastHomes #FairhopeAL #HomeLoans",
+        "first_comment": "Start your application: https://finehomeloan.com/va-loan-gulf-shores-condo.html"
+      },
+      "linkedin": {
+        "text": "Can I use a VA loan on a Gulf Shores condo?\n\nYes, if the condo is your primary residence and the building is VA approved. How VA condo approval, HOA dues, and rentals work in Gulf Shores and Orange Beach.\n\nStart your application: https://finehomeloan.com/va-loan-gulf-shores-condo.html\n\nBrian Lehmann, NMLS #369470 | Weber Mortgage, NMLS #219938 | Equal Housing Opportunity. Not a commitment to lend. All loans subject to credit approval.\n\n#FirstTimeHomeBuyer #PensacolaRealEstate #GulfCoastHomes"
+      },
+      "google_business": {
+        "text": "Can I use a VA loan on a Gulf Shores condo?\n\nYes, if the condo is your primary residence and the building is VA approved. How VA condo approval, HOA dues, and rentals work in Gulf Shores and Orange Beach.\n\nBrian Lehmann, NMLS #369470 | Weber Mortgage, NMLS #219938 | Equal Housing Opportunity. Not a commitment to lend. All loans subject to credit approval.",
+        "button": "LEARN_MORE",
+        "link": "https://finehomeloan.com/va-loan-gulf-shores-condo.html"
+      },
+      "pinterest": {
+        "title": "Can I use a VA loan on a Gulf Shores condo?",
+        "text": "Yes, if the condo is your primary residence and the building is VA approved. How VA condo approval, HOA dues, and rentals work in Gulf Shores and Orange Beach. Fine Home Loan, Baldwin County, AL & Escambia County, FL. Brian Lehmann NMLS #369470 | Weber Mortgage NMLS #219938 | Equal Housing Opportunity",
+        "link": "https://finehomeloan.com/va-loan-gulf-shores-condo.html"
+      },
+      "threads": {
+        "text": "Can I use a VA loan on a Gulf Shores condo? Yes, if the condo is your primary residence and the building is VA approved. How VA condo approval, HOA dues, and rentals work in Gulf Shores and Orange Beach.\n\nBrian Lehmann NMLS #369470 | Weber Mortgage NMLS #219938 | Equal Housing Opportunity",
+        "first_comment": "Start your application: https://finehomeloan.com/va-loan-gulf-shores-condo.html"
+      },
+      "bluesky": {
+        "text": "Can I use a VA loan on a Gulf Shores condo?. Yes, if the condo is your primary residence and the building is VA approved.\nhttps://finehomeloan.com/va-loan-gulf-shores-condo.html\nBrian Lehmann NMLS #369470 | Weber Mortgage NMLS #219938 | Equal Housing Opportunity",
+        "link": "https://finehomeloan.com/va-loan-gulf-shores-condo.html"
+      }
+    },
+    "images": {
+      "square": "data/images/finehomeloan/finehomeloan-20261217-1200.png",
+      "pin": "data/images/finehomeloan/finehomeloan-20261217-1200-pin.png"
     }
   },
   {
