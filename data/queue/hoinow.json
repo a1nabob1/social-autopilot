@@ -1237,5 +1237,67 @@
       "square": "data/images/hoinow/hoinow-20261218-1000.png",
       "pin": "data/images/hoinow/hoinow-20261218-1000-pin.png"
     }
+  },
+  {
+    "id": "hoinow-20261219-0900",
+    "brand": "hoinow",
+    "slot": "2026-12-19T09:00:00-06:00",
+    "kind": "spotlight",
+    "source_key": "spot|https://www.hoinow.com/moving-to-baldwin-county.html",
+    "variant": 0,
+    "hook": "Start here:",
+    "headline": "Moving to Baldwin County from the Midwest: what buyers look for, and what to",
+    "body": "Moving to Baldwin County from the Midwest? What buyers look for in Fairhope, Daphne and Gulf Shores, and the hurricane, flood and wind coverage to settle first.",
+    "url": "https://www.hoinow.com/moving-to-baldwin-county.html",
+    "label": "GUIDE",
+    "slides": [],
+    "photo": "https://www.hoinow.com/images/storm-shutters.jpg",
+    "cta": "Get a free quote",
+    "hashtags": [
+      "#FairhopeAL",
+      "#AlabamaInsurance",
+      "#HomeInsurance",
+      "#FloodInsurance",
+      "#BaldwinCounty"
+    ],
+    "created_at": "2026-12-05T08:18:32-06:00",
+    "created_run": "47529741085",
+    "results": {},
+    "status": "approved",
+    "captions": {
+      "facebook": {
+        "text": "Start here:\n\nMoving to Baldwin County from the Midwest: what buyers look for, and what to\n\nMoving to Baldwin County from the Midwest? What buyers look for in Fairhope, Daphne and Gulf Shores, and the hurricane, flood and wind coverage to settle first.\n\nGet a free quote: https://www.hoinow.com/moving-to-baldwin-county.html\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#FairhopeAL #AlabamaInsurance #HomeInsurance",
+        "first_comment": "Get a free quote: https://www.hoinow.com/moving-to-baldwin-county.html"
+      },
+      "instagram": {
+        "text": "Start here:\n\nMoving to Baldwin County from the Midwest: what buyers look for, and what to\n\nMoving to Baldwin County from the Midwest? What buyers look for in Fairhope, Daphne and Gulf Shores, and the hurricane, flood and wind coverage to settle first.\n\nLink in bio, or visit hoinow.com\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n.\n#FairhopeAL #AlabamaInsurance #HomeInsurance #FloodInsurance #BaldwinCounty",
+        "first_comment": "Get a free quote: https://www.hoinow.com/moving-to-baldwin-county.html"
+      },
+      "linkedin": {
+        "text": "Moving to Baldwin County from the Midwest: what buyers look for, and what to\n\nMoving to Baldwin County from the Midwest? What buyers look for in Fairhope, Daphne and Gulf Shores, and the hurricane, flood and wind coverage to settle first.\n\nGet a free quote: https://www.hoinow.com/moving-to-baldwin-county.html\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#FairhopeAL #AlabamaInsurance #HomeInsurance"
+      },
+      "google_business": {
+        "text": "Moving to Baldwin County from the Midwest: what buyers look for, and what to\n\nMoving to Baldwin County from the Midwest? What buyers look for in Fairhope, Daphne and Gulf Shores, and the hurricane, flood and wind coverage to settle first.\n\nCoverage is subject to policy terms, conditions and underwriting approval.",
+        "button": "LEARN_MORE",
+        "link": "https://www.hoinow.com/moving-to-baldwin-county.html"
+      },
+      "pinterest": {
+        "title": "Moving to Baldwin County from the Midwest: what buyers look for, and what to",
+        "text": "Moving to Baldwin County from the Midwest? What buyers look for in Fairhope, Daphne and Gulf Shores, and the hurricane, flood and wind coverage to settle first. Alabama Coastal Insurance, Fairhope, AL. Coverage is subject to policy terms, conditions and underwriting approval.",
+        "link": "https://www.hoinow.com/moving-to-baldwin-county.html"
+      },
+      "threads": {
+        "text": "Moving to Baldwin County from the Midwest: what buyers look for, and what to Moving to Baldwin County from the Midwest? What buyers look for in Fairhope, Daphne and Gulf Shores, and the hurricane, flood and wind coverage to settle first.\n\nCoverage is subject to policy terms, conditions and underwriting approval.",
+        "first_comment": "Get a free quote: https://www.hoinow.com/moving-to-baldwin-county.html"
+      },
+      "bluesky": {
+        "text": "Moving to Baldwin County from the Midwest: what buyers look for, and what to. Moving to Baldwin County from the Midwest?\nhttps://www.hoinow.com/moving-to-baldwin-county.html\nCoverage is subject to policy terms, conditions and underwriting approval.",
+        "link": "https://www.hoinow.com/moving-to-baldwin-county.html"
+      }
+    },
+    "images": {
+      "square": "data/images/hoinow/hoinow-20261219-0900.png",
+      "pin": "data/images/hoinow/hoinow-20261219-0900-pin.png"
+    }
   }
 ]
