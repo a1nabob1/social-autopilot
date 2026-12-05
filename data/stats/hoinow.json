@@ -1,8 +1,8 @@
 {
   "by_hour": {
     "9": {
-      "posts": 3,
-      "engagement": 6
+      "posts": 4,
+      "engagement": 8
     },
     "12": {
       "posts": 2,
@@ -13,8 +13,13 @@
       "engagement": 4
     }
   },
-  "updated": "2026-12-05T14:18:34",
+  "updated": "2026-12-05T22:17:33",
   "top": [
+    [
+      2,
+      "We compare carriers for the new home",
+      "hoinow-20261205-0900"
+    ],
     [
       2,
       "Hurricane season ends November 30",

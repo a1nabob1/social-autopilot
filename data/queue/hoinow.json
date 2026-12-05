@@ -766,8 +766,45 @@
     ],
     "created_at": "2026-11-21T15:57:52-06:00",
     "created_run": "local",
-    "results": {},
-    "status": "approved",
+    "results": {
+      "facebook": {
+        "ok": true,
+        "at": "2026-12-05T16:17:03-06:00",
+        "id": "271404122715603_122341244870241570",
+        "url": "https://facebook.com/271404122715603_122341244870241570"
+      },
+      "instagram": {
+        "ok": true,
+        "at": "2026-12-05T16:17:03-06:00",
+        "id": "18073378880514721"
+      },
+      "linkedin": {
+        "ok": true,
+        "at": "2026-12-05T16:17:03-06:00",
+        "id": "urn:li:share:7535105085312397314"
+      },
+      "google_business": {
+        "ok": true,
+        "at": "2026-12-05T16:17:03-06:00",
+        "id": "accounts/116630076916804296223/locations/3382556625749187231/localPosts/5810632297339247897",
+        "url": "https://local.google.com/place?id=16041819280257758456&use=posts&lpsid=CAIQACoeChxtc3BfaDpTUndJaDhzRnhBYXFVdHNHdkszVWtB"
+      },
+      "pinterest": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "threads": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "bluesky": {
+        "ok": true,
+        "at": "2026-12-05T16:17:03-06:00",
+        "id": "at://did:plc:3cub66ckkxycxjkjerkghmuy/app.bsky.feed.post/3n3xdhz7rtj2f",
+        "url": "https://bsky.app/profile/a1nabob.bsky.social/post/3n3xdhz7rtj2f"
+      }
+    },
+    "status": "posted",
     "captions": {
       "facebook": {
         "text": "One thing to check this week:\n\nWe compare carriers for the new home\n\nAs an independent agency, we can quote several carriers for the same Baldwin or Mobile County address, including wind and flood options where they apply. We walk you through the hurricane deductible, dwelling amount and other choices before you decide. See hurricane deductibles explained.\n\nGet a free quote: https://www.hoinow.com/new-construction-home-insurance.html\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#InsuranceTips #AlabamaInsurance #MobileBay",
@@ -802,7 +839,10 @@
     "images": {
       "square": "data/images/hoinow/hoinow-20261205-0900.png",
       "pin": "data/images/hoinow/hoinow-20261205-0900-pin.png"
-    }
+    },
+    "posted_at": "2026-12-05T16:17:03-06:00",
+    "counted": true,
+    "engagement": 2
   },
   {
     "id": "hoinow-20261207-0930",
