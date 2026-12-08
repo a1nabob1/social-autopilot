@@ -868,8 +868,45 @@
     ],
     "created_at": "2026-11-23T01:30:26-06:00",
     "created_run": "45131558915",
-    "results": {},
-    "status": "approved",
+    "results": {
+      "facebook": {
+        "ok": true,
+        "at": "2026-12-07T20:57:54-06:00",
+        "id": "271404122715603_122341696880241570",
+        "url": "https://facebook.com/271404122715603_122341696880241570"
+      },
+      "instagram": {
+        "ok": true,
+        "at": "2026-12-07T20:57:54-06:00",
+        "id": "18149144932716387"
+      },
+      "linkedin": {
+        "ok": true,
+        "at": "2026-12-07T20:57:54-06:00",
+        "id": "urn:li:share:7535900529575784448"
+      },
+      "google_business": {
+        "ok": true,
+        "at": "2026-12-07T20:57:54-06:00",
+        "id": "accounts/116630076916804296223/locations/3382556625749187231/localPosts/6472881849260675833",
+        "url": "https://local.google.com/place?id=16041819280257758456&use=posts&lpsid=CAIQACoeChxtc3BfaDoweHc2SThvYlBkZVBlbnZWOXB6eUd3"
+      },
+      "pinterest": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "threads": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "bluesky": {
+        "ok": true,
+        "at": "2026-12-07T20:57:54-06:00",
+        "id": "at://did:plc:3cub66ckkxycxjkjerkghmuy/app.bsky.feed.post/3n44u3wqzq52x",
+        "url": "https://bsky.app/profile/a1nabob.bsky.social/post/3n44u3wqzq52x"
+      }
+    },
+    "status": "posted",
     "captions": {
       "facebook": {
         "text": "We just updated this guide:\n\nYour Fairhope insurance agent for home, flood and auto coverage\n\nFairhope insurance agent Brian Lehmann compares home, flood, auto and business insurance for Baldwin County and Coastal Alabama. Call (251) 929-8093.\n\nGet a free quote: https://www.hoinow.com/\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#FloodInsurance #FairhopeAL #GulfCoast",
@@ -904,7 +941,10 @@
     "images": {
       "square": "data/images/hoinow/hoinow-20261207-0930.png",
       "pin": "data/images/hoinow/hoinow-20261207-0930-pin.png"
-    }
+    },
+    "posted_at": "2026-12-07T20:57:54-06:00",
+    "counted": true,
+    "engagement": 2
   },
   {
     "id": "hoinow-20261209-1200",
