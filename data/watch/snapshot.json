@@ -43,8 +43,8 @@
       "your socialsdone for the week",
       "your week of posts"
     ],
-    "hash": "bba5559b8d30f32c15bfa06635cb034100bde0e5",
-    "checked": "2026-12-01"
+    "hash": "7a67f6b6a82f85aa84a95c638243d7e3abda2ac1",
+    "checked": "2026-12-08"
   },
   "https://www.mymarky.ai/pricing": {
     "lines": [
@@ -54,8 +54,8 @@
       "questions and answers",
       "try any plan free for 14 days"
     ],
-    "hash": "ed4c09b65f3a8e18c04882e413ccb2a0ec029380",
-    "checked": "2026-12-01"
+    "hash": "b4821431d4ca82ff62633df0cea8744d2ee5ef4b",
+    "checked": "2026-12-08"
   },
   "https://www.mymarky.ai/features/generate": {
     "lines": [
@@ -74,14 +74,15 @@
       "we analyze your business",
       "we create onbrand copy and designs"
     ],
-    "hash": "cf530104c9e0442f845c5e4858729995e3924dec",
-    "checked": "2026-12-01"
+    "hash": "8d55f6deb8f2ad9e6517079edbd0774b5d747c1c",
+    "checked": "2026-12-08"
   },
   "https://www.mymarky.ai/agents": {
     "lines": [
       "add the marketplace then add the marky plugin",
       "click",
       "click create",
+      "click plugins in the left sidebar then add  add marketplace  add from a repository",
       "examples made by marky x claude",
       "features",
       "free while in beta",
@@ -91,7 +92,6 @@
       "limits 100 calls a minute 2000 a day and 10000 a week per key up to 200 new posts a month",
       "marky lets ai agents run your social media",
       "no double posts the sdks retry safely a retry never makes a second post",
-      "open customize  plugins  add  add marketplace  add from a repository",
       "paste the repo below",
       "paste this url",
       "price free while in beta",
@@ -102,8 +102,8 @@
       "use marky from your own code",
       "when the marky connector appears click connect and allow"
     ],
-    "hash": "bb5833033a05287568e52c8380d0d9b8d7c85b46",
-    "checked": "2026-12-01"
+    "hash": "9eb0b8804fed3fdc99540937938b6f996524e246",
+    "checked": "2026-12-08"
   },
   "https://www.mymarky.ai/blog": {
     "lines": [
@@ -158,6 +158,7 @@
       "only get the post layouts you like",
       "pick a carousel style that fits your business",
       "pick a goal and watch your posting add up",
+      "pick one song for your whole video",
       "remove the background from your photo",
       "say more in one short video five slides over your clip",
       "schedule social posts from your own code marky for typescript python and n8n",
@@ -169,6 +170,7 @@
       "tell marky what to never say in your posts",
       "the importance of social media marketing in 2024",
       "themarky post",
+      "trim a video clip by sliding two handles",
       "try another version of a post",
       "what to post on google business profile and how often",
       "what to post on social media for a home service business",
@@ -181,8 +183,8 @@
       "your posts can now move",
       "your real website photos are back in your posts"
     ],
-    "hash": "371f6c3138d825e3916775342c3385a74a297e22",
-    "checked": "2026-12-01"
+    "hash": "09d9764130ebf2a16eb455a09b501c91dff51c95",
+    "checked": "2026-12-08"
   },
   "https://socialbee.com/features/": {
     "lines": [
@@ -201,9 +203,7 @@
       "content customization",
       "content notes for feedback",
       "customized posting schedule",
-      "deals will be gone on dec 1",
       "demo see demo now book a call",
-      "discount code socialbeebf26",
       "discover the best socialbee features to master the social world",
       "engagement rate",
       "expire content",
@@ -252,8 +252,8 @@
       "workspaces",
       "zapier"
     ],
-    "hash": "69a9b818b136dd0ac45ca46abce07a8720dbe6f2",
-    "checked": "2026-12-01"
+    "hash": "fcd25bd22ad898538909484cbedf65a080d77da4",
+    "checked": "2026-12-08"
   },
   "https://socialbee.com/pricing/": {
     "lines": [
@@ -280,7 +280,6 @@
       "analytics up to 3 months of data",
       "any other network",
       "automation",
-      "black friday",
       "bluesky profiles",
       "bootstrap",
       "builtin image editor",
@@ -349,6 +348,7 @@
       "scheduling  publishing",
       "services",
       "social media accounts",
+      "socialbee pricing flexible social media management plans for every team",
       "special black friday price",
       "supported networks direct posting",
       "tailored posts for each profile",
@@ -375,8 +375,8 @@
       "youtube channels",
       "youtube comments"
     ],
-    "hash": "d35faf2ca192b89100ee0244fc361a6e6eef972c",
-    "checked": "2026-12-01"
+    "hash": "fdf8daaf6266fce918ae7d28f15aa1d5731f2c97",
+    "checked": "2026-12-08"
   },
   "https://publer.com/features": {
     "lines": [
@@ -400,8 +400,8 @@
       "streamline your socialmedia  get real results",
       "why choose publer"
     ],
-    "hash": "81035beee21a2bc9c0c82b5ac316825183b64e1b",
-    "checked": "2026-12-01"
+    "hash": "625727fb841308070bdd5f3a24df6397eba08457",
+    "checked": "2026-12-08"
   },
   "https://publer.com/plans": {
     "lines": [
@@ -419,8 +419,8 @@
       "professional",
       "what they say about publer"
     ],
-    "hash": "0505967a407177b201a0f2b1544b12f52a72034a",
-    "checked": "2026-12-01"
+    "hash": "29ee6bd6c47d1caccfe0c680e322a880cba64e19",
+    "checked": "2026-12-08"
   },
   "https://www.feedhive.com/pricing": {
     "lines": [
@@ -503,6 +503,7 @@
       "linkdrip",
       "linkedin scheduler",
       "linkedin text formatter",
+      "links",
       "mcp server",
       "metricool alternatives",
       "openclaw",
@@ -515,6 +516,8 @@
       "resources",
       "schedule by platform",
       "scheduling",
+      "short links on your own domain",
+      "short links with click tracking",
       "social accounts",
       "social inbox",
       "sprout social alternatives",
@@ -526,12 +529,13 @@
       "unlimited post templates",
       "unlimited scheduled posts",
       "username generator",
+      "white label",
       "x twitter scheduler",
       "youtube channel name generator",
       "youtube shorts scheduler"
     ],
-    "hash": "4a00263c188e34d14d59576ec6c7a61de9e9990f",
-    "checked": "2026-12-01"
+    "hash": "bd834f08b8785651835338473305d78ac62207a1",
+    "checked": "2026-12-08"
   },
   "https://metricool.com/pricing/": {
     "lines": [
@@ -540,11 +544,11 @@
       "2026 shortform video study",
       "2026 social ads study",
       "2026 social media  ecommerce report",
-      "2026 social media study",
       "2026 tiktok study",
       "2026 use of ai in social media",
       "2026 wellbeing in social media",
       "2026 youtube study",
+      "2027 social media study",
       "2027 uk calendar for smm",
       "2027 us calendar for smm",
       "about us",
@@ -681,8 +685,8 @@
       "youtube",
       "youtube ads bootcamp"
     ],
-    "hash": "3375d4226647281d67d48efa3d479ea3bcfccab5",
-    "checked": "2026-12-01"
+    "hash": "c182645dd91bcbc9d7c1052a0a2914982025eefc",
+    "checked": "2026-12-08"
   },
   "https://predis.ai/pricing/": {
     "lines": [
@@ -757,8 +761,8 @@
       "youtube ads",
       "youtube shorts maker"
     ],
-    "hash": "50f8902b98525c922747871ace0dc5a7f47dc1e3",
-    "checked": "2026-12-01"
+    "hash": "57c36f0fde9aaca0c55dca7f2c1e97c58b344df4",
+    "checked": "2026-12-08"
   },
   "https://www.ocoya.com/pricing": {
     "lines": [
@@ -770,7 +774,7 @@
       "alternatives",
       "any agent",
       "api",
-      "bio pagesnew",
+      "bio pages",
       "blog",
       "bluesky",
       "brand",
@@ -814,7 +818,7 @@
       "linkedin",
       "manus",
       "mastodon",
-      "mcpnew",
+      "mcp",
       "metricool alternatives",
       "n8n",
       "nanoclaw",
@@ -860,7 +864,7 @@
       "youtube shorts",
       "zed"
     ],
-    "hash": "1f7c2827292419118ac26b43c2d94feb95e57667",
-    "checked": "2026-12-01"
+    "hash": "9f94547a01ea0ff3fbba83c8449873f7eef142de",
+    "checked": "2026-12-08"
   }
 }
