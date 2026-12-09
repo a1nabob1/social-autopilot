@@ -689,8 +689,8 @@
       },
       "threads": {
         "ok": false,
-        "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A3vghwCTYedmv3vnddzcmFL\"}}",
-        "tries": 1
+        "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AmJyFl62JzHfcNA9cwcgwNA\"}}",
+        "tries": 2
       },
       "bluesky": {
         "ok": true,
@@ -735,7 +735,7 @@
       "square": "data/images/finehomeloan/finehomeloan-20261208-0900.png",
       "pin": "data/images/finehomeloan/finehomeloan-20261208-0900-pin.png"
     },
-    "posted_at": "2026-12-08T19:17:46-06:00",
+    "posted_at": "2026-12-09T08:47:23-06:00",
     "counted": true,
     "engagement": 2
   },

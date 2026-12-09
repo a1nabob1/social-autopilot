@@ -1441,5 +1441,67 @@
       "square": "data/images/hoinow/hoinow-20261221-0930.png",
       "pin": "data/images/hoinow/hoinow-20261221-0930-pin.png"
     }
+  },
+  {
+    "id": "hoinow-20261223-1200",
+    "brand": "hoinow",
+    "slot": "2026-12-23T12:00:00-06:00",
+    "kind": "spotlight",
+    "source_key": "spot|https://www.hoinow.com/auto-insurance.html",
+    "variant": 0,
+    "hook": "Here's how we can help:",
+    "headline": "Alabama car insurance in Baldwin County, with help from a local agent",
+    "body": "Alabama car insurance for Baldwin County drivers from a licensed Fairhope agent: state minimums, uninsured motorist, full coverage, motorcycle, boat and RV.",
+    "url": "https://www.hoinow.com/auto-insurance.html",
+    "label": "GUIDE",
+    "slides": [],
+    "photo": "https://www.hoinow.com/images/auto-boat.jpg",
+    "cta": "Get a free quote",
+    "hashtags": [
+      "#BaldwinCounty",
+      "#MobileBay",
+      "#AlabamaInsurance",
+      "#FloodInsurance",
+      "#InsuranceTips"
+    ],
+    "created_at": "2026-12-09T08:47:17-06:00",
+    "created_run": "48328071842",
+    "results": {},
+    "status": "approved",
+    "captions": {
+      "facebook": {
+        "text": "Here's how we can help:\n\nAlabama car insurance in Baldwin County, with help from a local agent\n\nAlabama car insurance for Baldwin County drivers from a licensed Fairhope agent: state minimums, uninsured motorist, full coverage, motorcycle, boat and RV.\n\nGet a free quote: https://www.hoinow.com/auto-insurance.html\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#BaldwinCounty #MobileBay #AlabamaInsurance",
+        "first_comment": "Get a free quote: https://www.hoinow.com/auto-insurance.html"
+      },
+      "instagram": {
+        "text": "Here's how we can help:\n\nAlabama car insurance in Baldwin County, with help from a local agent\n\nAlabama car insurance for Baldwin County drivers from a licensed Fairhope agent: state minimums, uninsured motorist, full coverage, motorcycle, boat and RV.\n\nLink in bio, or visit hoinow.com\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n.\n#BaldwinCounty #MobileBay #AlabamaInsurance #FloodInsurance #InsuranceTips",
+        "first_comment": "Get a free quote: https://www.hoinow.com/auto-insurance.html"
+      },
+      "linkedin": {
+        "text": "Alabama car insurance in Baldwin County, with help from a local agent\n\nAlabama car insurance for Baldwin County drivers from a licensed Fairhope agent: state minimums, uninsured motorist, full coverage, motorcycle, boat and RV.\n\nGet a free quote: https://www.hoinow.com/auto-insurance.html\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#BaldwinCounty #MobileBay #AlabamaInsurance"
+      },
+      "google_business": {
+        "text": "Alabama car insurance in Baldwin County, with help from a local agent\n\nAlabama car insurance for Baldwin County drivers from a licensed Fairhope agent: state minimums, uninsured motorist, full coverage, motorcycle, boat and RV.\n\nCoverage is subject to policy terms, conditions and underwriting approval.",
+        "button": "LEARN_MORE",
+        "link": "https://www.hoinow.com/auto-insurance.html"
+      },
+      "pinterest": {
+        "title": "Alabama car insurance in Baldwin County, with help from a local agent",
+        "text": "Alabama car insurance for Baldwin County drivers from a licensed Fairhope agent: state minimums, uninsured motorist, full coverage, motorcycle, boat and RV. Alabama Coastal Insurance, Fairhope, AL. Coverage is subject to policy terms, conditions and underwriting approval.",
+        "link": "https://www.hoinow.com/auto-insurance.html"
+      },
+      "threads": {
+        "text": "Alabama car insurance in Baldwin County, with help from a local agent Alabama car insurance for Baldwin County drivers from a licensed Fairhope agent: state minimums, uninsured motorist, full coverage, motorcycle, boat and RV.\n\nCoverage is subject to policy terms, conditions and underwriting approval.",
+        "first_comment": "Get a free quote: https://www.hoinow.com/auto-insurance.html"
+      },
+      "bluesky": {
+        "text": "Alabama car insurance in Baldwin County, with help from a local agent. Alabama car insurance for Baldwin County drivers from a licensed Fairhope agent: state minimums, uninsured...\nhttps://www.hoinow.com/auto-insurance.html\nCoverage is subject to policy terms, conditions and underwriting approval.",
+        "link": "https://www.hoinow.com/auto-insurance.html"
+      }
+    },
+    "images": {
+      "square": "data/images/hoinow/hoinow-20261223-1200.png",
+      "pin": "data/images/hoinow/hoinow-20261223-1200-pin.png"
+    }
   }
 ]
