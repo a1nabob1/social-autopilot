@@ -1,8 +1,8 @@
 {
   "by_hour": {
     "9": {
-      "posts": 2,
-      "engagement": 2
+      "posts": 3,
+      "engagement": 4
     },
     "12": {
       "posts": 2,
@@ -13,7 +13,7 @@
       "engagement": 2
     }
   },
-  "updated": "2026-12-08T14:18:08",
+  "updated": "2026-12-09T01:18:08",
   "top": [
     [
       2,
@@ -34,6 +34,11 @@
       2,
       "Buying a home in Escambia County, Florida",
       "finehomeloan-20261205-1000"
+    ],
+    [
+      2,
+      "Buying a home in Baldwin County, Alabama",
+      "finehomeloan-20261208-0900"
     ],
     [
       0,

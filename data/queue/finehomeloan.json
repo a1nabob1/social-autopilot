@@ -660,8 +660,46 @@
     ],
     "created_at": "2026-11-24T09:50:08-06:00",
     "created_run": "45430035638",
-    "results": {},
-    "status": "approved",
+    "results": {
+      "facebook": {
+        "ok": true,
+        "at": "2026-12-08T19:17:46-06:00",
+        "id": "248292782043176_1753099840152816",
+        "url": "https://facebook.com/248292782043176_1753099840152816"
+      },
+      "instagram": {
+        "ok": true,
+        "at": "2026-12-08T19:17:46-06:00",
+        "id": "18079909364466261"
+      },
+      "linkedin": {
+        "ok": true,
+        "at": "2026-12-08T19:17:46-06:00",
+        "id": "urn:li:share:7536237698609770496"
+      },
+      "google_business": {
+        "ok": true,
+        "at": "2026-12-08T19:17:46-06:00",
+        "id": "accounts/116630076916804296223/locations/8666255580653191967/localPosts/264231701286899728",
+        "url": "https://local.google.com/place?id=5567537713766944009&use=posts&lpsid=CAIQACoeChxtc3BfaDpmb1JkLUVmVDJ2UGpFXzVhcmMtNEdn"
+      },
+      "pinterest": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "threads": {
+        "ok": false,
+        "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A3vghwCTYedmv3vnddzcmFL\"}}",
+        "tries": 1
+      },
+      "bluesky": {
+        "ok": true,
+        "at": "2026-12-08T19:17:46-06:00",
+        "id": "at://did:plc:3cub66ckkxycxjkjerkghmuy/app.bsky.feed.post/3n476xofoar2x",
+        "url": "https://bsky.app/profile/a1nabob.bsky.social/post/3n476xofoar2x"
+      }
+    },
+    "status": "partial",
     "captions": {
       "facebook": {
         "text": "Updated with the latest info:\n\nBuying a home in Baldwin County, Alabama\n\nBuying in Baldwin County, AL? 2026 loan limits, property taxes by city, homestead exemption, mortgage tax, and wind insurance, from Brian Lehmann, NMLS #369470.\n\nStart your application: https://finehomeloan.com/baldwin-county-mortgages.html\nCall (251) 616-0005\n\nBrian Lehmann, NMLS #369470 | Weber Mortgage, NMLS #219938 | Equal Housing Opportunity. Not a commitment to lend. All loans subject to credit approval.\n\n#BaldwinCounty #PensacolaRealEstate #HomeLoans",
@@ -696,7 +734,10 @@
     "images": {
       "square": "data/images/finehomeloan/finehomeloan-20261208-0900.png",
       "pin": "data/images/finehomeloan/finehomeloan-20261208-0900-pin.png"
-    }
+    },
+    "posted_at": "2026-12-08T19:17:46-06:00",
+    "counted": true,
+    "engagement": 2
   },
   {
     "id": "finehomeloan-20261210-1200",
