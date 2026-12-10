@@ -970,8 +970,45 @@
     ],
     "created_at": "2026-11-25T03:49:56-06:00",
     "created_run": "45589107509",
-    "results": {},
-    "status": "approved",
+    "results": {
+      "facebook": {
+        "ok": true,
+        "at": "2026-12-09T23:41:31-06:00",
+        "id": "271404122715603_122342112758241570",
+        "url": "https://facebook.com/271404122715603_122342112758241570"
+      },
+      "instagram": {
+        "ok": true,
+        "at": "2026-12-09T23:41:31-06:00",
+        "id": "18174373375473122"
+      },
+      "linkedin": {
+        "ok": true,
+        "at": "2026-12-09T23:41:31-06:00",
+        "id": "urn:li:share:7536666457774915584"
+      },
+      "google_business": {
+        "ok": true,
+        "at": "2026-12-09T23:41:31-06:00",
+        "id": "accounts/116630076916804296223/locations/3382556625749187231/localPosts/7860378966549162570",
+        "url": "https://local.google.com/place?id=16041819280257758456&use=posts&lpsid=CAIQACoeChxtc3BfaDpOdVQ1WkUxNnpYWXBGMmFfZFNSQ0xn"
+      },
+      "pinterest": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "threads": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "bluesky": {
+        "ok": true,
+        "at": "2026-12-09T23:41:31-06:00",
+        "id": "at://did:plc:3cub66ckkxycxjkjerkghmuy/app.bsky.feed.post/3n4c666rmgz2f",
+        "url": "https://bsky.app/profile/a1nabob.bsky.social/post/3n4c666rmgz2f"
+      }
+    },
+    "status": "posted",
     "captions": {
       "facebook": {
         "text": "Just published:\n\nThe Alabama Beach Pool (AIUA): What Coastal Homeowners Should Know\n\nWhat the Alabama Beach Pool (AIUA) is, who is eligible, what its policies do and don't include, and how to check for a policy with wind included first. From a licensed agent in Fairhope.\n\nGet a free quote: https://www.hoinow.com/beach-pool-aiua-alabama.html\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#BaldwinCounty #MobileBay #FloodInsurance",
@@ -1006,7 +1043,10 @@
     "images": {
       "square": "data/images/hoinow/hoinow-20261209-1200.png",
       "pin": "data/images/hoinow/hoinow-20261209-1200-pin.png"
-    }
+    },
+    "posted_at": "2026-12-09T23:41:31-06:00",
+    "counted": true,
+    "engagement": 2
   },
   {
     "id": "hoinow-20261211-1000",
