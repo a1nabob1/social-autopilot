@@ -1,8 +1,8 @@
 {
   "by_hour": {
     "9": {
-      "posts": 5,
-      "engagement": 10
+      "posts": 6,
+      "engagement": 12
     },
     "12": {
       "posts": 3,
@@ -13,7 +13,7 @@
       "engagement": 6
     }
   },
-  "updated": "2026-12-12T05:51:12",
+  "updated": "2026-12-12T22:02:45",
   "top": [
     [
       2,
@@ -24,6 +24,11 @@
       2,
       "We compare carriers for the new home",
       "hoinow-20261205-0900"
+    ],
+    [
+      2,
+      "Townhouse Insurance in Baldwin County, AL: HO-3 or HO-6?",
+      "hoinow-20261212-0900"
     ],
     [
       2,
@@ -59,11 +64,6 @@
       2,
       "Does boat insurance cover hurricane damage?",
       "hoinow-20261204-1000"
-    ],
-    [
-      2,
-      "Baldwin County flood coverage areas",
-      "hoinow-20261125-1200"
     ]
   ]
 }

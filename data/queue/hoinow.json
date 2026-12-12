@@ -1174,8 +1174,45 @@
     ],
     "created_at": "2026-11-28T01:41:57-06:00",
     "created_run": "46122381650",
-    "results": {},
-    "status": "approved",
+    "results": {
+      "facebook": {
+        "ok": true,
+        "at": "2026-12-12T16:02:24-06:00",
+        "id": "271404122715603_122342583866241570",
+        "url": "https://facebook.com/271404122715603_122342583866241570"
+      },
+      "instagram": {
+        "ok": true,
+        "at": "2026-12-12T16:02:24-06:00",
+        "id": "18123499775092848"
+      },
+      "linkedin": {
+        "ok": true,
+        "at": "2026-12-12T16:02:24-06:00",
+        "id": "urn:li:share:7537638085657018368"
+      },
+      "google_business": {
+        "ok": true,
+        "at": "2026-12-12T16:02:24-06:00",
+        "id": "accounts/116630076916804296223/locations/3382556625749187231/localPosts/7690810403550079285",
+        "url": "https://local.google.com/place?id=16041819280257758456&use=posts&lpsid=CAIQACoeChxtc3BfaDo1azJHWmh1dDFmWVd2UVBXUEhaWFhB"
+      },
+      "pinterest": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "threads": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "bluesky": {
+        "ok": true,
+        "at": "2026-12-12T16:02:24-06:00",
+        "id": "at://did:plc:3cub66ckkxycxjkjerkghmuy/app.bsky.feed.post/3n4ivvyko6i2q",
+        "url": "https://bsky.app/profile/a1nabob.bsky.social/post/3n4ivvyko6i2q"
+      }
+    },
+    "status": "posted",
     "captions": {
       "facebook": {
         "text": "Plain-English guide:\n\nTownhouse Insurance in Baldwin County, AL: HO-3 or HO-6?\n\nTownhouse insurance in Baldwin County: whether you need a homeowners (HO-3) or condo (HO-6) policy, what the HOA insures, wind, flood and shared walls. From a licensed agent in Fairhope.\n\nGet a free quote: https://www.hoinow.com/townhouse-insurance.html\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#InsuranceTips #HomeInsurance #GulfCoast",
@@ -1210,7 +1247,10 @@
     "images": {
       "square": "data/images/hoinow/hoinow-20261212-0900.png",
       "pin": "data/images/hoinow/hoinow-20261212-0900-pin.png"
-    }
+    },
+    "posted_at": "2026-12-12T16:02:24-06:00",
+    "counted": true,
+    "engagement": 2
   },
   {
     "id": "hoinow-20261214-0930",
@@ -1644,6 +1684,68 @@
     "images": {
       "square": "data/images/hoinow/hoinow-20261225-1000.png",
       "pin": "data/images/hoinow/hoinow-20261225-1000-pin.png"
+    }
+  },
+  {
+    "id": "hoinow-20261226-0900",
+    "brand": "hoinow",
+    "slot": "2026-12-26T09:00:00-06:00",
+    "kind": "tip",
+    "source_key": "tip|https://www.hoinow.com/midwest-to-alabama-insurance.html|Keeping a home up north? Settle which one is primary",
+    "variant": 0,
+    "hook": "Quick tip:",
+    "headline": "Keeping a home up north? Settle which one is primary",
+    "body": "Many Midwest families winter on the Gulf Coast before moving full time. The home you live in most of the year is usually your primary residence, and the other is a secondary or seasonal home, which can change the policy form and the options available. Seasonal homes sit empty for months. Ask how each policy treats unoccupied periods, and consider an automatic water shut-off valve on the house you are away from.",
+    "url": "https://www.hoinow.com/midwest-to-alabama-insurance.html",
+    "label": "TIP",
+    "slides": [],
+    "photo": "https://www.hoinow.com/images/storm-shutters.jpg",
+    "cta": "Get a free quote",
+    "hashtags": [
+      "#HomeInsurance",
+      "#FairhopeAL",
+      "#InsuranceTips",
+      "#AlabamaInsurance",
+      "#BaldwinCounty"
+    ],
+    "created_at": "2026-12-12T16:02:22-06:00",
+    "created_run": "49031860589",
+    "results": {},
+    "status": "approved",
+    "captions": {
+      "facebook": {
+        "text": "Quick tip:\n\nKeeping a home up north? Settle which one is primary\n\nMany Midwest families winter on the Gulf Coast before moving full time. The home you live in most of the year is usually your primary residence, and the other is a secondary or seasonal home, which can change the policy form and the options available. Seasonal homes sit empty for months. Ask how each policy treats unoccupied periods, and consider an automatic water shut-off valve on the house you are away from.\n\nGet a free quote: https://www.hoinow.com/midwest-to-alabama-insurance.html\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#HomeInsurance #FairhopeAL #InsuranceTips",
+        "first_comment": "Get a free quote: https://www.hoinow.com/midwest-to-alabama-insurance.html"
+      },
+      "instagram": {
+        "text": "Quick tip:\n\nKeeping a home up north? Settle which one is primary\n\nMany Midwest families winter on the Gulf Coast before moving full time. The home you live in most of the year is usually your primary residence, and the other is a secondary or seasonal home, which can change the policy form and the options available. Seasonal homes sit empty for months. Ask how each policy treats unoccupied periods, and consider an automatic water shut-off valve on the house you are away from.\n\nLink in bio, or visit hoinow.com\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n.\n#HomeInsurance #FairhopeAL #InsuranceTips #AlabamaInsurance #BaldwinCounty",
+        "first_comment": "Get a free quote: https://www.hoinow.com/midwest-to-alabama-insurance.html"
+      },
+      "linkedin": {
+        "text": "Keeping a home up north? Settle which one is primary\n\nMany Midwest families winter on the Gulf Coast before moving full time. The home you live in most of the year is usually your primary residence, and the other is a secondary or seasonal home, which can change the policy form and the options available. Seasonal homes sit empty for months. Ask how each policy treats unoccupied periods, and consider an automatic water shut-off valve on the house you are away from.\n\nGet a free quote: https://www.hoinow.com/midwest-to-alabama-insurance.html\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#HomeInsurance #FairhopeAL #InsuranceTips"
+      },
+      "google_business": {
+        "text": "Keeping a home up north? Settle which one is primary\n\nMany Midwest families winter on the Gulf Coast before moving full time. The home you live in most of the year is usually your primary residence, and the other is a secondary or seasonal home, which can change the policy form and the options available. Seasonal homes sit empty for months. Ask how each policy treats unoccupied periods, and consider an automatic water shut-off valve on the house you are away from.\n\nCoverage is subject to policy terms, conditions and underwriting approval.",
+        "button": "LEARN_MORE",
+        "link": "https://www.hoinow.com/midwest-to-alabama-insurance.html"
+      },
+      "pinterest": {
+        "title": "Keeping a home up north? Settle which one is primary",
+        "text": "Many Midwest families winter on the Gulf Coast before moving full time. The home you live in most of the year is usually your primary residence, and the other is a secondary or seasonal home, which can change the policy form and the options available. Seasonal homes sit empty for months. Ask how each policy treats unoccupied periods, and consider an automatic water shut-off valve on the house you are away from. Alabama Coastal Insurance, Fairhope, AL.",
+        "link": "https://www.hoinow.com/midwest-to-alabama-insurance.html"
+      },
+      "threads": {
+        "text": "Keeping a home up north? Settle which one is primary Many Midwest families winter on the Gulf Coast before moving full time. The home you live in most of the year is usually your primary residence, and the other is a secondary or seasonal home, which can change the policy form and the options available.\n\nCoverage is subject to policy terms, conditions and underwriting approval.",
+        "first_comment": "Get a free quote: https://www.hoinow.com/midwest-to-alabama-insurance.html"
+      },
+      "bluesky": {
+        "text": "Keeping a home up north? Settle which one is primary. Many Midwest families winter on the Gulf Coast before moving full time.\nhttps://www.hoinow.com/midwest-to-alabama-insurance.html\nCoverage is subject to policy terms, conditions and underwriting approval.",
+        "link": "https://www.hoinow.com/midwest-to-alabama-insurance.html"
+      }
+    },
+    "images": {
+      "square": "data/images/hoinow/hoinow-20261226-0900.png",
+      "pin": "data/images/hoinow/hoinow-20261226-0900-pin.png"
     }
   }
 ]
