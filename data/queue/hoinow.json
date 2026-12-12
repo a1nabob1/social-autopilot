@@ -1072,8 +1072,45 @@
     ],
     "created_at": "2026-11-27T09:00:16-06:00",
     "created_run": "46020896794",
-    "results": {},
-    "status": "approved",
+    "results": {
+      "facebook": {
+        "ok": true,
+        "at": "2026-12-11T23:50:48-06:00",
+        "id": "271404122715603_122342451950241570",
+        "url": "https://facebook.com/271404122715603_122342451950241570"
+      },
+      "instagram": {
+        "ok": true,
+        "at": "2026-12-11T23:50:48-06:00",
+        "id": "18225202996349957"
+      },
+      "linkedin": {
+        "ok": true,
+        "at": "2026-12-11T23:50:48-06:00",
+        "id": "urn:li:share:7537393589270691840"
+      },
+      "google_business": {
+        "ok": true,
+        "at": "2026-12-11T23:50:48-06:00",
+        "id": "accounts/116630076916804296223/locations/3382556625749187231/localPosts/2641940000228379294",
+        "url": "https://local.google.com/place?id=16041819280257758456&use=posts&lpsid=CAIQACoeChxtc3BfaDotczV0VC0xdTRNdHFrLWJlVk1wOGFB"
+      },
+      "pinterest": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "threads": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "bluesky": {
+        "ok": true,
+        "at": "2026-12-11T23:50:48-06:00",
+        "id": "at://did:plc:3cub66ckkxycxjkjerkghmuy/app.bsky.feed.post/3n4h7mq5w6q2f",
+        "url": "https://bsky.app/profile/a1nabob.bsky.social/post/3n4h7mq5w6q2f"
+      }
+    },
+    "status": "posted",
     "captions": {
       "facebook": {
         "text": "We just updated this guide:\n\nBaldwin County boat insurance for the bay, the Gulf and the rivers\n\nBaldwin County boat insurance for Mobile Bay, the Gulf and Alabama rivers: hull and liability, agreed value, hurricane plans and navigation limits. Call (251) 929-8093.\n\nGet a free quote: https://www.hoinow.com/boat-insurance.html\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#FloodInsurance #HomeInsurance #GulfCoast",
@@ -1108,7 +1145,10 @@
     "images": {
       "square": "data/images/hoinow/hoinow-20261211-1000.png",
       "pin": "data/images/hoinow/hoinow-20261211-1000-pin.png"
-    }
+    },
+    "posted_at": "2026-12-11T23:50:48-06:00",
+    "counted": true,
+    "engagement": 2
   },
   {
     "id": "hoinow-20261212-0900",
