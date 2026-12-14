@@ -1,8 +1,8 @@
 {
   "by_hour": {
     "9": {
-      "posts": 6,
-      "engagement": 12
+      "posts": 7,
+      "engagement": 14
     },
     "12": {
       "posts": 3,
@@ -13,7 +13,7 @@
       "engagement": 6
     }
   },
-  "updated": "2026-12-14T01:53:00",
+  "updated": "2026-12-14T17:20:18",
   "top": [
     [
       2,
@@ -62,8 +62,8 @@
     ],
     [
       2,
-      "Does boat insurance cover hurricane damage?",
-      "hoinow-20261204-1000"
+      "Driving for the holidays?",
+      "hoinow-20261214-0930"
     ]
   ]
 }

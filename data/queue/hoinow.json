@@ -1276,8 +1276,45 @@
     ],
     "created_at": "2026-11-30T09:20:38-06:00",
     "created_run": "46449164388",
-    "results": {},
-    "status": "approved",
+    "results": {
+      "facebook": {
+        "ok": true,
+        "at": "2026-12-14T11:19:53-06:00",
+        "id": "271404122715603_122342887850241570",
+        "url": "https://facebook.com/271404122715603_122342887850241570"
+      },
+      "instagram": {
+        "ok": true,
+        "at": "2026-12-14T11:19:53-06:00",
+        "id": "18104511692459403"
+      },
+      "linkedin": {
+        "ok": true,
+        "at": "2026-12-14T11:19:53-06:00",
+        "id": "urn:li:share:7538291779964641280"
+      },
+      "google_business": {
+        "ok": true,
+        "at": "2026-12-14T11:19:53-06:00",
+        "id": "accounts/116630076916804296223/locations/3382556625749187231/localPosts/6103209905336616319",
+        "url": "https://local.google.com/place?id=16041819280257758456&use=posts&lpsid=CAIQACoeChxtc3BfaDo4VFc3dlNORHF3RkFEc2RZbGVSN3FB"
+      },
+      "pinterest": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "threads": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "bluesky": {
+        "ok": true,
+        "at": "2026-12-14T11:19:53-06:00",
+        "id": "at://did:plc:3cub66ckkxycxjkjerkghmuy/app.bsky.feed.post/3n4nh2rlavs2l",
+        "url": "https://bsky.app/profile/a1nabob.bsky.social/post/3n4nh2rlavs2l"
+      }
+    },
+    "status": "posted",
     "captions": {
       "facebook": {
         "text": "\n\nDriving for the holidays?\n\nCheck your tires, pack a phone charger and keep your insurance card handy. Safe travels from our family to yours.\n\nGet a free quote: https://www.hoinow.com/auto-insurance.html\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#MobileBay #GulfCoast #FairhopeAL",
@@ -1312,7 +1349,10 @@
     "images": {
       "square": "data/images/hoinow/hoinow-20261214-0930.png",
       "pin": "data/images/hoinow/hoinow-20261214-0930-pin.png"
-    }
+    },
+    "posted_at": "2026-12-14T11:19:53-06:00",
+    "counted": true,
+    "engagement": 2
   },
   {
     "id": "hoinow-20261216-1200",
@@ -1746,6 +1786,68 @@
     "images": {
       "square": "data/images/hoinow/hoinow-20261226-0900.png",
       "pin": "data/images/hoinow/hoinow-20261226-0900-pin.png"
+    }
+  },
+  {
+    "id": "hoinow-20261228-0930",
+    "brand": "hoinow",
+    "slot": "2026-12-28T09:30:00-06:00",
+    "kind": "updated_page",
+    "source_key": "updated_page|https://www.hoinow.com/golf-cart-insurance.html|2026-11-21T20:12:52-06:00",
+    "variant": 0,
+    "hook": "We just updated this guide:",
+    "headline": "Baldwin County golf cart insurance for carts and LSVs",
+    "body": "Baldwin County golf cart insurance for carts and LSVs: when homeowners coverage stops, street-legal rules, liability, collision and theft. Call (251) 929-8093.",
+    "url": "https://www.hoinow.com/golf-cart-insurance.html",
+    "label": "UPDATED",
+    "slides": [],
+    "photo": "https://www.hoinow.com/images/storm-shutters.jpg",
+    "cta": "Get a free quote",
+    "hashtags": [
+      "#MobileBay",
+      "#FairhopeAL",
+      "#AlabamaInsurance",
+      "#FloodInsurance",
+      "#InsuranceTips"
+    ],
+    "created_at": "2026-12-14T11:19:50-06:00",
+    "created_run": "49346235452",
+    "results": {},
+    "status": "approved",
+    "captions": {
+      "facebook": {
+        "text": "We just updated this guide:\n\nBaldwin County golf cart insurance for carts and LSVs\n\nBaldwin County golf cart insurance for carts and LSVs: when homeowners coverage stops, street-legal rules, liability, collision and theft. Call (251) 929-8093.\n\nGet a free quote: https://www.hoinow.com/golf-cart-insurance.html\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#MobileBay #FairhopeAL #AlabamaInsurance",
+        "first_comment": "Get a free quote: https://www.hoinow.com/golf-cart-insurance.html"
+      },
+      "instagram": {
+        "text": "We just updated this guide:\n\nBaldwin County golf cart insurance for carts and LSVs\n\nBaldwin County golf cart insurance for carts and LSVs: when homeowners coverage stops, street-legal rules, liability, collision and theft. Call (251) 929-8093.\n\nLink in bio, or visit hoinow.com\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n.\n#MobileBay #FairhopeAL #AlabamaInsurance #FloodInsurance #InsuranceTips",
+        "first_comment": "Get a free quote: https://www.hoinow.com/golf-cart-insurance.html"
+      },
+      "linkedin": {
+        "text": "Baldwin County golf cart insurance for carts and LSVs\n\nBaldwin County golf cart insurance for carts and LSVs: when homeowners coverage stops, street-legal rules, liability, collision and theft. Call (251) 929-8093.\n\nGet a free quote: https://www.hoinow.com/golf-cart-insurance.html\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#MobileBay #FairhopeAL #AlabamaInsurance"
+      },
+      "google_business": {
+        "text": "Baldwin County golf cart insurance for carts and LSVs\n\nBaldwin County golf cart insurance for carts and LSVs: when homeowners coverage stops, street-legal rules, liability, collision and theft. Call .\n\nCoverage is subject to policy terms, conditions and underwriting approval.",
+        "button": "LEARN_MORE",
+        "link": "https://www.hoinow.com/golf-cart-insurance.html"
+      },
+      "pinterest": {
+        "title": "Baldwin County golf cart insurance for carts and LSVs",
+        "text": "Baldwin County golf cart insurance for carts and LSVs: when homeowners coverage stops, street-legal rules, liability, collision and theft. Call (251) 929-8093. Alabama Coastal Insurance, Fairhope, AL. Coverage is subject to policy terms, conditions and underwriting approval.",
+        "link": "https://www.hoinow.com/golf-cart-insurance.html"
+      },
+      "threads": {
+        "text": "Baldwin County golf cart insurance for carts and LSVs Baldwin County golf cart insurance for carts and LSVs: when homeowners coverage stops, street-legal rules, liability, collision and theft. Call (251) 929-8093.\n\nCoverage is subject to policy terms, conditions and underwriting approval.",
+        "first_comment": "Get a free quote: https://www.hoinow.com/golf-cart-insurance.html"
+      },
+      "bluesky": {
+        "text": "Baldwin County golf cart insurance for carts and LSVs. Baldwin County golf cart insurance for carts and LSVs: when homeowners coverage stops, street-legal rules, liability,...\nhttps://www.hoinow.com/golf-cart-insurance.html\nCoverage is subject to policy terms, conditions and underwriting approval.",
+        "link": "https://www.hoinow.com/golf-cart-insurance.html"
+      }
+    },
+    "images": {
+      "square": "data/images/hoinow/hoinow-20261228-0930.png",
+      "pin": "data/images/hoinow/hoinow-20261228-0930-pin.png"
     }
   }
 ]
