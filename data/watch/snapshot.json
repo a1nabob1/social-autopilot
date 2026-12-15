@@ -43,8 +43,8 @@
       "your socialsdone for the week",
       "your week of posts"
     ],
-    "hash": "7a67f6b6a82f85aa84a95c638243d7e3abda2ac1",
-    "checked": "2026-12-08"
+    "hash": "d8923e59d474a96faf80c20f4cce824ec4c052bf",
+    "checked": "2026-12-15"
   },
   "https://www.mymarky.ai/pricing": {
     "lines": [
@@ -54,8 +54,8 @@
       "questions and answers",
       "try any plan free for 14 days"
     ],
-    "hash": "b4821431d4ca82ff62633df0cea8744d2ee5ef4b",
-    "checked": "2026-12-08"
+    "hash": "e498fd145e251f696d1dd6681917b015a0b092d2",
+    "checked": "2026-12-15"
   },
   "https://www.mymarky.ai/features/generate": {
     "lines": [
@@ -74,40 +74,40 @@
       "we analyze your business",
       "we create onbrand copy and designs"
     ],
-    "hash": "8d55f6deb8f2ad9e6517079edbd0774b5d747c1c",
-    "checked": "2026-12-08"
+    "hash": "a4a0aaaa00ac6df341e3e49e1c473dca9028028b",
+    "checked": "2026-12-15"
   },
   "https://www.mymarky.ai/agents": {
     "lines": [
       "add the marketplace then add the marky plugin",
-      "click",
-      "click create",
-      "click plugins in the left sidebar then add  add marketplace  add from a repository",
+      "choose oauth confirm the warning then click create as a plugin",
+      "click  then add custom mcp server",
+      "click plugins in the left sidebar then add  add marketplace",
       "examples made by marky x claude",
       "features",
       "free while in beta",
-      "go to chatgptcom connect only works on web",
-      "go to plugins",
+      "go to chatgptcomplugins connecting only works on the web app",
       "industries",
-      "limits 100 calls a minute 2000 a day and 10000 a week per key up to 200 new posts a month",
+      "install the new marky plugin then sign in when chatgpt asks",
+      "limits 100 calls a minute 2000 a day and 10000 a week per key up to 200 markywritten posts a month posts you create yourself are unlimited",
       "marky lets ai agents run your social media",
+      "name it marky and paste the url below",
       "no double posts the sdks retry safely a retry never makes a second post",
       "paste the repo below",
-      "paste this url",
       "price free while in beta",
       "quickstart",
       "sign in make an api key in organization settings  api keys it starts with mklive one key works for every workspace",
       "try these prompts",
-      "turn on developer mode settings  security and login",
       "use marky from your own code",
       "when the marky connector appears click connect and allow"
     ],
-    "hash": "9eb0b8804fed3fdc99540937938b6f996524e246",
-    "checked": "2026-12-08"
+    "hash": "28f1f3dd91294d4fe6cca528bf4e80fa81de451a",
+    "checked": "2026-12-15"
   },
   "https://www.mymarky.ai/blog": {
     "lines": [
       "add a slide to your carousel in one tap",
+      "add your own music to your videos",
       "best social media tools for accountants and bookkeepers 2026",
       "best social media tools for cleaning businesses 2026",
       "best social media tools for consultants 2026",
@@ -125,8 +125,10 @@
       "connect marky to your ai agent your code or your favorite tools",
       "features",
       "five social media posts that sound like you not a sales pitch",
+      "fix a photo right where you pick it",
       "fix a post picture yourself change the words photo and colors",
       "fix a typo in your video without starting over",
+      "fix a word we misheard once",
       "from scheduler to strategic engine the evolution of social media management platforms for agencies",
       "get instant answers to any product question  right inside the app",
       "get marky on your iphone",
@@ -141,6 +143,7 @@
       "how to use ai on social media without losing your personal touch",
       "industries",
       "make one post in about a minute",
+      "make your key words stand out your way",
       "marky vs ai image generators control and brand consistency",
       "marky vs blaze ai organic social vs full marketing automation",
       "marky vs buffer schedulingonly vs posts made for you",
@@ -155,14 +158,14 @@
       "most teams talk about content pillars very few use them daily",
       "move and recolor the box behind your headline",
       "november releases better posts the iphone app and more",
-      "only get the post layouts you like",
+      "only get the post templates you like",
       "pick a carousel style that fits your business",
       "pick a goal and watch your posting add up",
       "pick one song for your whole video",
       "remove the background from your photo",
       "say more in one short video five slides over your clip",
       "schedule social posts from your own code marky for typescript python and n8n",
-      "schedule your whole week of posts in one tap",
+      "see and remove what we learn from your edits",
       "see what all your posts added up to",
       "see whats working  analytics that tell you what to post next",
       "social media content calendar for a small business 4week plan",
@@ -183,8 +186,8 @@
       "your posts can now move",
       "your real website photos are back in your posts"
     ],
-    "hash": "09d9764130ebf2a16eb455a09b501c91dff51c95",
-    "checked": "2026-12-08"
+    "hash": "e9d89ed24b736289be5bea875aad9f556c15eb1e",
+    "checked": "2026-12-15"
   },
   "https://socialbee.com/features/": {
     "lines": [
@@ -252,8 +255,8 @@
       "workspaces",
       "zapier"
     ],
-    "hash": "fcd25bd22ad898538909484cbedf65a080d77da4",
-    "checked": "2026-12-08"
+    "hash": "8190825c686a69224bf77b6c81a280936db91a94",
+    "checked": "2026-12-15"
   },
   "https://socialbee.com/pricing/": {
     "lines": [
@@ -375,8 +378,8 @@
       "youtube channels",
       "youtube comments"
     ],
-    "hash": "fdf8daaf6266fce918ae7d28f15aa1d5731f2c97",
-    "checked": "2026-12-08"
+    "hash": "d3272b5db94bd8a43496a15bd4a2a0db5e071064",
+    "checked": "2026-12-15"
   },
   "https://publer.com/features": {
     "lines": [
@@ -400,8 +403,8 @@
       "streamline your socialmedia  get real results",
       "why choose publer"
     ],
-    "hash": "625727fb841308070bdd5f3a24df6397eba08457",
-    "checked": "2026-12-08"
+    "hash": "da7082802f23f62a5e9df98df1a0f0c55ddb56cb",
+    "checked": "2026-12-15"
   },
   "https://publer.com/plans": {
     "lines": [
@@ -419,8 +422,8 @@
       "professional",
       "what they say about publer"
     ],
-    "hash": "29ee6bd6c47d1caccfe0c680e322a880cba64e19",
-    "checked": "2026-12-08"
+    "hash": "d99f50665420d24eb9f194b55304e8ac691446fd",
+    "checked": "2026-12-15"
   },
   "https://www.feedhive.com/pricing": {
     "lines": [
@@ -534,8 +537,8 @@
       "youtube channel name generator",
       "youtube shorts scheduler"
     ],
-    "hash": "bd834f08b8785651835338473305d78ac62207a1",
-    "checked": "2026-12-08"
+    "hash": "c22ed1b4ae23dc6f1c3e4bbbc9bb07ffd1d988f8",
+    "checked": "2026-12-15"
   },
   "https://metricool.com/pricing/": {
     "lines": [
@@ -685,8 +688,8 @@
       "youtube",
       "youtube ads bootcamp"
     ],
-    "hash": "c182645dd91bcbc9d7c1052a0a2914982025eefc",
-    "checked": "2026-12-08"
+    "hash": "f545e7ec78b4423d2459727ac58ff7598acc3f81",
+    "checked": "2026-12-15"
   },
   "https://predis.ai/pricing/": {
     "lines": [
@@ -695,6 +698,7 @@
       "60 competitor runsmonth",
       "600 competitor runsmonth",
       "64 million businesses make their ads with predisai rated 47  5 on g2",
+      "7 dayscredits untouched",
       "ad intelligence",
       "ai social media manager",
       "ai text to video maker",
@@ -743,6 +747,7 @@
       "rise",
       "savings",
       "see what youd save with predisai",
+      "seedance 25  nano banana 21 unlimited for 7 days",
       "shopify video ad maker",
       "social media competitor analysis",
       "social media for business  creators",
@@ -755,14 +760,16 @@
       "tiktok ads",
       "tiktok video maker",
       "unlimited brands",
+      "unlimited imagesnano banana 21",
+      "unlimited videosseedance 25",
       "up to 4 brands",
       "use cases ai videos",
       "voiceover video maker",
       "youtube ads",
       "youtube shorts maker"
     ],
-    "hash": "57c36f0fde9aaca0c55dca7f2c1e97c58b344df4",
-    "checked": "2026-12-08"
+    "hash": "1f6e559f8fb81700a573ad308d6b32bda25ac194",
+    "checked": "2026-12-15"
   },
   "https://www.ocoya.com/pricing": {
     "lines": [
@@ -785,6 +792,8 @@
       "claude code",
       "claude cowork",
       "cline",
+      "clinics and gyms",
+      "coaches",
       "codex",
       "compare",
       "consumer information",
@@ -839,6 +848,7 @@
       "privacy policy",
       "publer alternatives",
       "publishing",
+      "real estate",
       "service status",
       "simple honest pricing",
       "slack",
@@ -850,6 +860,7 @@
       "terms of service",
       "threads",
       "tiktok",
+      "trades",
       "tumblr",
       "twitch",
       "vs code",
@@ -864,7 +875,7 @@
       "youtube shorts",
       "zed"
     ],
-    "hash": "9f94547a01ea0ff3fbba83c8449873f7eef142de",
-    "checked": "2026-12-08"
+    "hash": "9f598931479738677329d2d2b6ca1f20556ca225",
+    "checked": "2026-12-15"
   }
 }
