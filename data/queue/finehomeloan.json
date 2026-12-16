@@ -969,8 +969,46 @@
     ],
     "created_at": "2026-12-01T00:50:44-06:00",
     "created_run": "46593452160",
-    "results": {},
-    "status": "approved",
+    "results": {
+      "facebook": {
+        "ok": true,
+        "at": "2026-12-16T00:58:11-06:00",
+        "id": "248292782043176_1761913939271406",
+        "url": "https://facebook.com/248292782043176_1761913939271406"
+      },
+      "instagram": {
+        "ok": true,
+        "at": "2026-12-16T00:58:11-06:00",
+        "id": "18145101919712313"
+      },
+      "linkedin": {
+        "ok": true,
+        "at": "2026-12-16T00:58:11-06:00",
+        "id": "urn:li:share:7538860086077865984"
+      },
+      "google_business": {
+        "ok": true,
+        "at": "2026-12-16T00:58:11-06:00",
+        "id": "accounts/116630076916804296223/locations/8666255580653191967/localPosts/4840751516607261120",
+        "url": "https://local.google.com/place?id=5567537713766944009&use=posts&lpsid=CAIQACoeChxtc3BfaDpTUWFRbzlZaXZsMm1jbnRmMlZMM1Nn"
+      },
+      "pinterest": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "threads": {
+        "ok": true,
+        "at": "2026-12-16T00:58:11-06:00",
+        "id": "18062729903803362"
+      },
+      "bluesky": {
+        "ok": true,
+        "at": "2026-12-16T00:58:11-06:00",
+        "id": "at://did:plc:3cub66ckkxycxjkjerkghmuy/app.bsky.feed.post/3n4rfbxxcce2e",
+        "url": "https://bsky.app/profile/a1nabob.bsky.social/post/3n4rfbxxcce2e"
+      }
+    },
+    "status": "posted",
     "captions": {
       "facebook": {
         "text": "You asked, here's the straight answer:\n\nI get a 1099 instead of a W-2. Am I self-employed?\n\nFor a mortgage, usually yes. Independent contractors paid on a 1099 generally document income the same way as business owners, with tax returns.\n\nStart your application: https://finehomeloan.com/self-employed-mortgage.html\nCall (251) 616-0005\n\nBrian Lehmann, NMLS #369470 | Weber Mortgage, NMLS #219938 | Equal Housing Opportunity. Not a commitment to lend. All loans subject to credit approval.\n\n#GulfCoastHomes #PensacolaRealEstate #FairhopeAL",
@@ -1005,7 +1043,10 @@
     "images": {
       "square": "data/images/finehomeloan/finehomeloan-20261215-0900.png",
       "pin": "data/images/finehomeloan/finehomeloan-20261215-0900-pin.png"
-    }
+    },
+    "posted_at": "2026-12-16T00:58:11-06:00",
+    "counted": true,
+    "engagement": 2
   },
   {
     "id": "finehomeloan-20261217-1200",

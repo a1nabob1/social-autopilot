@@ -1,8 +1,8 @@
 {
   "by_hour": {
     "9": {
-      "posts": 3,
-      "engagement": 4
+      "posts": 4,
+      "engagement": 6
     },
     "12": {
       "posts": 3,
@@ -13,7 +13,7 @@
       "engagement": 4
     }
   },
-  "updated": "2026-12-15T13:52:47",
+  "updated": "2026-12-16T06:59:11",
   "top": [
     [
       2,
@@ -24,6 +24,11 @@
       2,
       "Property taxes in Baldwin County vs. Escambia County",
       "finehomeloan-20261210-1200"
+    ],
+    [
+      2,
+      "I get a 1099 instead of a W-2. Am I self-employed?",
+      "finehomeloan-20261215-0900"
     ],
     [
       2,

@@ -1849,5 +1849,67 @@
       "square": "data/images/hoinow/hoinow-20261228-0930.png",
       "pin": "data/images/hoinow/hoinow-20261228-0930-pin.png"
     }
+  },
+  {
+    "id": "hoinow-20261230-1200",
+    "brand": "hoinow",
+    "slot": "2026-12-30T12:00:00-06:00",
+    "kind": "spotlight",
+    "source_key": "spot|https://www.hoinow.com/hurricane-preparedness.html",
+    "variant": 0,
+    "hook": "Plain-English guide:",
+    "headline": "Hurricane and storm preparation checklist for Alabama homes",
+    "body": "A simple hurricane checklist for Alabama Gulf Coast homeowners: protect your home, stock supplies and plan ahead. From Alabama Coastal Insurance.",
+    "url": "https://www.hoinow.com/hurricane-preparedness.html",
+    "label": "GUIDE",
+    "slides": [],
+    "photo": "https://www.hoinow.com/images/storm-shutters.jpg",
+    "cta": "Get a free quote",
+    "hashtags": [
+      "#MobileBay",
+      "#AlabamaInsurance",
+      "#FairhopeAL",
+      "#GulfCoast",
+      "#InsuranceTips"
+    ],
+    "created_at": "2026-12-16T00:58:04-06:00",
+    "created_run": "49739418046",
+    "results": {},
+    "status": "approved",
+    "captions": {
+      "facebook": {
+        "text": "Plain-English guide:\n\nHurricane and storm preparation checklist for Alabama homes\n\nA simple hurricane checklist for Alabama Gulf Coast homeowners: protect your home, stock supplies and plan ahead. From Alabama Coastal Insurance.\n\nGet a free quote: https://www.hoinow.com/hurricane-preparedness.html\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#MobileBay #AlabamaInsurance #FairhopeAL",
+        "first_comment": "Get a free quote: https://www.hoinow.com/hurricane-preparedness.html"
+      },
+      "instagram": {
+        "text": "Plain-English guide:\n\nHurricane and storm preparation checklist for Alabama homes\n\nA simple hurricane checklist for Alabama Gulf Coast homeowners: protect your home, stock supplies and plan ahead. From Alabama Coastal Insurance.\n\nLink in bio, or visit hoinow.com\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n.\n#MobileBay #AlabamaInsurance #FairhopeAL #GulfCoast #InsuranceTips",
+        "first_comment": "Get a free quote: https://www.hoinow.com/hurricane-preparedness.html"
+      },
+      "linkedin": {
+        "text": "Hurricane and storm preparation checklist for Alabama homes\n\nA simple hurricane checklist for Alabama Gulf Coast homeowners: protect your home, stock supplies and plan ahead. From Alabama Coastal Insurance.\n\nGet a free quote: https://www.hoinow.com/hurricane-preparedness.html\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#MobileBay #AlabamaInsurance #FairhopeAL"
+      },
+      "google_business": {
+        "text": "Hurricane and storm preparation checklist for Alabama homes\n\nA simple hurricane checklist for Alabama Gulf Coast homeowners: protect your home, stock supplies and plan ahead. From Alabama Coastal Insurance.\n\nCoverage is subject to policy terms, conditions and underwriting approval.",
+        "button": "LEARN_MORE",
+        "link": "https://www.hoinow.com/hurricane-preparedness.html"
+      },
+      "pinterest": {
+        "title": "Hurricane and storm preparation checklist for Alabama homes",
+        "text": "A simple hurricane checklist for Alabama Gulf Coast homeowners: protect your home, stock supplies and plan ahead. From Alabama Coastal Insurance. Alabama Coastal Insurance, Fairhope, AL. Coverage is subject to policy terms, conditions and underwriting approval.",
+        "link": "https://www.hoinow.com/hurricane-preparedness.html"
+      },
+      "threads": {
+        "text": "Hurricane and storm preparation checklist for Alabama homes A simple hurricane checklist for Alabama Gulf Coast homeowners: protect your home, stock supplies and plan ahead. From Alabama Coastal Insurance.\n\nCoverage is subject to policy terms, conditions and underwriting approval.",
+        "first_comment": "Get a free quote: https://www.hoinow.com/hurricane-preparedness.html"
+      },
+      "bluesky": {
+        "text": "Hurricane and storm preparation checklist for Alabama homes. A simple hurricane checklist for Alabama Gulf Coast homeowners: protect your home, stock supplies and plan...\nhttps://www.hoinow.com/hurricane-preparedness.html\nCoverage is subject to policy terms, conditions and underwriting approval.",
+        "link": "https://www.hoinow.com/hurricane-preparedness.html"
+      }
+    },
+    "images": {
+      "square": "data/images/hoinow/hoinow-20261230-1200.png",
+      "pin": "data/images/hoinow/hoinow-20261230-1200-pin.png"
+    }
   }
 ]
