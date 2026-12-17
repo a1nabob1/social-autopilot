@@ -1378,8 +1378,45 @@
     ],
     "created_at": "2026-12-02T22:57:04-06:00",
     "created_run": "47038963583",
-    "results": {},
-    "status": "approved",
+    "results": {
+      "facebook": {
+        "ok": true,
+        "at": "2026-12-16T18:00:25-06:00",
+        "id": "271404122715603_122343291620241570",
+        "url": "https://facebook.com/271404122715603_122343291620241570"
+      },
+      "instagram": {
+        "ok": true,
+        "at": "2026-12-16T18:00:25-06:00",
+        "id": "18031941116876605"
+      },
+      "linkedin": {
+        "ok": true,
+        "at": "2026-12-16T18:00:25-06:00",
+        "id": "urn:li:share:7539117366761275392"
+      },
+      "google_business": {
+        "ok": true,
+        "at": "2026-12-16T18:00:25-06:00",
+        "id": "accounts/116630076916804296223/locations/3382556625749187231/localPosts/230204614675390838",
+        "url": "https://local.google.com/place?id=16041819280257758456&use=posts&lpsid=CAIQACoeChxtc3BfaDp5T25yaWVCNEh4UVNRWDBKdUJieGFR"
+      },
+      "pinterest": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "threads": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "bluesky": {
+        "ok": true,
+        "at": "2026-12-16T18:00:25-06:00",
+        "id": "at://did:plc:3cub66ckkxycxjkjerkghmuy/app.bsky.feed.post/3n4t6ewdi342o",
+        "url": "https://bsky.app/profile/a1nabob.bsky.social/post/3n4t6ewdi342o"
+      }
+    },
+    "status": "posted",
     "captions": {
       "facebook": {
         "text": "Save this for later:\n\nWind near the Gulf\n\nIn some coastal buildings, wind is excluded from the master policy or the unit policy. It is then written separately, sometimes through the Alabama Insurance Underwriting Association. Ask how wind is handled at both the building and the unit level.\n\nGet a free quote: https://www.hoinow.com/condo-insurance.html\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#FairhopeAL #HomeInsurance #GulfCoast",
@@ -1414,7 +1451,10 @@
     "images": {
       "square": "data/images/hoinow/hoinow-20261216-1200.png",
       "pin": "data/images/hoinow/hoinow-20261216-1200-pin.png"
-    }
+    },
+    "posted_at": "2026-12-16T18:00:25-06:00",
+    "counted": true,
+    "engagement": 2
   },
   {
     "id": "hoinow-20261218-1000",

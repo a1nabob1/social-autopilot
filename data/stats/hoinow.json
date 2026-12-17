@@ -5,20 +5,25 @@
       "engagement": 14
     },
     "12": {
-      "posts": 3,
-      "engagement": 6
+      "posts": 4,
+      "engagement": 8
     },
     "10": {
       "posts": 3,
       "engagement": 6
     }
   },
-  "updated": "2026-12-16T17:56:36",
+  "updated": "2026-12-17T00:00:54",
   "top": [
     [
       2,
       "Your Fairhope insurance agent for home, flood and auto coverage",
       "hoinow-20261207-0930"
+    ],
+    [
+      2,
+      "Wind near the Gulf",
+      "hoinow-20261216-1200"
     ],
     [
       2,
@@ -59,11 +64,6 @@
       2,
       "Frying a turkey this year?",
       "hoinow-20261123-0930"
-    ],
-    [
-      2,
-      "Driving for the holidays?",
-      "hoinow-20261214-0930"
     ]
   ]
 }
