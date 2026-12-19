@@ -9,12 +9,17 @@
       "engagement": 8
     },
     "10": {
-      "posts": 3,
-      "engagement": 4
+      "posts": 4,
+      "engagement": 6
     }
   },
-  "updated": "2026-12-19T11:57:15",
+  "updated": "2026-12-19T17:00:29",
   "top": [
+    [
+      2,
+      "Taught by someone who has seen the house side, too",
+      "finehomeloan-20261219-1000"
+    ],
     [
       2,
       "See whether FHA fits your numbers",
@@ -59,11 +64,6 @@
       2,
       "Buying a home in Baldwin County, Alabama",
       "finehomeloan-20261208-0900"
-    ],
-    [
-      0,
-      "Does a FORTIFIED roof lower my mortgage payment?",
-      "finehomeloan-20261128-1000"
     ]
   ]
 }

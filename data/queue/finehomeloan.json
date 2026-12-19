@@ -1175,8 +1175,46 @@
     ],
     "created_at": "2026-12-05T08:18:39-06:00",
     "created_run": "47529741085",
-    "results": {},
-    "status": "approved",
+    "results": {
+      "facebook": {
+        "ok": true,
+        "at": "2026-12-19T10:59:15-06:00",
+        "id": "248292782043176_1766039358858864",
+        "url": "https://facebook.com/248292782043176_1766039358858864"
+      },
+      "instagram": {
+        "ok": true,
+        "at": "2026-12-19T10:59:15-06:00",
+        "id": "18279018562305983"
+      },
+      "linkedin": {
+        "ok": true,
+        "at": "2026-12-19T10:59:15-06:00",
+        "id": "urn:li:share:7540098554216865792"
+      },
+      "google_business": {
+        "ok": true,
+        "at": "2026-12-19T10:59:15-06:00",
+        "id": "accounts/116630076916804296223/locations/8666255580653191967/localPosts/1200494110013023769",
+        "url": "https://local.google.com/place?id=5567537713766944009&use=posts&lpsid=CAIQACoeChxtc3BfaDo5czRibFJXNjdWTGhka2JJOHNMYzlB"
+      },
+      "pinterest": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "threads": {
+        "ok": true,
+        "at": "2026-12-19T10:59:15-06:00",
+        "id": "17917414512657281"
+      },
+      "bluesky": {
+        "ok": true,
+        "at": "2026-12-19T10:59:15-06:00",
+        "id": "at://did:plc:3cub66ckkxycxjkjerkghmuy/app.bsky.feed.post/3n4zybwk7ba2i",
+        "url": "https://bsky.app/profile/a1nabob.bsky.social/post/3n4zybwk7ba2i"
+      }
+    },
+    "status": "posted",
     "captions": {
       "facebook": {
         "text": "Save this for later:\n\nTaught by someone who has seen the house side, too\n\nBrian Lehmann has been a mortgage loan officer since 2010 and lends in Alabama and Florida with Weber Mortgage. He’s also a licensed home inspector (Alabama HI-4747, Florida HI18775), a certified residential building inspector, and a licensed insurance agent. That’s why the classes spend time on roofs, flood zones, and wind coverage. On the Gulf Coast, those can change your payment as much as the rate does.\n\nStart your application: https://finehomeloan.com/homebuyer-classes.html\nCall (251) 616-0005\n\nBrian Lehmann, NMLS #369470 | Weber Mortgage, NMLS #219938 | Equal Housing Opportunity. Not a commitment to lend. All loans subject to credit approval.\n\n#MortgageTips #VALoans #FirstTimeHomeBuyer",
@@ -1211,7 +1249,10 @@
     "images": {
       "square": "data/images/finehomeloan/finehomeloan-20261219-1000.png",
       "pin": "data/images/finehomeloan/finehomeloan-20261219-1000-pin.png"
-    }
+    },
+    "posted_at": "2026-12-19T10:59:15-06:00",
+    "counted": true,
+    "engagement": 2
   },
   {
     "id": "finehomeloan-20261222-0900",

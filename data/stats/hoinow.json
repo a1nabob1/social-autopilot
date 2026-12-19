@@ -1,8 +1,8 @@
 {
   "by_hour": {
     "9": {
-      "posts": 7,
-      "engagement": 14
+      "posts": 8,
+      "engagement": 16
     },
     "12": {
       "posts": 4,
@@ -13,7 +13,7 @@
       "engagement": 8
     }
   },
-  "updated": "2026-12-19T11:57:09",
+  "updated": "2026-12-19T16:59:06",
   "top": [
     [
       2,
@@ -42,6 +42,11 @@
     ],
     [
       2,
+      "Moving to Baldwin County from the Midwest: what buyers look for, and what to",
+      "hoinow-20261219-0900"
+    ],
+    [
+      2,
       "Hurricane season ends November 30",
       "hoinow-20261127-1000"
     ],
@@ -59,11 +64,6 @@
       2,
       "Gulf Shores condo insurance for Orange Beach and Baldwin County owners",
       "hoinow-20261130-0930"
-    ],
-    [
-      2,
-      "Frying a turkey this year?",
-      "hoinow-20261123-0930"
     ]
   ]
 }
