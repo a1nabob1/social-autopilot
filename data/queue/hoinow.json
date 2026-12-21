@@ -1684,8 +1684,45 @@
     ],
     "created_at": "2026-12-07T07:12:49-06:00",
     "created_run": "47828058774",
-    "results": {},
-    "status": "approved",
+    "results": {
+      "facebook": {
+        "ok": true,
+        "at": "2026-12-21T16:36:18-06:00",
+        "id": "271404122715603_122344200512241570",
+        "url": "https://facebook.com/271404122715603_122344200512241570"
+      },
+      "instagram": {
+        "ok": true,
+        "at": "2026-12-21T16:36:18-06:00",
+        "id": "18386679847300296"
+      },
+      "linkedin": {
+        "ok": true,
+        "at": "2026-12-21T16:36:18-06:00",
+        "id": "urn:li:share:7540908133179756545"
+      },
+      "google_business": {
+        "ok": true,
+        "at": "2026-12-21T16:36:18-06:00",
+        "id": "accounts/116630076916804296223/locations/3382556625749187231/localPosts/6670821770481154616",
+        "url": "https://local.google.com/place?id=16041819280257758456&use=posts&lpsid=CAIQACoeChxtc3BfaDp3WVB1bUpGNDM4TkFZd0RSZTdnQ2J3"
+      },
+      "pinterest": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "threads": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "bluesky": {
+        "ok": true,
+        "at": "2026-12-21T16:36:18-06:00",
+        "id": "at://did:plc:3cub66ckkxycxjkjerkghmuy/app.bsky.feed.post/3n57lz3yxha2l",
+        "url": "https://bsky.app/profile/a1nabob.bsky.social/post/3n57lz3yxha2l"
+      }
+    },
+    "status": "posted",
     "captions": {
       "facebook": {
         "text": "Start here:\n\nCondo, home and boat insurance in Orange Beach, Alabama\n\nCondo, home, flood and boat insurance for Orange Beach, AL from a licensed agent in Fairhope. Condos, canal homes and rentals. Call (251) 929-8093.\n\nGet a free quote: https://www.hoinow.com/orange-beach-al-insurance.html\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#HomeInsurance #AlabamaInsurance #BaldwinCounty",
@@ -1720,7 +1757,10 @@
     "images": {
       "square": "data/images/hoinow/hoinow-20261221-0930.png",
       "pin": "data/images/hoinow/hoinow-20261221-0930-pin.png"
-    }
+    },
+    "posted_at": "2026-12-21T16:36:18-06:00",
+    "counted": true,
+    "engagement": 2
   },
   {
     "id": "hoinow-20261223-1200",
