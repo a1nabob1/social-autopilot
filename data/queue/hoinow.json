@@ -2155,5 +2155,67 @@
       "square": "data/images/hoinow/hoinow-20270102-0900.png",
       "pin": "data/images/hoinow/hoinow-20270102-0900-pin.png"
     }
+  },
+  {
+    "id": "hoinow-20270104-0930",
+    "brand": "hoinow",
+    "slot": "2027-01-04T09:30:00-06:00",
+    "kind": "season",
+    "source_key": "season|new-year-review|2027",
+    "variant": 0,
+    "hook": "",
+    "headline": "Start the year with a policy check-up",
+    "body": "Life changes, and so do home values. A quick yearly review makes sure your coverage still fits your home, cars and family.",
+    "url": "https://www.hoinow.com/home-insurance.html",
+    "label": "New Year",
+    "slides": [],
+    "photo": "https://www.hoinow.com/images/storm-shutters.jpg",
+    "cta": "Get a free quote",
+    "hashtags": [
+      "#MobileBay",
+      "#HomeInsurance",
+      "#FloodInsurance",
+      "#FairhopeAL",
+      "#BaldwinCounty"
+    ],
+    "created_at": "2026-12-21T09:03:18-06:00",
+    "created_run": "50829091348",
+    "results": {},
+    "status": "approved",
+    "captions": {
+      "facebook": {
+        "text": "\n\nStart the year with a policy check-up\n\nLife changes, and so do home values. A quick yearly review makes sure your coverage still fits your home, cars and family.\n\nGet a free quote: https://www.hoinow.com/home-insurance.html\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#MobileBay #HomeInsurance #FloodInsurance",
+        "first_comment": "Get a free quote: https://www.hoinow.com/home-insurance.html"
+      },
+      "instagram": {
+        "text": "\n\nStart the year with a policy check-up\n\nLife changes, and so do home values. A quick yearly review makes sure your coverage still fits your home, cars and family.\n\nLink in bio, or visit hoinow.com\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n.\n#MobileBay #HomeInsurance #FloodInsurance #FairhopeAL #BaldwinCounty",
+        "first_comment": "Get a free quote: https://www.hoinow.com/home-insurance.html"
+      },
+      "linkedin": {
+        "text": "Start the year with a policy check-up\n\nLife changes, and so do home values. A quick yearly review makes sure your coverage still fits your home, cars and family.\n\nGet a free quote: https://www.hoinow.com/home-insurance.html\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#MobileBay #HomeInsurance #FloodInsurance"
+      },
+      "google_business": {
+        "text": "Start the year with a policy check-up\n\nLife changes, and so do home values. A quick yearly review makes sure your coverage still fits your home, cars and family.\n\nCoverage is subject to policy terms, conditions and underwriting approval.",
+        "button": "LEARN_MORE",
+        "link": "https://www.hoinow.com/home-insurance.html"
+      },
+      "pinterest": {
+        "title": "Start the year with a policy check-up",
+        "text": "Life changes, and so do home values. A quick yearly review makes sure your coverage still fits your home, cars and family. Alabama Coastal Insurance, Fairhope, AL. Coverage is subject to policy terms, conditions and underwriting approval.",
+        "link": "https://www.hoinow.com/home-insurance.html"
+      },
+      "threads": {
+        "text": "Start the year with a policy check-up Life changes, and so do home values. A quick yearly review makes sure your coverage still fits your home, cars and family.\n\nCoverage is subject to policy terms, conditions and underwriting approval.",
+        "first_comment": "Get a free quote: https://www.hoinow.com/home-insurance.html"
+      },
+      "bluesky": {
+        "text": "Start the year with a policy check-up. Life changes, and so do home values. A quick yearly review makes sure your coverage still fits your home, cars and family.\nhttps://www.hoinow.com/home-insurance.html\nCoverage is subject to policy terms, conditions and underwriting approval.",
+        "link": "https://www.hoinow.com/home-insurance.html"
+      }
+    },
+    "images": {
+      "square": "data/images/hoinow/hoinow-20270104-0930.png",
+      "pin": "data/images/hoinow/hoinow-20270104-0930-pin.png"
+    }
   }
 ]
