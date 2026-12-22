@@ -1,8 +1,8 @@
 {
   "by_hour": {
     "9": {
-      "posts": 4,
-      "engagement": 6
+      "posts": 5,
+      "engagement": 8
     },
     "12": {
       "posts": 4,
@@ -13,8 +13,13 @@
       "engagement": 6
     }
   },
-  "updated": "2026-12-22T11:29:55",
+  "updated": "2026-12-22T19:17:29",
   "top": [
+    [
+      2,
+      "When is hurricane season, and can it delay my closing?",
+      "finehomeloan-20261222-0900"
+    ],
     [
       2,
       "Taught by someone who has seen the house side, too",
@@ -59,11 +64,6 @@
       2,
       "Buying a home in Escambia County, Florida",
       "finehomeloan-20261205-1000"
-    ],
-    [
-      2,
-      "Buying a home in Baldwin County, Alabama",
-      "finehomeloan-20261208-0900"
     ]
   ]
 }

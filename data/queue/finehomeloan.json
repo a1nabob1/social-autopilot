@@ -1278,8 +1278,46 @@
     ],
     "created_at": "2026-12-08T08:18:06-06:00",
     "created_run": "48079733514",
-    "results": {},
-    "status": "approved",
+    "results": {
+      "facebook": {
+        "ok": true,
+        "at": "2026-12-22T13:16:18-06:00",
+        "id": "248292782043176_1769820681814065",
+        "url": "https://facebook.com/248292782043176_1769820681814065"
+      },
+      "instagram": {
+        "ok": true,
+        "at": "2026-12-22T13:16:18-06:00",
+        "id": "18168663187433799"
+      },
+      "linkedin": {
+        "ok": true,
+        "at": "2026-12-22T13:16:18-06:00",
+        "id": "urn:li:share:7541220176386596865"
+      },
+      "google_business": {
+        "ok": true,
+        "at": "2026-12-22T13:16:18-06:00",
+        "id": "accounts/116630076916804296223/locations/8666255580653191967/localPosts/4324672057958954001",
+        "url": "https://local.google.com/place?id=5567537713766944009&use=posts&lpsid=CAIQACoeChxtc3BfaDowUVdRV2ZGQUNIMmpfUXkwV0FCVkVB"
+      },
+      "pinterest": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "threads": {
+        "ok": true,
+        "at": "2026-12-22T13:16:18-06:00",
+        "id": "18018934835760760"
+      },
+      "bluesky": {
+        "ok": true,
+        "at": "2026-12-22T13:16:18-06:00",
+        "id": "at://did:plc:3cub66ckkxycxjkjerkghmuy/app.bsky.feed.post/3n5brdojznd2c",
+        "url": "https://bsky.app/profile/a1nabob.bsky.social/post/3n5brdojznd2c"
+      }
+    },
+    "status": "posted",
     "captions": {
       "facebook": {
         "text": "Wondering about this? You're not alone.\n\nWhen is hurricane season, and can it delay my closing?\n\nHurricane season runs from June 1 through November 30. When a named storm threatens, insurers usually stop issuing new policies until it passes, and a loan can't close without insurance, so allow a little flexibility in your closing date during those months.\n\nStart your application: https://finehomeloan.com/moving-to-the-gulf-coast.html\nCall (251) 616-0005\n\nBrian Lehmann, NMLS #369470 | Weber Mortgage, NMLS #219938 | Equal Housing Opportunity. Not a commitment to lend. All loans subject to credit approval.\n\n#HomeLoans #BaldwinCounty #VALoans",
@@ -1314,7 +1352,10 @@
     "images": {
       "square": "data/images/finehomeloan/finehomeloan-20261222-0900.png",
       "pin": "data/images/finehomeloan/finehomeloan-20261222-0900-pin.png"
-    }
+    },
+    "posted_at": "2026-12-22T13:16:18-06:00",
+    "counted": true,
+    "engagement": 2
   },
   {
     "id": "finehomeloan-20261224-1200",
