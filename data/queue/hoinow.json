@@ -1786,8 +1786,45 @@
     ],
     "created_at": "2026-12-09T08:47:17-06:00",
     "created_run": "48328071842",
-    "results": {},
-    "status": "approved",
+    "results": {
+      "facebook": {
+        "ok": true,
+        "at": "2026-12-23T13:56:15-06:00",
+        "id": "271404122715603_122344543844241570",
+        "url": "https://facebook.com/271404122715603_122344543844241570"
+      },
+      "instagram": {
+        "ok": true,
+        "at": "2026-12-23T13:56:15-06:00",
+        "id": "17969043678248745"
+      },
+      "linkedin": {
+        "ok": true,
+        "at": "2026-12-23T13:56:15-06:00",
+        "id": "urn:li:share:7541592660621324288"
+      },
+      "google_business": {
+        "ok": true,
+        "at": "2026-12-23T13:56:15-06:00",
+        "id": "accounts/116630076916804296223/locations/3382556625749187231/localPosts/1902017730518388973",
+        "url": "https://local.google.com/place?id=16041819280257758456&use=posts&lpsid=CAIQACoeChxtc3BfaDpzcmVoSEdCVzlzTnhPdUFldDM4bENB"
+      },
+      "pinterest": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "threads": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "bluesky": {
+        "ok": true,
+        "at": "2026-12-23T13:56:15-06:00",
+        "id": "at://did:plc:3cub66ckkxycxjkjerkghmuy/app.bsky.feed.post/3n5edyxqr532e",
+        "url": "https://bsky.app/profile/a1nabob.bsky.social/post/3n5edyxqr532e"
+      }
+    },
+    "status": "posted",
     "captions": {
       "facebook": {
         "text": "Here's how we can help:\n\nAlabama car insurance in Baldwin County, with help from a local agent\n\nAlabama car insurance for Baldwin County drivers from a licensed Fairhope agent: state minimums, uninsured motorist, full coverage, motorcycle, boat and RV.\n\nGet a free quote: https://www.hoinow.com/auto-insurance.html\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#BaldwinCounty #MobileBay #AlabamaInsurance",
@@ -1822,7 +1859,10 @@
     "images": {
       "square": "data/images/hoinow/hoinow-20261223-1200.png",
       "pin": "data/images/hoinow/hoinow-20261223-1200-pin.png"
-    }
+    },
+    "posted_at": "2026-12-23T13:56:15-06:00",
+    "counted": true,
+    "engagement": 2
   },
   {
     "id": "hoinow-20261225-1000",
