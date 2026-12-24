@@ -1381,8 +1381,46 @@
     ],
     "created_at": "2026-12-10T16:32:49-06:00",
     "created_run": "48663449255",
-    "results": {},
-    "status": "approved",
+    "results": {
+      "facebook": {
+        "ok": true,
+        "at": "2026-12-24T13:57:40-06:00",
+        "id": "248292782043176_1772218821574251",
+        "url": "https://facebook.com/248292782043176_1772218821574251"
+      },
+      "instagram": {
+        "ok": true,
+        "at": "2026-12-24T13:57:40-06:00",
+        "id": "17914689924599295"
+      },
+      "linkedin": {
+        "ok": true,
+        "at": "2026-12-24T13:57:40-06:00",
+        "id": "urn:li:share:7541955339089281024"
+      },
+      "google_business": {
+        "ok": true,
+        "at": "2026-12-24T13:57:40-06:00",
+        "id": "accounts/116630076916804296223/locations/8666255580653191967/localPosts/6865554231063760762",
+        "url": "https://local.google.com/place?id=5567537713766944009&use=posts&lpsid=CAIQACoeChxtc3BfaDpCQzFlb1FwdWd5MGhfbHg4cUxNcWJB"
+      },
+      "pinterest": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "threads": {
+        "ok": true,
+        "at": "2026-12-24T13:57:40-06:00",
+        "id": "18393755566233255"
+      },
+      "bluesky": {
+        "ok": true,
+        "at": "2026-12-24T13:57:40-06:00",
+        "id": "at://did:plc:3cub66ckkxycxjkjerkghmuy/app.bsky.feed.post/3n5gul5j45h2w",
+        "url": "https://bsky.app/profile/a1nabob.bsky.social/post/3n5gul5j45h2w"
+      }
+    },
+    "status": "posted",
     "captions": {
       "facebook": {
         "text": "\n\nPlanning a move next year?\n\nMoving to the Gulf Coast in the new year? Our guide covers neighborhoods, taxes and what to expect.\n\nStart your application: https://finehomeloan.com/moving-to-the-gulf-coast.html\nCall (251) 616-0005\n\nBrian Lehmann, NMLS #369470 | Weber Mortgage, NMLS #219938 | Equal Housing Opportunity. Not a commitment to lend. All loans subject to credit approval.\n\n#VALoans #MortgageTips #FirstTimeHomeBuyer",
@@ -1417,7 +1455,10 @@
     "images": {
       "square": "data/images/finehomeloan/finehomeloan-20261224-1200.png",
       "pin": "data/images/finehomeloan/finehomeloan-20261224-1200-pin.png"
-    }
+    },
+    "posted_at": "2026-12-24T13:57:40-06:00",
+    "counted": true,
+    "engagement": 2
   },
   {
     "id": "finehomeloan-20261226-1000",

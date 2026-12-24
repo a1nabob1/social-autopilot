@@ -5,15 +5,15 @@
       "engagement": 8
     },
     "12": {
-      "posts": 4,
-      "engagement": 8
+      "posts": 5,
+      "engagement": 10
     },
     "10": {
       "posts": 4,
       "engagement": 6
     }
   },
-  "updated": "2026-12-24T13:45:35",
+  "updated": "2026-12-24T19:58:40",
   "top": [
     [
       2,
@@ -34,6 +34,11 @@
       2,
       "Property taxes in Baldwin County vs. Escambia County",
       "finehomeloan-20261210-1200"
+    ],
+    [
+      2,
+      "Planning a move next year?",
+      "finehomeloan-20261224-1200"
     ],
     [
       2,
@@ -59,11 +64,6 @@
       2,
       "Can I buy a beach condo as a second home and rent it out sometimes?",
       "finehomeloan-20261212-1000"
-    ],
-    [
-      2,
-      "Buying a home in Escambia County, Florida",
-      "finehomeloan-20261205-1000"
     ]
   ]
 }
