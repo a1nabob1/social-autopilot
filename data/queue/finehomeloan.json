@@ -1484,8 +1484,46 @@
     ],
     "created_at": "2026-12-26T07:42:03-06:00",
     "created_run": "51955906044",
-    "results": {},
-    "status": "approved",
+    "results": {
+      "facebook": {
+        "ok": true,
+        "at": "2026-12-26T11:46:55-06:00",
+        "id": "248292782043176_1774476361348497",
+        "url": "https://facebook.com/248292782043176_1774476361348497"
+      },
+      "instagram": {
+        "ok": true,
+        "at": "2026-12-26T11:46:55-06:00",
+        "id": "18120206534125404"
+      },
+      "linkedin": {
+        "ok": true,
+        "at": "2026-12-26T11:46:55-06:00",
+        "id": "urn:li:share:7542647232177524736"
+      },
+      "google_business": {
+        "ok": true,
+        "at": "2026-12-26T11:46:55-06:00",
+        "id": "accounts/116630076916804296223/locations/8666255580653191967/localPosts/7030030353890160402",
+        "url": "https://local.google.com/place?id=5567537713766944009&use=posts&lpsid=CAIQACoeChxtc3BfaDpicWszUTJmenI1akVTdHJ3cXpETG1R"
+      },
+      "pinterest": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "threads": {
+        "ok": true,
+        "at": "2026-12-26T11:46:55-06:00",
+        "id": "18114279143251083"
+      },
+      "bluesky": {
+        "ok": true,
+        "at": "2026-12-26T11:46:55-06:00",
+        "id": "at://did:plc:3cub66ckkxycxjkjerkghmuy/app.bsky.feed.post/3n5lo7dgchi2r",
+        "url": "https://bsky.app/profile/a1nabob.bsky.social/post/3n5lo7dgchi2r"
+      }
+    },
+    "status": "posted",
     "captions": {
       "facebook": {
         "text": "Let's clear this one up:\n\nWill my taxes match the seller's bill?\n\nNot always. In Florida the assessed value resets after a sale and the seller's exemptions don't transfer. In Alabama the class can change if you use the home differently than the seller did, for example by renting out a home the seller lived in.\n\nStart your application: https://finehomeloan.com/gulf-coast-property-taxes.html\nCall (251) 616-0005 or email brian@balehmann.com\n\nBrian Lehmann, NMLS #369470 | Weber Mortgage, NMLS #219938 | Equal Housing Opportunity. Not a commitment to lend. All loans subject to credit approval.\n\n#GulfCoastHomes #HomeLoans #MortgageTips",
@@ -1520,7 +1558,10 @@
     "images": {
       "square": "data/images/finehomeloan/finehomeloan-20261226-1000.png",
       "pin": "data/images/finehomeloan/finehomeloan-20261226-1000-pin.png"
-    }
+    },
+    "posted_at": "2026-12-26T11:46:55-06:00",
+    "counted": true,
+    "engagement": 2
   },
   {
     "id": "finehomeloan-20261229-0900",

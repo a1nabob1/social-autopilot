@@ -1,8 +1,8 @@
 {
   "by_hour": {
     "9": {
-      "posts": 9,
-      "engagement": 18
+      "posts": 10,
+      "engagement": 20
     },
     "12": {
       "posts": 5,
@@ -13,7 +13,7 @@
       "engagement": 10
     }
   },
-  "updated": "2026-12-26T13:41:58",
+  "updated": "2026-12-26T17:46:45",
   "top": [
     [
       2,
@@ -47,6 +47,11 @@
     ],
     [
       2,
+      "Keeping a home up north? Settle which one is primary",
+      "hoinow-20261226-0900"
+    ],
+    [
+      2,
       "Hurricane season ends November 30",
       "hoinow-20261127-1000"
     ],
@@ -59,11 +64,6 @@
       2,
       "Home, flood and auto insurance in Daphne, Alabama",
       "hoinow-20261202-1200"
-    ],
-    [
-      2,
-      "Gulf Shores condo insurance for Orange Beach and Baldwin County owners",
-      "hoinow-20261130-0930"
     ]
   ]
 }

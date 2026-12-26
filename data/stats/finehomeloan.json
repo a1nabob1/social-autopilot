@@ -9,12 +9,17 @@
       "engagement": 10
     },
     "10": {
-      "posts": 4,
-      "engagement": 6
+      "posts": 5,
+      "engagement": 8
     }
   },
-  "updated": "2026-12-26T13:42:05",
+  "updated": "2026-12-26T17:48:00",
   "top": [
+    [
+      2,
+      "Will my taxes match the seller's bill?",
+      "finehomeloan-20261226-1000"
+    ],
     [
       2,
       "When is hurricane season, and can it delay my closing?",
@@ -59,11 +64,6 @@
       2,
       "Can I use a VA loan on a Gulf Shores condo?",
       "finehomeloan-20261217-1200"
-    ],
-    [
-      2,
-      "Can I buy a beach condo as a second home and rent it out sometimes?",
-      "finehomeloan-20261212-1000"
     ]
   ]
 }
