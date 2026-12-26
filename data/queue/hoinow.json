@@ -2461,5 +2461,67 @@
       "square": "data/images/hoinow/hoinow-20270108-1000.png",
       "pin": "data/images/hoinow/hoinow-20270108-1000-pin.png"
     }
+  },
+  {
+    "id": "hoinow-20270109-0900",
+    "brand": "hoinow",
+    "slot": "2027-01-09T09:00:00-06:00",
+    "kind": "spotlight",
+    "source_key": "spot|https://www.hoinow.com/home-insurance.html",
+    "variant": 0,
+    "hook": "Have you seen this?",
+    "headline": "Alabama homeowners insurance in Baldwin County: protect your home with help",
+    "body": "Alabama homeowners insurance for Baldwin County from a licensed Fairhope agent, built around hurricane, wind and hail risk. See your options in about 5 minutes.",
+    "url": "https://www.hoinow.com/home-insurance.html",
+    "label": "GUIDE",
+    "slides": [],
+    "photo": "https://www.hoinow.com/images/storm-shutters.jpg",
+    "cta": "Get a free quote",
+    "hashtags": [
+      "#HomeInsurance",
+      "#MobileBay",
+      "#AlabamaInsurance",
+      "#BaldwinCounty",
+      "#GulfCoast"
+    ],
+    "created_at": "2026-12-26T06:55:39-06:00",
+    "created_run": "51950717255",
+    "results": {},
+    "status": "approved",
+    "captions": {
+      "facebook": {
+        "text": "Have you seen this?\n\nAlabama homeowners insurance in Baldwin County: protect your home with help\n\nAlabama homeowners insurance for Baldwin County from a licensed Fairhope agent, built around hurricane, wind and hail risk. See your options in about 5 minutes.\n\nGet a free quote: https://www.hoinow.com/home-insurance.html\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#HomeInsurance #MobileBay #AlabamaInsurance",
+        "first_comment": "Get a free quote: https://www.hoinow.com/home-insurance.html"
+      },
+      "instagram": {
+        "text": "Have you seen this?\n\nAlabama homeowners insurance in Baldwin County: protect your home with help\n\nAlabama homeowners insurance for Baldwin County from a licensed Fairhope agent, built around hurricane, wind and hail risk. See your options in about 5 minutes.\n\nLink in bio, or visit hoinow.com\nCall (251) 929-8093\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n.\n#HomeInsurance #MobileBay #AlabamaInsurance #BaldwinCounty #GulfCoast",
+        "first_comment": "Get a free quote: https://www.hoinow.com/home-insurance.html"
+      },
+      "linkedin": {
+        "text": "Alabama homeowners insurance in Baldwin County: protect your home with help\n\nAlabama homeowners insurance for Baldwin County from a licensed Fairhope agent, built around hurricane, wind and hail risk. See your options in about 5 minutes.\n\nGet a free quote: https://www.hoinow.com/home-insurance.html\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#HomeInsurance #MobileBay #AlabamaInsurance"
+      },
+      "google_business": {
+        "text": "Alabama homeowners insurance in Baldwin County: protect your home with help\n\nAlabama homeowners insurance for Baldwin County from a licensed Fairhope agent, built around hurricane, wind and hail risk. See your options in about 5 minutes.\n\nCoverage is subject to policy terms, conditions and underwriting approval.",
+        "button": "LEARN_MORE",
+        "link": "https://www.hoinow.com/home-insurance.html"
+      },
+      "pinterest": {
+        "title": "Alabama homeowners insurance in Baldwin County: protect your home with help",
+        "text": "Alabama homeowners insurance for Baldwin County from a licensed Fairhope agent, built around hurricane, wind and hail risk. See your options in about 5 minutes. Alabama Coastal Insurance, Fairhope, AL. Coverage is subject to policy terms, conditions and underwriting approval.",
+        "link": "https://www.hoinow.com/home-insurance.html"
+      },
+      "threads": {
+        "text": "Alabama homeowners insurance in Baldwin County: protect your home with help Alabama homeowners insurance for Baldwin County from a licensed Fairhope agent, built around hurricane, wind and hail risk. See your options in about 5 minutes.\n\nCoverage is subject to policy terms, conditions and underwriting approval.",
+        "first_comment": "Get a free quote: https://www.hoinow.com/home-insurance.html"
+      },
+      "bluesky": {
+        "text": "Alabama homeowners insurance in Baldwin County: protect your home with help. Alabama homeowners insurance for Baldwin County from a licensed Fairhope agent, built around...\nhttps://www.hoinow.com/home-insurance.html\nCoverage is subject to policy terms, conditions and underwriting approval.",
+        "link": "https://www.hoinow.com/home-insurance.html"
+      }
+    },
+    "images": {
+      "square": "data/images/hoinow/hoinow-20270109-0900.png",
+      "pin": "data/images/hoinow/hoinow-20270109-0900-pin.png"
+    }
   }
 ]
