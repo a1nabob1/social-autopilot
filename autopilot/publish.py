@@ -26,6 +26,17 @@ def _check(r):
     return r.json() if r.content else {}
 
 
+# ---------------- AI label (Meta rule since Dec 2, 2026) ----------------
+GRAPH_AI = "https://graph.facebook.com/v27.0"  # first version that can add the AI label to a Page post
+
+
+def needs_ai_label(post):
+    """True when the graphic uses a website photo, unless that photo is listed in real_photos in config.toml."""
+    s = config()["settings"]
+    photo = post.get("photo") or ""
+    return bool(s.get("ai_label", False) and photo and not any(x in photo for x in s.get("real_photos", [])))
+
+
 # ---------------- Facebook Page ----------------
 _page_tokens = {}
 
@@ -59,7 +70,15 @@ def facebook(post, brand, cap):
             _check(http().post(f"{GRAPH}/{j['id']}/comments", data={"message": cap["first_comment"], "access_token": token}, timeout=30))
         except Exception as e:
             log(f"  facebook first comment failed: {e}")
-    return {"id": j["id"], "url": f"https://facebook.com/{j['id']}"}
+    out = {"id": j["id"], "url": f"https://facebook.com/{j['id']}"}
+    if needs_ai_label(post):  # Facebook adds the label by editing the live post; a failure never undoes or repeats the post
+        try:
+            _check(http().post(f"{GRAPH_AI}/{j['id']}", data={"is_ai_generated": "true", "access_token": token}, timeout=30))
+            out["ai_label"] = "added"
+        except Exception as e:
+            out["ai_label"] = "ADD BY HAND in the Facebook app"
+            log(f"  facebook AI label failed, add it by hand: {str(e).replace(token, '***')}")
+    return out
 
 
 # ---------------- Instagram (business account linked to the Page) ----------------
@@ -68,14 +87,15 @@ def instagram(post, brand, cap):
     if not (ig and token):
         raise Skip("not connected")
     slides = post["images"].get("slides")
+    label = {"is_ai_generated": "true"} if needs_ai_label(post) else {}  # on a carousel this goes on the parent only
     if slides:
         kids = [_check(http().post(f"{GRAPH}/{ig}/media", data={"image_url": public_url(s), "is_carousel_item": "true",
                                                                 "access_token": token}, timeout=60))["id"] for s in slides]
         cid = _check(http().post(f"{GRAPH}/{ig}/media", data={"media_type": "CAROUSEL", "children": ",".join(kids),
-                                                              "caption": cap["text"], "access_token": token}, timeout=60))["id"]
+                                                              "caption": cap["text"], "access_token": token, **label}, timeout=60))["id"]
     else:
         cid = _check(http().post(f"{GRAPH}/{ig}/media", data={"image_url": public_url(post["images"]["square"]),
-                                                              "caption": cap["text"], "access_token": token}, timeout=60))["id"]
+                                                              "caption": cap["text"], "access_token": token, **label}, timeout=60))["id"]
     for _ in range(12):  # wait for Instagram to finish processing
         st = _check(http().get(f"{GRAPH}/{cid}", params={"fields": "status_code", "access_token": token}, timeout=30))
         if st.get("status_code") in ("FINISHED", None):
@@ -89,7 +109,7 @@ def instagram(post, brand, cap):
             _check(http().post(f"{GRAPH}/{j['id']}/comments", data={"message": cap["first_comment"], "access_token": token}, timeout=30))
         except Exception as e:
             log(f"  instagram first comment failed: {e}")
-    return {"id": j["id"]}
+    return {"id": j["id"], **({"ai_label": "added"} if label else {})}
 
 
 # ---------------- LinkedIn (company page or personal profile) ----------------
@@ -191,8 +211,9 @@ def threads(post, brand, cap):
         raise Skip("not connected")
     uid = env(brand["id"], "THREADS_USER_ID") or "me"  # the key already says which account it is
     base = "https://graph.threads.net/v1.0"
+    label = {"is_made_with_ai": "true"} if needs_ai_label(post) else {}
     cid = _check(http().post(f"{base}/{uid}/threads", data={"media_type": "IMAGE", "image_url": public_url(post["images"]["square"]),
-                                                            "text": cap["text"], "access_token": token}, timeout=60))["id"]
+                                                            "text": cap["text"], "access_token": token, **label}, timeout=60))["id"]
     time.sleep(20)  # Threads asks for a short wait before publishing
     j = _check(http().post(f"{base}/{uid}/threads_publish", data={"creation_id": cid, "access_token": token}, timeout=60))
     if cap.get("first_comment"):
@@ -203,7 +224,7 @@ def threads(post, brand, cap):
             _check(http().post(f"{base}/{uid}/threads_publish", data={"creation_id": rid, "access_token": token}, timeout=60))
         except Exception as e:
             log(f"  threads reply failed: {e}")
-    return {"id": j["id"]}
+    return {"id": j["id"], **({"ai_label": "added"} if label else {})}
 
 
 # ---------------- Bluesky ----------------
