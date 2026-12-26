@@ -15,6 +15,7 @@ gemini_model = "gemini-flash-latest"
 first_comment = true         # put the website link in the first comment on Instagram/Facebook/Threads
 ai_label = true              # add the AI label on Facebook, Instagram and Threads when a post uses a website photo
 real_photos = ["brian-lehmann.jpg"]  # real camera photos: posts using these are not labeled. Add file names here.
+avoid_words = ["Baldwin"]    # skip website text that uses these words (say Gulf Coast, not one county)
 learn_best_times = true      # move posts toward the hours your audience engages most
 exclude_paths = ["thank", "privacy", "terms", "404", "sitemap", "admin", "/quote", "/apply"]
 
@@ -25,6 +26,7 @@ short = "hoinow.com"
 site = "https://www.hoinow.com"
 sitemap = "https://www.hoinow.com/sitemap.xml"
 phone = "(251) 929-8093"
+email = "brian@hoinow.com"
 industry = "insurance"
 location = "Fairhope, AL"
 audience = "Gulf Coast homeowners and drivers"
@@ -35,7 +37,7 @@ logo = ""                    # optional: path or URL of a square logo; otherwise
 cta = "Get a free quote"
 cta_url = "https://www.hoinow.com/quote.html"
 disclaimer = "Coverage is subject to policy terms, conditions and underwriting approval."
-hashtags = ["#FairhopeAL", "#BaldwinCounty", "#AlabamaInsurance", "#GulfCoast", "#HomeInsurance", "#FloodInsurance", "#MobileBay", "#InsuranceTips"]
+hashtags = ["#FairhopeAL", "#CoastalAlabama", "#AlabamaInsurance", "#GulfCoast", "#HomeInsurance", "#FloodInsurance", "#MobileBay", "#InsuranceTips"]
 platforms = ["facebook", "instagram", "linkedin", "google_business", "pinterest", "threads", "bluesky"]
 schedule = ["Mon 09:30", "Wed 12:00", "Fri 10:00", "Sat 09:00"]
 # Content categories (SocialBee-style): how often each kind of post is used, in rotation.
@@ -48,8 +50,9 @@ short = "finehomeloan.com"
 site = "https://finehomeloan.com"
 sitemap = "https://finehomeloan.com/sitemap.xml"
 phone = "(251) 616-0005"
+email = "brian@balehmann.com"
 industry = "mortgage"
-location = "Baldwin County, AL & Escambia County, FL"
+location = "Gulf Coast Alabama & Northwest Florida"
 audience = "Gulf Coast home buyers and homeowners"
 primary = "#17324D"
 secondary = "#1F5C8B"
@@ -60,7 +63,7 @@ cta_url = "https://finehomeloan.com/apply.html"
 # Required on every mortgage post. Check these numbers before going live.
 disclaimer = "Brian Lehmann, NMLS #369470 | Weber Mortgage, NMLS #219938 | Equal Housing Opportunity. Not a commitment to lend. All loans subject to credit approval."
 short_disclaimer = "Brian Lehmann NMLS #369470 | Weber Mortgage NMLS #219938 | Equal Housing Opportunity"
-hashtags = ["#GulfCoastHomes", "#BaldwinCounty", "#PensacolaRealEstate", "#FirstTimeHomeBuyer", "#VALoans", "#HomeLoans", "#MortgageTips", "#FairhopeAL"]
+hashtags = ["#GulfCoastHomes", "#GulfCoast", "#PensacolaRealEstate", "#FirstTimeHomeBuyer", "#VALoans", "#HomeLoans", "#MortgageTips", "#FairhopeAL"]
 # Pinterest: own account "Home Mortgage with Brian Lehmann" (separate from the insurance account)
 platforms = ["facebook", "instagram", "linkedin", "google_business", "pinterest", "threads", "bluesky"]
 schedule = ["Tue 09:00", "Thu 12:00", "Sat 10:00"]
