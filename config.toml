@@ -13,6 +13,8 @@ public_base_url = "https://raw.githubusercontent.com/a1nabob1/social-autopilot/m
 ai = "none"                  # "none" (free templates) or "gemini" (Google's free tier; set GEMINI_API_KEY)
 gemini_model = "gemini-flash-latest"
 first_comment = true         # put the website link in the first comment on Instagram/Facebook/Threads
+ai_label = true              # add the AI label on Facebook, Instagram and Threads when a post uses a website photo
+real_photos = ["brian-lehmann.jpg"]  # real camera photos: posts using these are not labeled. Add file names here.
 learn_best_times = true      # move posts toward the hours your audience engages most
 exclude_paths = ["thank", "privacy", "terms", "404", "sitemap", "admin", "/quote", "/apply"]
 
