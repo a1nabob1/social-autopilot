@@ -40,6 +40,36 @@ def short_headline(text, limit=80):
     return trim(text, limit).rstrip(".")
 
 
+def avoid(text):
+    """True when text names something listed in avoid_words (config.toml), such as one county."""
+    low = text.lower()
+    return any(w.lower() in low for w in config()["settings"].get("avoid_words", []))
+
+
+def cand_text(c):
+    """The parts of a candidate that would show in the post."""
+    return " ".join([c["headline"], trim(c["body"] or "", 420)] + [s["h"] + " " + s["t"] for s in c.get("slides", [])])
+
+
+def refresh_queue(queue, brand):
+    """Brings posts that are still waiting in line up to date with config.toml. Your own posts are never dropped."""
+    keep = []
+    for p in queue:
+        if p["status"] not in ("approved", "draft", "needs_review") or p.get("results"):
+            keep.append(p)
+            continue
+        mine = p.get("approved_by_you") or p["source_key"].startswith("csv|")
+        if avoid(" ".join([p["hook"], cand_text(p)])) and not mine:
+            log(f"[{brand['id']}] replacing {p['id']}: uses a word in avoid_words")
+            continue  # the open slot is filled again below
+        if not mine and (avoid(json.dumps(p["captions"])) or brand.get("email", "") not in p["captions"]["facebook"]["text"]):
+            tags = [h for h in p["hashtags"] if h in brand["hashtags"]]
+            p["hashtags"] = (tags + [h for h in brand["hashtags"] if h not in tags])[:5]
+            p["captions"] = captions(p, brand)
+        keep.append(p)
+    return keep
+
+
 def slots(brand, days):
     """Upcoming publish times from the brand's weekly schedule (e.g. 'Tue 09:00')."""
     zone, start = tz(), now()
@@ -99,7 +129,7 @@ def candidates(brand, store, kind):
         elif kind == "local":
             if any(w in p["url"].lower() for w in LOCAL_WORDS) and p["description"]:
                 out.append({"key": f"local|{p['url']}", "headline": p["h1"], "body": p["description"], "page": p})
-    return out
+    return [c for c in out if not avoid(cand_text(c))]
 
 
 def headkey(text):
@@ -193,15 +223,18 @@ def captions(post, brand):
     if post["slides"]:
         core += "\n\n" + "\n".join(f"- {s['h']}" for s in post["slides"])
     link_line = f"{post['cta']}: {post['url']}"
+    email = brand.get("email", "")
+    reach = f"{brand['phone']} or email {email}" if email else brand["phone"]
+    pin_end = f" {reach}. {brand['name']}, {brand['location']}. {short_disc}"
     c = {
-        "facebook": {"text": f"{core}\n\n{link_line}\nCall {brand['phone']}\n\n{disc}\n\n{' '.join(post['hashtags'][:3])}"},
-        "instagram": {"text": f"{core}\n\nLink in bio, or visit {brand['short']}\nCall {brand['phone']}\n\n{disc}\n.\n{tags}"},
-        "linkedin": {"text": f"{post['headline']}\n\n{post['body']}\n\n{link_line}\n\n{disc}\n\n{' '.join(post['hashtags'][:3])}"},
+        "facebook": {"text": f"{core}\n\n{link_line}\nCall {reach}\n\n{disc}\n\n{' '.join(post['hashtags'][:3])}"},
+        "instagram": {"text": f"{core}\n\nLink in bio, or visit {brand['short']}\nCall {reach}\n\n{disc}\n.\n{tags}"},
+        "linkedin": {"text": f"{post['headline']}\n\n{post['body']}\n\n{link_line}\nCall {reach}\n\n{disc}\n\n{' '.join(post['hashtags'][:3])}"},
         "google_business": {"text": compliance.scrub_for_google(f"{post['headline']}\n\n{post['body']}\n\n{disc}")[:1450],
                             "button": "LEARN_MORE", "link": post["url"]},
         "pinterest": {"title": post["headline"][:100],
-                      "text": trim(f"{post['body']} {brand['name']}, {brand['location']}. {short_disc}", 490), "link": post["url"]},
-        "threads": {"text": trim(f"{post['headline']}\n\n{post['body']}", 400 - len(short_disc)) + f"\n\n{short_disc}"},
+                      "text": trim(post["body"], 490 - len(pin_end)) + pin_end, "link": post["url"]},
+        "threads": {"text": trim(f"{post['headline']}\n\n{post['body']}", 400 - len(short_disc)) + f"\n\n{reach}\n\n{short_disc}"},
         "bluesky": {"text": _bsky(post, short_disc), "link": post["url"]},
     }
     if first_comment:
@@ -222,7 +255,7 @@ def run_id():
 def plan_brand(brand, store):
     s = config()["settings"]
     qpath = DATA / "queue" / f"{brand['id']}.json"
-    queue = load_json(qpath, [])
+    queue = refresh_queue(load_json(qpath, []), brand)
     hist_path = DATA / "history" / f"{brand['id']}.json"
     history = load_json(hist_path, {})
     taken_slots = {p["slot"] for p in queue if p.get("slot")}
@@ -238,6 +271,11 @@ def plan_brand(brand, store):
             continue
         options = []
         # 1. new or changed website pages go first (Publer/FeedHive-style auto-posting from your site)
+        while store.get("fresh"):  # pass over new pages already waiting in line, or that use a word in avoid_words
+            pg = store["pages"].get(store["fresh"][0]["url"])
+            if not pg or headkey(pg["h1"]) not in taken_keys and not avoid(" ".join([pg["h1"], pg["description"] or (pg["sections"][0]["p"][0] if pg["sections"] else "")])):
+                break
+            store["fresh"].pop(0)
         if store.get("fresh") and new_this_week < s.get("max_new_page_posts_per_week", 3):
             f = store["fresh"][0]
             page = store["pages"].get(f["url"])
