@@ -43,8 +43,8 @@
       "your socialsdone for the week",
       "your week of posts"
     ],
-    "hash": "c4a1476c98d52836fb2ad3e8969a0cbcf5ac4df9",
-    "checked": "2026-12-21"
+    "hash": "d8d54f6e19e996f4269ea328605da99b26b4c048",
+    "checked": "2026-12-28"
   },
   "https://www.mymarky.ai/pricing": {
     "lines": [
@@ -54,8 +54,8 @@
       "questions and answers",
       "try any plan free for 14 days"
     ],
-    "hash": "fcd190d14ab66e01028d3ecf77c6393c17f076fa",
-    "checked": "2026-12-21"
+    "hash": "80d1832b7fc4f39e2002dac2071620277c30d81a",
+    "checked": "2026-12-28"
   },
   "https://www.mymarky.ai/features/generate": {
     "lines": [
@@ -74,8 +74,8 @@
       "we analyze your business",
       "we create onbrand copy and designs"
     ],
-    "hash": "a4a0aaaa00ac6df341e3e49e1c473dca9028028b",
-    "checked": "2026-12-21"
+    "hash": "d0dd91f206399f0f7f8f3f980171e703f382b12a",
+    "checked": "2026-12-28"
   },
   "https://www.mymarky.ai/agents": {
     "lines": [
@@ -101,8 +101,8 @@
       "use marky from your own code",
       "when the marky connector appears click connect and allow"
     ],
-    "hash": "bc9166d03c169dc18194b965bda644e37a1ad95c",
-    "checked": "2026-12-21"
+    "hash": "1dfbfff314692fa43f61f656378b2e54a18416a1",
+    "checked": "2026-12-28"
   },
   "https://www.mymarky.ai/blog": {
     "lines": [
@@ -186,8 +186,8 @@
       "your posts can now move",
       "your real website photos are back in your posts"
     ],
-    "hash": "e9d89ed24b736289be5bea875aad9f556c15eb1e",
-    "checked": "2026-12-21"
+    "hash": "e939f1d1776883671473acdc13257d9c45cd0a94",
+    "checked": "2026-12-28"
   },
   "https://socialbee.com/features/": {
     "lines": [
@@ -255,8 +255,8 @@
       "workspaces",
       "zapier"
     ],
-    "hash": "39ddfa1aa6daae88ef77b517bf508fec3bc8186b",
-    "checked": "2026-12-21"
+    "hash": "19f6e98495fe2ddcd3d6a91897e9a6777adc608c",
+    "checked": "2026-12-28"
   },
   "https://socialbee.com/pricing/": {
     "lines": [
@@ -378,8 +378,8 @@
       "youtube channels",
       "youtube comments"
     ],
-    "hash": "f6e3fb3f5c5342f577adc6d817cbf36e575a59fe",
-    "checked": "2026-12-21"
+    "hash": "eaa77884151a62faced784a7c8ee96d4d44f92bc",
+    "checked": "2026-12-28"
   },
   "https://publer.com/features": {
     "lines": [
@@ -403,27 +403,59 @@
       "streamline your socialmedia  get real results",
       "why choose publer"
     ],
-    "hash": "864f8d254b5b443894656297943cdc59da5f8cc7",
-    "checked": "2026-12-21"
+    "hash": "c09ac068f3bdd34eb3f10d8d24657a5fbd0794a5",
+    "checked": "2026-12-28"
   },
   "https://publer.com/plans": {
     "lines": [
+      "1 user",
+      "1 workspace",
+      "10 scheduled posts per account",
+      "11 onboarding",
+      "24hour post history",
+      "25 saved drafts",
+      "3 social accounts except",
+      "access to publer api  mcp",
+      "all in business",
+      "all in professional",
       "all major platforms and posts supported",
+      "analytics insights  reports",
+      "bankwire transfer payments",
+      "best times to post",
       "business",
+      "competitor analysis",
+      "early access to new features",
       "enterprise",
+      "eternal posts history",
+      "expedited feature requests",
       "free",
+      "free trials on paid features",
       "frequently asked questions",
       "get started now",
+      "hashtag suggestions  analytics",
+      "higher volume discounts",
+      "linkie integration",
       "log in",
       "maximize your social media impact with publer",
       "or start scheduling your posts  for free",
       "pick the perfect plan for your socials",
       "pricing",
+      "prioritized support",
       "professional",
+      "schedule 1st comments  threads",
+      "spintaxpowered post recycling",
+      "trending posts  news",
+      "twitter  x integration",
+      "unlimited ai prompts",
+      "unlimited daily posting",
+      "unlimited media storage",
+      "unlimited rss automations",
+      "unlimited scheduling  drafts",
+      "unlimited workspaces",
       "what they say about publer"
     ],
-    "hash": "7afb8c85cc6ace01ae697c15218ce089464f13da",
-    "checked": "2026-12-21"
+    "hash": "70c1afbb2e95b91c2f9363fdea22999e7de8cbc2",
+    "checked": "2026-12-28"
   },
   "https://www.feedhive.com/pricing": {
     "lines": [
@@ -537,8 +569,8 @@
       "youtube channel name generator",
       "youtube shorts scheduler"
     ],
-    "hash": "e27504bb9045022ebf59329fe62e8c96a8f305a7",
-    "checked": "2026-12-21"
+    "hash": "6dd897795ea0f05a8f63d98098c17e1615cae777",
+    "checked": "2026-12-28"
   },
   "https://metricool.com/pricing/": {
     "lines": [
@@ -571,7 +603,6 @@
       "advancedfrom 54month sign up nowincludes everything in free and starter plans plus manage up to 50 brands",
       "advancedfrom 67month sign up nowincludes everything in free and starter plans plus manage up to 50 brands",
       "affiliate program",
-      "agencies",
       "ai social media assistant",
       "ai social media marketing course",
       "analytics",
@@ -596,6 +627,7 @@
       "competitors",
       "complete twitterx analytics",
       "contact",
+      "content creator",
       "cookies policy",
       "custom ai assistant credits",
       "customizable report templates",
@@ -603,14 +635,17 @@
       "data studio",
       "data studio connector",
       "dedicated account manager",
+      "entrepreneurs",
       "facebook",
       "flows",
       "flows analytics and perfomance reports",
       "flows analytics and performance reports",
       "flowsfrom 10month2500 executions available from starter plans dm automations for instagram",
       "flowsfrom 12month2500 executions available from starter plans dm automations for instagram",
+      "for youagencies",
       "free social media tools",
       "free0month start now manage 1 brand",
+      "freelancer",
       "google business profile",
       "google drive and canva integration",
       "hashtag tracker",
@@ -687,8 +722,8 @@
       "youtube",
       "youtube ads bootcamp"
     ],
-    "hash": "01e2bd8c8bc22beae0e426e299fd6ad6e821ebf3",
-    "checked": "2026-12-21"
+    "hash": "fc5cd081549a8b0ad4fcfc971c4a64687d4ef8e9",
+    "checked": "2026-12-28"
   },
   "https://predis.ai/pricing/": {
     "lines": [
@@ -767,8 +802,8 @@
       "youtube ads",
       "youtube shorts maker"
     ],
-    "hash": "47b4bb0d0ad493919e11985b0f21770ffb7fb7ce",
-    "checked": "2026-12-21"
+    "hash": "1a47b78ebc19e45d367e20a79134b92ca88f8499",
+    "checked": "2026-12-28"
   },
   "https://www.ocoya.com/pricing": {
     "lines": [
@@ -875,7 +910,7 @@
       "youtube shorts",
       "zed"
     ],
-    "hash": "8b77f435f4e686e21c1d2fe5e1127b7d0f90acc2",
-    "checked": "2026-12-21"
+    "hash": "f27ff7e7123751ea8b00ad3231c8000bb11781b4",
+    "checked": "2026-12-28"
   }
 }
