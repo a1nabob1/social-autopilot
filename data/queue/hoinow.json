@@ -2094,8 +2094,47 @@
     ],
     "created_at": "2026-12-26T07:41:49-06:00",
     "created_run": "51955906044",
-    "results": {},
-    "status": "approved",
+    "results": {
+      "facebook": {
+        "ok": true,
+        "at": "2026-12-28T10:05:48-06:00",
+        "id": "271404122715603_122345474456241570",
+        "url": "https://facebook.com/271404122715603_122345474456241570",
+        "ai_label": "added"
+      },
+      "instagram": {
+        "ok": true,
+        "at": "2026-12-28T10:05:48-06:00",
+        "id": "17987979920907883",
+        "ai_label": "added"
+      },
+      "linkedin": {
+        "ok": true,
+        "at": "2026-12-28T10:05:48-06:00",
+        "id": "urn:li:share:7543346550161203200"
+      },
+      "google_business": {
+        "ok": true,
+        "at": "2026-12-28T10:05:48-06:00",
+        "id": "accounts/116630076916804296223/locations/3382556625749187231/localPosts/4525088027875889246",
+        "url": "https://local.google.com/place?id=16041819280257758456&use=posts&lpsid=CAIQACoeChxtc3BfaDpnaUpnM1JraHFBRFJTcW1uUDJEQjdB"
+      },
+      "pinterest": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "threads": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "bluesky": {
+        "ok": true,
+        "at": "2026-12-28T10:05:48-06:00",
+        "id": "at://did:plc:3cub66ckkxycxjkjerkghmuy/app.bsky.feed.post/3n5qjh3ccja22",
+        "url": "https://bsky.app/profile/a1nabob.bsky.social/post/3n5qjh3ccja22"
+      }
+    },
+    "status": "posted",
     "captions": {
       "facebook": {
         "text": "New on our website:\n\nHomeowners insurance in Mobile, Alabama\n\nHomeowners insurance in Mobile, AL from a local independent agent. Compare carriers, understand wind and hurricane deductibles, and ask about flood first.\n\nGet a free quote: https://www.hoinow.com/mobile-al-insurance.html\nCall (251) 929-8093 or email brian@hoinow.com\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#FloodInsurance #FairhopeAL #HomeInsurance",
@@ -2130,7 +2169,10 @@
     "images": {
       "square": "data/images/hoinow/hoinow-20261228-0930.png",
       "pin": "data/images/hoinow/hoinow-20261228-0930-pin.png"
-    }
+    },
+    "posted_at": "2026-12-28T10:05:48-06:00",
+    "counted": true,
+    "engagement": 2
   },
   {
     "id": "hoinow-20261230-1200",

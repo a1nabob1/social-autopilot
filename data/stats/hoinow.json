@@ -1,8 +1,8 @@
 {
   "by_hour": {
     "9": {
-      "posts": 10,
-      "engagement": 20
+      "posts": 11,
+      "engagement": 22
     },
     "12": {
       "posts": 5,
@@ -13,7 +13,7 @@
       "engagement": 10
     }
   },
-  "updated": "2026-12-28T08:02:11",
+  "updated": "2026-12-28T16:06:09",
   "top": [
     [
       2,
@@ -62,8 +62,8 @@
     ],
     [
       2,
-      "Home, flood and auto insurance in Daphne, Alabama",
-      "hoinow-20261202-1200"
+      "Homeowners insurance in Mobile, Alabama",
+      "hoinow-20261228-0930"
     ]
   ]
 }
