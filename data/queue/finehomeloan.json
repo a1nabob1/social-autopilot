@@ -1936,6 +1936,68 @@
     }
   },
   {
+    "id": "finehomeloan-20270112-0900",
+    "brand": "finehomeloan",
+    "slot": "2027-01-12T09:00:00-06:00",
+    "kind": "faq",
+    "source_key": "faq|https://finehomeloan.com/equity-check.html|What happens after I send my answers?",
+    "variant": 0,
+    "hook": "Wondering about this? You're not alone.",
+    "headline": "What happens after I send my answers?",
+    "body": "Brian reviews them and contacts you, normally within one business day, to confirm your numbers and answer your questions. It isn't an application.",
+    "url": "https://finehomeloan.com/equity-check.html",
+    "label": "FAQ",
+    "slides": [],
+    "photo": "https://finehomeloan.com/og-image.jpg",
+    "cta": "Start your application",
+    "hashtags": [
+      "#FirstTimeHomeBuyer",
+      "#FairhopeAL",
+      "#VALoans",
+      "#GulfCoastHomes",
+      "#HomeLoans"
+    ],
+    "created_at": "2026-12-29T04:51:52-06:00",
+    "created_run": "52504837366",
+    "results": {},
+    "status": "approved",
+    "captions": {
+      "facebook": {
+        "text": "Wondering about this? You're not alone.\n\nWhat happens after I send my answers?\n\nBrian reviews them and contacts you, normally within one business day, to confirm your numbers and answer your questions. It isn't an application.\n\nStart your application: https://finehomeloan.com/equity-check.html\nCall (251) 616-0005 or email brian@balehmann.com\n\nBrian Lehmann, NMLS #369470 | Weber Mortgage, NMLS #219938 | Equal Housing Opportunity. Not a commitment to lend. All loans subject to credit approval.\n\n#FirstTimeHomeBuyer #FairhopeAL #VALoans",
+        "first_comment": "Start your application: https://finehomeloan.com/equity-check.html"
+      },
+      "instagram": {
+        "text": "Wondering about this? You're not alone.\n\nWhat happens after I send my answers?\n\nBrian reviews them and contacts you, normally within one business day, to confirm your numbers and answer your questions. It isn't an application.\n\nLink in bio, or visit finehomeloan.com\nCall (251) 616-0005 or email brian@balehmann.com\n\nBrian Lehmann, NMLS #369470 | Weber Mortgage, NMLS #219938 | Equal Housing Opportunity. Not a commitment to lend. All loans subject to credit approval.\n.\n#FirstTimeHomeBuyer #FairhopeAL #VALoans #GulfCoastHomes #HomeLoans",
+        "first_comment": "Start your application: https://finehomeloan.com/equity-check.html"
+      },
+      "linkedin": {
+        "text": "What happens after I send my answers?\n\nBrian reviews them and contacts you, normally within one business day, to confirm your numbers and answer your questions. It isn't an application.\n\nStart your application: https://finehomeloan.com/equity-check.html\nCall (251) 616-0005 or email brian@balehmann.com\n\nBrian Lehmann, NMLS #369470 | Weber Mortgage, NMLS #219938 | Equal Housing Opportunity. Not a commitment to lend. All loans subject to credit approval.\n\n#FirstTimeHomeBuyer #FairhopeAL #VALoans"
+      },
+      "google_business": {
+        "text": "What happens after I send my answers?\n\nBrian reviews them and contacts you, normally within one business day, to confirm your numbers and answer your questions. It isn't an application.\n\nBrian Lehmann, NMLS #369470 | Weber Mortgage, NMLS #219938 | Equal Housing Opportunity. Not a commitment to lend. All loans subject to credit approval.",
+        "button": "LEARN_MORE",
+        "link": "https://finehomeloan.com/equity-check.html"
+      },
+      "pinterest": {
+        "title": "What happens after I send my answers?",
+        "text": "Brian reviews them and contacts you, normally within one business day, to confirm your numbers and answer your questions. It isn't an application. (251) 616-0005 or email brian@balehmann.com. Fine Home Loan, Gulf Coast Alabama & Northwest Florida. Brian Lehmann NMLS #369470 | Weber Mortgage NMLS #219938 | Equal Housing Opportunity",
+        "link": "https://finehomeloan.com/equity-check.html"
+      },
+      "threads": {
+        "text": "What happens after I send my answers? Brian reviews them and contacts you, normally within one business day, to confirm your numbers and answer your questions. It isn't an application.\n\n(251) 616-0005 or email brian@balehmann.com\n\nBrian Lehmann NMLS #369470 | Weber Mortgage NMLS #219938 | Equal Housing Opportunity",
+        "first_comment": "Start your application: https://finehomeloan.com/equity-check.html"
+      },
+      "bluesky": {
+        "text": "What happens after I send my answers?. Brian reviews them and contacts you, normally within one business day, to confirm your numbers and answer your questions.\nhttps://finehomeloan.com/equity-check.html\nBrian Lehmann NMLS #369470 | Weber Mortgage NMLS #219938 | Equal Housing Opportunity",
+        "link": "https://finehomeloan.com/equity-check.html"
+      }
+    },
+    "images": {
+      "square": "data/images/finehomeloan/finehomeloan-20270112-0900.png",
+      "pin": "data/images/finehomeloan/finehomeloan-20270112-0900-pin.png"
+    }
+  },
+  {
     "id": "finehomeloan-held-1003e16b",
     "brand": "finehomeloan",
     "slot": null,
