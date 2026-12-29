@@ -1587,8 +1587,46 @@
     ],
     "created_at": "2026-12-15T07:52:46-06:00",
     "created_run": "49555856461",
-    "results": {},
-    "status": "approved",
+    "results": {
+      "facebook": {
+        "ok": true,
+        "at": "2026-12-29T09:05:59-06:00",
+        "id": "248292782043176_1777761367686663",
+        "url": "https://facebook.com/248292782043176_1777761367686663"
+      },
+      "instagram": {
+        "ok": true,
+        "at": "2026-12-29T09:05:59-06:00",
+        "id": "17896619709454816"
+      },
+      "linkedin": {
+        "ok": true,
+        "at": "2026-12-29T09:05:59-06:00",
+        "id": "urn:li:share:7543693878437076992"
+      },
+      "google_business": {
+        "ok": true,
+        "at": "2026-12-29T09:05:59-06:00",
+        "id": "accounts/116630076916804296223/locations/8666255580653191967/localPosts/1718319796420770077",
+        "url": "https://local.google.com/place?id=5567537713766944009&use=posts&lpsid=CAIQACoeChxtc3BfaDpOckF1NzZIdHV6NlVWZUZqd3NkcWNB"
+      },
+      "pinterest": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "threads": {
+        "ok": true,
+        "at": "2026-12-29T09:05:59-06:00",
+        "id": "18029801684802228"
+      },
+      "bluesky": {
+        "ok": true,
+        "at": "2026-12-29T09:05:59-06:00",
+        "id": "at://did:plc:3cub66ckkxycxjkjerkghmuy/app.bsky.feed.post/3n5swmfd2cl2t",
+        "url": "https://bsky.app/profile/a1nabob.bsky.social/post/3n5swmfd2cl2t"
+      }
+    },
+    "status": "posted",
     "captions": {
       "facebook": {
         "text": "One thing to check this week:\n\nGulf Coast mortgage FAQ\n\nYes. Brian is licensed to lend anywhere in Alabama and Florida, including Foley, Gulf Shores, Orange Beach, Fairhope, Daphne, Spanish Fort, Mobile, Pensacola, Perdido Key, Gulf Breeze, and Navarre. Yes. Brian works with buyers relocating from Illinois, Ohio, Michigan, Indiana, Wisconsin, and other Midwest states, and explains what works differently here, from wind and flood insurance to homestead taxes and buying...\n\nStart your application: https://finehomeloan.com/gulf-coast-mortgages.html\nCall (251) 616-0005 or email brian@balehmann.com\n\nBrian Lehmann, NMLS #369470 | Weber Mortgage, NMLS #219938 | Equal Housing Opportunity. Not a commitment to lend. All loans subject to credit approval.\n\n#VALoans #MortgageTips #FairhopeAL",
@@ -1623,7 +1661,10 @@
     "images": {
       "square": "data/images/finehomeloan/finehomeloan-20261229-0900.png",
       "pin": "data/images/finehomeloan/finehomeloan-20261229-0900-pin.png"
-    }
+    },
+    "posted_at": "2026-12-29T09:05:59-06:00",
+    "counted": true,
+    "engagement": 2
   },
   {
     "id": "finehomeloan-20261231-1200",
