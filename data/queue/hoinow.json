@@ -2198,8 +2198,47 @@
     ],
     "created_at": "2026-12-16T00:58:04-06:00",
     "created_run": "49739418046",
-    "results": {},
-    "status": "approved",
+    "results": {
+      "facebook": {
+        "ok": true,
+        "at": "2026-12-30T12:05:46-06:00",
+        "id": "271404122715603_122345846252241570",
+        "url": "https://facebook.com/271404122715603_122345846252241570",
+        "ai_label": "added"
+      },
+      "instagram": {
+        "ok": true,
+        "at": "2026-12-30T12:05:46-06:00",
+        "id": "18148008142624752",
+        "ai_label": "added"
+      },
+      "linkedin": {
+        "ok": true,
+        "at": "2026-12-30T12:05:46-06:00",
+        "id": "urn:li:share:7544101561287761920"
+      },
+      "google_business": {
+        "ok": true,
+        "at": "2026-12-30T12:05:46-06:00",
+        "id": "accounts/116630076916804296223/locations/3382556625749187231/localPosts/6686469789726497901",
+        "url": "https://local.google.com/place?id=16041819280257758456&use=posts&lpsid=CAIQACoeChxtc3BfaDo5U000ZExkV1ZiaUNyc0gzcHU3bGZB"
+      },
+      "pinterest": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "threads": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "bluesky": {
+        "ok": true,
+        "at": "2026-12-30T12:05:46-06:00",
+        "id": "at://did:plc:3cub66ckkxycxjkjerkghmuy/app.bsky.feed.post/3n5vr3r24ie22",
+        "url": "https://bsky.app/profile/a1nabob.bsky.social/post/3n5vr3r24ie22"
+      }
+    },
+    "status": "posted",
     "captions": {
       "facebook": {
         "text": "Plain-English guide:\n\nHurricane and storm preparation checklist for Alabama homes\n\nA simple hurricane checklist for Alabama Gulf Coast homeowners: protect your home, stock supplies and plan ahead. From Alabama Coastal Insurance.\n\nGet a free quote: https://www.hoinow.com/hurricane-preparedness.html\nCall (251) 929-8093 or email brian@hoinow.com\n\nCoverage is subject to policy terms, conditions and underwriting approval.\n\n#MobileBay #AlabamaInsurance #FairhopeAL",
@@ -2234,7 +2273,10 @@
     "images": {
       "square": "data/images/hoinow/hoinow-20261230-1200.png",
       "pin": "data/images/hoinow/hoinow-20261230-1200-pin.png"
-    }
+    },
+    "posted_at": "2026-12-30T12:05:46-06:00",
+    "counted": true,
+    "engagement": 2
   },
   {
     "id": "hoinow-20270101-1000",
