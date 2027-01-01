@@ -214,6 +214,16 @@ def ai_polish(post, brand):
         log(f"[{brand['id']}] AI rewrite skipped: {e}")
 
 
+def comment_invite(post, brand):
+    """'Comment QUOTE...' line on about one post in three, Facebook and Instagram only. The private message itself is
+    sent by Meta Business Suite (Inbox > Automations > Comment to message), so turn that on before comment_invites."""
+    if not (config()["settings"].get("comment_invites", False) and brand.get("comment_invite")):
+        return ""
+    if int(hashlib.md5(post["source_key"].encode()).hexdigest(), 16) % 3:
+        return ""
+    return f"{brand['comment_invite']}\n"
+
+
 def captions(post, brand):
     disc = brand.get("disclaimer", "")
     short_disc = brand.get("short_disclaimer", disc)
@@ -225,10 +235,11 @@ def captions(post, brand):
     link_line = f"{post['cta']}: {post['url']}"
     email = brand.get("email", "")
     reach = f"{brand['phone']} or email {email}" if email else brand["phone"]
+    invite = comment_invite(post, brand)
     pin_end = f" {reach}. {brand['name']}, {brand['location']}. {short_disc}"
     c = {
-        "facebook": {"text": f"{core}\n\n{link_line}\nCall {reach}\n\n{disc}\n\n{' '.join(post['hashtags'][:3])}"},
-        "instagram": {"text": f"{core}\n\nLink in bio, or visit {brand['short']}\nCall {reach}\n\n{disc}\n.\n{tags}"},
+        "facebook": {"text": f"{core}\n\n{link_line}\n{invite}Call {reach}\n\n{disc}\n\n{' '.join(post['hashtags'][:3])}"},
+        "instagram": {"text": f"{core}\n\nLink in bio, or visit {brand['short']}\n{invite}Call {reach}\n\n{disc}\n.\n{tags}"},
         "linkedin": {"text": f"{post['headline']}\n\n{post['body']}\n\n{link_line}\nCall {reach}\n\n{disc}\n\n{' '.join(post['hashtags'][:3])}"},
         "google_business": {"text": compliance.scrub_for_google(f"{post['headline']}\n\n{post['body']}\n\n{disc}")[:1450],
                             "button": "LEARN_MORE", "link": post["url"]},
