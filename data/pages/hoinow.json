@@ -6729,6 +6729,117 @@
       "lastmod": "2026-12-22",
       "first_seen": "2026-12-03T23:55:12-06:00",
       "last_changed": "2026-12-03T23:55:12-06:00"
+    },
+    "https://www.hoinow.com/renters-insurance-alabama.html": {
+      "url": "https://www.hoinow.com/renters-insurance-alabama.html",
+      "title": "Renters Insurance in Alabama | Fairhope Agent",
+      "description": "Renters insurance on the Alabama Gulf Coast: what it is for, what it leaves out, flood and wind, and what your lease may ask for. Call (251) 929-8093.",
+      "h1": "Renters insurance on the Alabama Gulf Coast, explained",
+      "sections": [
+        {
+          "h": "",
+          "p": [
+            "What it is for, what it leaves out, and what to ask before you sign a lease.",
+            "Brian Lehmann, licensed Alabama insurance agent in Fairhope. AL License #3002993485. Email brian@hoinow.com"
+          ]
+        },
+        {
+          "h": "What a renters policy is for",
+          "p": [
+            "Belongings such as furniture, clothes and electronics, for causes of loss listed in the policy.",
+            "Personal liability if someone is hurt or you damage someone else's property, up to the limit you choose.",
+            "Extra living costs, such as a hotel, when a covered loss makes the home unlivable."
+          ]
+        },
+        {
+          "h": "What it usually leaves out",
+          "p": [
+            "Renters policies typically leave out flood, including storm surge. A ground-floor unit or a home near water deserves a closer look. See flood insurance.",
+            "Ask how wind is handled at your address and whether a separate hurricane or named-storm deductible applies.",
+            "The building itself, which your landlord insures, and your car, which needs an auto policy."
+          ]
+        },
+        {
+          "h": "Choose how your things are valued",
+          "p": [
+            "Actual cash value pays what an item is worth today, after wear. Replacement cost pays toward a new one. Ask which one your quote uses.",
+            "Jewelry, tools, bikes and items kept away from home often have lower limits. Name anything valuable so it can be listed."
+          ]
+        },
+        {
+          "h": "What your lease may ask for",
+          "p": [
+            "A minimum liability limit, and sometimes that the landlord or property manager is listed on the policy.",
+            "Proof before move-in. Send Brian that page of the lease and he can match the quote to it.",
+            "Sending a quote request does not start coverage, so leave a few days before move-in."
+          ]
+        },
+        {
+          "h": "Is renters insurance required in Alabama?",
+          "p": [
+            "Not by state law. A landlord can ask for it in the lease, often with a minimum liability limit, so check that section before you shop."
+          ]
+        },
+        {
+          "h": "Does my landlord's insurance cover my belongings?",
+          "p": [
+            "Generally no. The landlord's policy is for the building and the landlord's own property. Your furniture, clothes and electronics need a policy of your own."
+          ]
+        },
+        {
+          "h": "Does renters insurance cover hurricane damage?",
+          "p": [
+            "It depends on the cause and the policy. Many renters policies include wind, subject to their terms, and some have a separate hurricane or named-storm deductible. Flood and storm surge typically need a separate flood policy."
+          ]
+        },
+        {
+          "h": "Can renters buy flood insurance?",
+          "p": [
+            "Yes. The National Flood Insurance Program offers a contents-only policy for renters, up to the program's limits, and some private carriers offer one too. A new federal policy usually has a 30-day wait."
+          ]
+        },
+        {
+          "h": "Does one policy cover my roommate?",
+          "p": [
+            "Not automatically. Many policies cover the person named and relatives who live there. Roommates often need their own policy or need to be added.",
+            "Ready to compare options? Send your address and move-in date, and Brian will walk through them with you."
+          ]
+        },
+        {
+          "h": "Official Resources",
+          "p": [
+            "Updated December 31, 2026. General information only. Coverage, eligibility and discounts are subject to each policy's terms and the carrier's underwriting."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is renters insurance required in Alabama?",
+          "a": "Not by state law. A landlord can ask for it in the lease, often with a minimum liability limit, so check that section before you shop."
+        },
+        {
+          "q": "Does my landlord's insurance cover my belongings?",
+          "a": "Generally no. The landlord's policy is for the building and the landlord's own property. Your furniture, clothes and electronics need a policy of your own."
+        },
+        {
+          "q": "Does renters insurance cover hurricane damage?",
+          "a": "It depends on the cause and the policy. Many renters policies include wind, subject to their terms, and some have a separate hurricane or named-storm deductible. Flood and storm surge typically need a separate flood policy."
+        },
+        {
+          "q": "Can renters buy flood insurance?",
+          "a": "Yes. The National Flood Insurance Program offers a contents-only policy for renters, up to the program's limits, and some private carriers offer one too. A new federal policy usually has a 30-day wait."
+        },
+        {
+          "q": "Does one policy cover my roommate?",
+          "a": "Not automatically. Many policies cover the person named and relatives who live there. Roommates often need their own policy or need to be added."
+        }
+      ],
+      "image": "https://www.hoinow.com/images/storm-shutters.jpg",
+      "icon": "https://www.hoinow.com/images/favicon.png",
+      "hash": "3b67ac88da64cc5425fc135f91171b09f01134c2",
+      "lastmod": "2026-12-31",
+      "first_seen": "2027-01-01T02:11:15-06:00",
+      "last_changed": "2027-01-01T02:11:15-06:00"
     }
   },
   "fresh": [
@@ -6866,7 +6977,12 @@
       "url": "https://www.hoinow.com/bay-minette-al-insurance.html",
       "kind": "updated",
       "at": "2026-12-31T18:28:03-06:00"
+    },
+    {
+      "url": "https://www.hoinow.com/renters-insurance-alabama.html",
+      "kind": "new",
+      "at": "2027-01-01T02:11:15-06:00"
     }
   ],
-  "crawled_at": "2026-12-31T18:28:03-06:00"
+  "crawled_at": "2027-01-01T02:11:15-06:00"
 }

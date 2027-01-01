@@ -1719,8 +1719,8 @@
       },
       "threads": {
         "ok": false,
-        "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ADMcqyJbnVH1kZmOB-UV6YQ\"}}",
-        "tries": 2
+        "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AWkbD_yvnlo9ilGl3rc9s47\"}}",
+        "tries": 3
       },
       "bluesky": {
         "ok": true,
@@ -1729,7 +1729,7 @@
         "url": "https://bsky.app/profile/a1nabob.bsky.social/post/3n5ydkcm7uz2n"
       }
     },
-    "status": "partial",
+    "status": "posted",
     "captions": {
       "facebook": {
         "text": "We just updated this guide:\n\nGulf Coast Home Cost Checklist\n\nBefore you offer on a Gulf Coast home, check property taxes after the sale, homeowners and wind coverage, flood insurance, HOA dues, and condo assessments.\n\nStart your application: https://finehomeloan.com/gulf-coast-home-cost-checklist.html\nCall (251) 616-0005 or email brian@balehmann.com\n\nBrian Lehmann, NMLS #369470 | Weber Mortgage, NMLS #219938 | Equal Housing Opportunity. Not a commitment to lend. All loans subject to credit approval.\n\n#FirstTimeHomeBuyer #PensacolaRealEstate #MortgageTips",
@@ -1765,7 +1765,7 @@
       "square": "data/images/finehomeloan/finehomeloan-20261231-1200.png",
       "pin": "data/images/finehomeloan/finehomeloan-20261231-1200-pin.png"
     },
-    "posted_at": "2026-12-31T18:28:15-06:00",
+    "posted_at": "2027-01-01T02:11:29-06:00",
     "counted": true,
     "engagement": 2
   },
