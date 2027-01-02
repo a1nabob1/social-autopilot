@@ -1793,8 +1793,46 @@
     ],
     "created_at": "2026-12-19T00:09:59-06:00",
     "created_run": "50452685636",
-    "results": {},
-    "status": "approved",
+    "results": {
+      "facebook": {
+        "ok": true,
+        "at": "2027-01-02T12:19:25-06:00",
+        "id": "248292782043176_1782794627183337",
+        "url": "https://facebook.com/248292782043176_1782794627183337"
+      },
+      "instagram": {
+        "ok": true,
+        "at": "2027-01-02T12:19:25-06:00",
+        "id": "18139811500828439"
+      },
+      "linkedin": {
+        "ok": true,
+        "at": "2027-01-02T12:19:25-06:00",
+        "id": "urn:li:share:7545192132744040448"
+      },
+      "google_business": {
+        "ok": true,
+        "at": "2027-01-02T12:19:25-06:00",
+        "id": "accounts/116630076916804296223/locations/8666255580653191967/localPosts/4489218125261346141",
+        "url": "https://local.google.com/place?id=5567537713766944009&use=posts&lpsid=CAIQACoeChxtc3BfaDoyVDlqQzlnaHhCYjFqdlBueFdSNHdn"
+      },
+      "pinterest": {
+        "ok": false,
+        "skipped": "not connected"
+      },
+      "threads": {
+        "ok": false,
+        "error": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AF-rHHbSnBA6QGA-yJfCJ17\"}}",
+        "tries": 1
+      },
+      "bluesky": {
+        "ok": true,
+        "at": "2027-01-02T12:19:25-06:00",
+        "id": "at://did:plc:3cub66ckkxycxjkjerkghmuy/app.bsky.feed.post/3n65daq322x2n",
+        "url": "https://bsky.app/profile/a1nabob.bsky.social/post/3n65daq322x2n"
+      }
+    },
+    "status": "partial",
     "captions": {
       "facebook": {
         "text": "Updated with the latest info:\n\nRequest a call from Brian\n\nAsk Brian Lehmann, NMLS #369470, to call you about buying, refinancing, or a home equity loan in Alabama or Florida. No application or credit check needed.\n\nStart your application: https://finehomeloan.com/contact.html\nCall (251) 616-0005 or email brian@balehmann.com\n\nBrian Lehmann, NMLS #369470 | Weber Mortgage, NMLS #219938 | Equal Housing Opportunity. Not a commitment to lend. All loans subject to credit approval.\n\n#MortgageTips #FirstTimeHomeBuyer #VALoans",
@@ -1829,7 +1867,10 @@
     "images": {
       "square": "data/images/finehomeloan/finehomeloan-20270102-1000.png",
       "pin": "data/images/finehomeloan/finehomeloan-20270102-1000-pin.png"
-    }
+    },
+    "posted_at": "2027-01-02T12:19:25-06:00",
+    "counted": true,
+    "engagement": 2
   },
   {
     "id": "finehomeloan-20270105-0900",
